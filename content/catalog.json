@@ -108,7 +108,7 @@
       "id": "CO",
       "slug": "consumptie",
       "order": 10,
-      "status": "planned",
+      "status": "ready",
       "title": {
         "nl": "Consumptie",
         "fr": "Consommation"

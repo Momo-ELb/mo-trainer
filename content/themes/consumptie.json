@@ -1,0 +1,1578 @@
+{
+  "$schema": "../schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "CO",
+  "slug": "consumptie",
+  "title": {
+    "nl": "Consumptie",
+    "fr": "Consommation"
+  },
+  "summary": {
+    "nl": "Je budget, je rechten als consument, je administratie en je verzekeringen.",
+    "fr": "Votre budget, vos droits de consommateur, vos papiers et vos assurances."
+  },
+  "objectives": [
+    {
+      "id": "CO1",
+      "title": {
+        "nl": "Bewust consumeren",
+        "fr": "Consommer de façon responsable"
+      },
+      "topics": [
+        "inkomsten en uitgaven",
+        "energieverbruik",
+        "reclame",
+        "voedselverspilling",
+        "tweedehands",
+        "delen",
+        "budget beheren",
+        "+rechten als consument",
+        "+krediet en schulden"
+      ]
+    },
+    {
+      "id": "CO2",
+      "title": {
+        "nl": "Je administratie",
+        "fr": "Votre administration"
+      },
+      "topics": [
+        "belastingaangifte",
+        "verblijfstitel",
+        "aangetekende zending",
+        "factuur",
+        "arbeidscontract",
+        "huurcontract",
+        "gevolgen van een handtekening",
+        "budgethulp",
+        "+documenten bewaren"
+      ]
+    },
+    {
+      "id": "CO3",
+      "title": {
+        "nl": "Verzekeringen",
+        "fr": "Les assurances"
+      },
+      "topics": [
+        "BA autoverzekering",
+        "ziekteverzekering",
+        "Vlaamse sociale bescherming",
+        "woningverzekering",
+        "familiale verzekering",
+        "rechtsbijstandsverzekering",
+        "hospitalisatieverzekering",
+        "verzekeringen vergelijken",
+        "contact met de verzekeraar"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "CO-L01",
+      "objective": "CO1",
+      "topics": [
+        "inkomsten en uitgaven",
+        "budget beheren",
+        "reclame",
+        "+rechten als consument",
+        "+krediet en schulden"
+      ],
+      "title": {
+        "nl": "Slim omgaan met geld",
+        "fr": "Bien gérer son argent"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Maak een overzicht van je inkomsten en uitgaven. Zo zie je waar je geld naartoe gaat.",
+            "fr": "Faites le relevé de vos revenus et de vos dépenses. Vous voyez ainsi où va votre argent."
+          },
+          "term": {
+            "nl": "het budget",
+            "fr": "le budget"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een krediet bindt je vaak vele maanden. Wie niet terugbetaalt, wordt gemeld bij de Nationale Bank.",
+            "fr": "Un crédit vous lie souvent pendant de nombreux mois. Celui qui ne rembourse pas est signalé à la Banque nationale."
+          },
+          "term": {
+            "nl": "het krediet",
+            "fr": "le crédit"
+          }
+        },
+        {
+          "text": {
+            "nl": "Op een nieuw product heb je twee jaar wettelijke garantie.",
+            "fr": "Sur un produit neuf, vous avez deux ans de garantie légale."
+          },
+          "term": {
+            "nl": "de garantie",
+            "fr": "la garantie"
+          }
+        },
+        {
+          "text": {
+            "nl": "Geen reclame meer in je brievenbus? Kleef er een gratis antireclamesticker op.",
+            "fr": "Plus de publicité dans votre boîte aux lettres ? Collez-y un autocollant antipub gratuit."
+          },
+          "term": {
+            "nl": "de reclame",
+            "fr": "la publicité"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Hulp zoeken bij financiële problemen",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/armoede/hulp-zoeken-bij-financiele-problemen"
+        },
+        {
+          "title": "Belgium.be: Consumentenkrediet",
+          "url": "https://www.belgium.be/nl/economie/handel_en_consumptie/consumentenbescherming/financiele_diensten/consumentenkrediet"
+        },
+        {
+          "title": "Vlaanderen.be: Zwarte lijst van wanbetalers",
+          "url": "https://www.vlaanderen.be/consumentenzaken/zwarte-lijst-van-wanbetalers"
+        },
+        {
+          "title": "Belgium.be: Garantie",
+          "url": "https://www.belgium.be/nl/economie/handel_en_consumptie/consumentenbescherming/waarborg"
+        },
+        {
+          "title": "Vlaanderen.be: Ongewenst reclamedrukwerk",
+          "url": "https://www.vlaanderen.be/consumentenzaken/ongewenst-reclamedrukwerk"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-L02",
+      "objective": "CO2",
+      "topics": [
+        "belastingaangifte",
+        "factuur",
+        "budgethulp",
+        "+documenten bewaren"
+      ],
+      "title": {
+        "nl": "Je papieren in orde",
+        "fr": "Vos papiers en ordre"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Elk jaar dien je een belastingaangifte in, op papier of online via MyMinfin.",
+            "fr": "Chaque année, vous introduisez une déclaration d'impôts, sur papier ou en ligne via MyMinfin."
+          },
+          "term": {
+            "nl": "de belastingaangifte",
+            "fr": "la déclaration d'impôts"
+          }
+        },
+        {
+          "text": {
+            "nl": "Op je aanslagbiljet lees je hoeveel je moet betalen of terugkrijgt.",
+            "fr": "Votre avertissement-extrait de rôle indique combien vous devez payer ou récupérer."
+          },
+          "term": {
+            "nl": "het aanslagbiljet",
+            "fr": "l'avertissement-extrait de rôle"
+          }
+        },
+        {
+          "text": {
+            "nl": "Bewaar fiscale documenten 7 jaar en loonfiches minstens 10 jaar.",
+            "fr": "Gardez les documents fiscaux 7 ans et les fiches de paie au moins 10 ans."
+          },
+          "term": {
+            "nl": "bewaren",
+            "fr": "conserver"
+          }
+        },
+        {
+          "text": {
+            "nl": "Bij schulden helpt het OCMW gratis met schuldbemiddeling.",
+            "fr": "En cas de dettes, le CPAS (OCMW) aide gratuitement par la médiation de dettes."
+          },
+          "term": {
+            "nl": "de schuldbemiddeling",
+            "fr": "la médiation de dettes"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Belgium.be: Aangifte van personenbelasting",
+          "url": "https://www.belgium.be/nl/belastingen/inkomstenbelastingen/particulieren_en_zelfstandigen/aangifte"
+        },
+        {
+          "title": "Belgium.be: Aanslagbiljet",
+          "url": "https://www.belgium.be/nl/belastingen/inkomstenbelastingen/particulieren_en_zelfstandigen/aanslagbiljet"
+        },
+        {
+          "title": "Vlaanderen.be: Hoe lang moet ik documenten bewaren?",
+          "url": "https://www.vlaanderen.be/consumentenzaken/hoe-lang-moet-ik-documenten-bewaren"
+        },
+        {
+          "title": "Vlaanderen.be: Schuldbemiddeling",
+          "url": "https://www.vlaanderen.be/schuldbemiddeling"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-L03",
+      "objective": "CO3",
+      "topics": [
+        "BA autoverzekering",
+        "familiale verzekering",
+        "Vlaamse sociale bescherming",
+        "hospitalisatieverzekering",
+        "woningverzekering"
+      ],
+      "title": {
+        "nl": "Verzekeringen",
+        "fr": "Les assurances"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "De BA autoverzekering is verplicht voor elke auto op de openbare weg.",
+            "fr": "L'assurance RC auto est obligatoire pour toute voiture sur la voie publique."
+          },
+          "term": {
+            "nl": "verplicht",
+            "fr": "obligatoire"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een familiale verzekering is niet verplicht, maar wel heel handig.",
+            "fr": "Une assurance familiale n'est pas obligatoire, mais elle est très utile."
+          },
+          "term": {
+            "nl": "de familiale verzekering",
+            "fr": "l'assurance familiale"
+          }
+        },
+        {
+          "text": {
+            "nl": "Wie in Vlaanderen woont en ouder is dan 25 jaar, is verplicht aangesloten bij de Vlaamse Sociale Bescherming.",
+            "fr": "Les habitants de Flandre de plus de 25 ans sont obligatoirement affiliés à la Vlaamse Sociale Bescherming."
+          },
+          "term": {
+            "nl": "de bijdrage",
+            "fr": "la cotisation"
+          }
+        },
+        {
+          "text": {
+            "nl": "In Vlaanderen moeten huurder en verhuurder een brandverzekering hebben.",
+            "fr": "En Flandre, le locataire et le bailleur doivent avoir une assurance incendie."
+          },
+          "term": {
+            "nl": "de brandverzekering",
+            "fr": "l'assurance incendie"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een aanvullende verzekering dekt bijvoorbeeld brillen, sommige tandzorg of bepaalde ziekenhuiskosten.",
+            "fr": "Une assurance complémentaire couvre par exemple les lunettes, certains soins dentaires ou certains frais d'hôpital."
+          },
+          "term": {
+            "nl": "aanvullend",
+            "fr": "complémentaire"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikifin: Voor welke voertuigen is een BA Autoverzekering nodig?",
+          "url": "https://www.wikifin.be/nl/themas/verzekeren/autoverzekering/verplichte-ba/voor-welke-voertuigen"
+        },
+        {
+          "title": "Wikifin: De BA familiale verzekering",
+          "url": "https://www.wikifin.be/nl/de-ba-familiale-verzekering"
+        },
+        {
+          "title": "Vlaanderen.be: Vlaamse Sociale Bescherming",
+          "url": "https://www.vlaanderen.be/vlaamse-sociale-bescherming"
+        },
+        {
+          "title": "Belgium.be: Privéverzekeringen",
+          "url": "https://www.belgium.be/nl/gezondheid/medische_kosten/priveverzekering"
+        },
+        {
+          "title": "Vlaanderen.be: Een woninghuurovereenkomst sluiten",
+          "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ],
+  "questions": [
+    {
+      "id": "CO-001",
+      "objective": "CO1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "inkomsten en uitgaven",
+        "budget beheren"
+      ],
+      "prompt": {
+        "nl": "Je hebt het moeilijk om rond te komen. Wat helpt om zicht te krijgen op je geld?",
+        "fr": "Vous avez du mal à boucler vos fins de mois. Qu'est-ce qui aide à y voir clair dans votre argent ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een nieuwe lening afsluiten om je rekeningen te betalen",
+            "fr": "Prendre un nouveau prêt pour payer vos factures"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een overzicht maken van je inkomsten en uitgaven",
+            "fr": "Faire le relevé de vos revenus et de vos dépenses"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je facturen ongeopend laten",
+            "fr": "Laisser vos factures fermées"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Een overzicht van je inkomsten en uitgaven toont waar het probleem ligt. Met een budgetplan plan je inkomsten, uitgaven en de afbetaling van schulden over een langere periode.",
+        "fr": "Un relevé de vos revenus et de vos dépenses montre où se situe le problème. Avec un plan budgétaire, vous planifiez revenus, dépenses et remboursement des dettes sur une plus longue période."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Hulp zoeken bij financiële problemen",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/armoede/hulp-zoeken-bij-financiele-problemen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-002",
+      "objective": "CO1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "reclame"
+      ],
+      "prompt": {
+        "nl": "Je wil geen reclamefolders meer in je brievenbus. Wat doe je?",
+        "fr": "Vous ne voulez plus de dépliants publicitaires dans votre boîte aux lettres. Que faites-vous ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een klacht indienen bij de politie",
+            "fr": "Porter plainte à la police"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je brievenbus weghalen",
+            "fr": "Enlever votre boîte aux lettres"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een gratis antireclamesticker op je brievenbus kleven",
+            "fr": "Coller un autocollant antipub gratuit sur votre boîte aux lettres"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Tegen ongeadresseerde reclame haal je een gratis antireclamesticker in een postkantoor en kleef je die op je brievenbus. Voor reclame op naam kun je je inschrijven op de Robinsonlijst.",
+        "fr": "Contre la publicité non adressée, demandez un autocollant antipub gratuit dans un bureau de poste et collez-le sur votre boîte aux lettres. Pour la publicité adressée à votre nom, vous pouvez vous inscrire sur la liste Robinson."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Ongewenst reclamedrukwerk",
+          "url": "https://www.vlaanderen.be/consumentenzaken/ongewenst-reclamedrukwerk"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-003",
+      "objective": "CO1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "reclame"
+      ],
+      "prompt": {
+        "nl": "Je krijgt vaak telefoon van bedrijven die iets willen verkopen. Wat kun je doen?",
+        "fr": "Des entreprises vous téléphonent souvent pour vendre quelque chose. Que pouvez-vous faire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Je nummer registreren op de Bel-me-niet-meer-lijst",
+            "fr": "Inscrire votre numéro sur la liste « Bel-me-niet-meer »"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Elke maand een nieuw telefoonnummer kopen bij een andere provider",
+            "fr": "Acheter chaque mois un nouveau numéro de téléphone chez un autre opérateur"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Niets, dat is niet te vermijden",
+            "fr": "Rien, c'est inévitable"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Wil je geen commerciële telefoontjes meer? Registreer je telefoonnummer op de Bel-me-niet-meer-lijst. Bedrijven en organisaties schrappen dan je naam en nummer uit hun belbestanden.",
+        "fr": "Vous ne voulez plus d'appels commerciaux ? Inscrivez votre numéro sur la liste Bel-me-niet-meer (Ne m'appelez plus). Les entreprises et organisations retirent alors votre nom et votre numéro de leurs fichiers d'appel."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Ongewenste telefoonoproepen",
+          "url": "https://www.vlaanderen.be/consumentenzaken/ongewenste-telefoonoproepen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-004",
+      "objective": "CO1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+krediet en schulden",
+        "budget beheren"
+      ],
+      "prompt": {
+        "nl": "Wat moet een bank doen voor ze je een consumentenkrediet geeft?",
+        "fr": "Que doit faire une banque avant de vous accorder un crédit à la consommation ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Toestemming vragen aan je werkgever",
+            "fr": "Demander l'autorisation de votre employeur"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je financiële situatie nagaan en de kredietcentrale raadplegen",
+            "fr": "Vérifier votre situation financière et consulter la centrale des crédits"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Niets: wie een krediet vraagt, krijgt het",
+            "fr": "Rien : qui demande un crédit l'obtient"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Kredietgevers zijn wettelijk verplicht om inlichtingen in te winnen over je inkomsten, je lasten en je financiële verbintenissen. Ze moeten ook de Centrale voor kredieten aan particulieren van de Nationale Bank raadplegen. Zo wil men een te zware schuldenlast voorkomen.",
+        "fr": "Les prêteurs sont légalement obligés de s'informer sur vos revenus, vos charges et vos engagements financiers. Ils doivent aussi consulter la Centrale des crédits aux particuliers de la Banque nationale. Le but est d'éviter un endettement trop lourd."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Consumentenkrediet",
+          "url": "https://www.belgium.be/nl/economie/handel_en_consumptie/consumentenbescherming/financiele_diensten/consumentenkrediet"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-005",
+      "objective": "CO1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+krediet en schulden"
+      ],
+      "prompt": {
+        "nl": "Wat gebeurt er als je een krediet te laat of niet terugbetaalt?",
+        "fr": "Que se passe-t-il si vous remboursez un crédit en retard ou pas du tout ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Niets: na een maand vervalt de schuld vanzelf",
+            "fr": "Rien : après un mois, la dette s'éteint d'elle-même"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je verliest automatisch je rijbewijs",
+            "fr": "Vous perdez automatiquement votre permis de conduire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je wordt gemeld bij de Nationale Bank en krijgt moeilijk een nieuwe lening",
+            "fr": "Vous êtes signalé à la Banque nationale et obtenez difficilement un nouveau prêt"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Betaal je een krediet te laat of niet terug, dan meldt de kredietgever dat aan de Centrale voor kredieten aan particulieren. Je komt dan op de zogenaamde zwarte lijst. Kredietgevers moeten die lijst raadplegen, dus een nieuwe lening krijgen wordt moeilijk.",
+        "fr": "Si vous remboursez un crédit en retard ou pas du tout, le prêteur le signale à la Centrale des crédits aux particuliers. Vous figurez alors sur la « liste noire ». Les prêteurs doivent consulter cette liste : obtenir un nouveau prêt devient donc difficile."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Zwarte lijst van wanbetalers",
+          "url": "https://www.vlaanderen.be/consumentenzaken/zwarte-lijst-van-wanbetalers"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-006",
+      "objective": "CO1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+rechten als consument"
+      ],
+      "prompt": {
+        "nl": "Hoelang geldt de wettelijke garantie op een nieuw toestel dat je in een winkel koopt?",
+        "fr": "Combien de temps dure la garantie légale sur un appareil neuf acheté en magasin ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Twee jaar",
+            "fr": "Deux ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Zes maanden",
+            "fr": "Six mois"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Tien jaar",
+            "fr": "Dix ans"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De wettelijke garantie bedraagt twee jaar voor elk gebrek aan een goed. De verkoper kan je die garantie niet ontzeggen. Een commerciële garantie is een extra die de verkoper vrij kan geven.",
+        "fr": "La garantie légale est de deux ans pour tout défaut d'un bien. Le vendeur ne peut pas vous la refuser. La garantie commerciale est un supplément que le vendeur est libre d'offrir."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Garantie",
+          "url": "https://www.belgium.be/nl/economie/handel_en_consumptie/consumentenbescherming/waarborg"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-007",
+      "objective": "CO1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "tweedehands",
+        "+rechten als consument"
+      ],
+      "prompt": {
+        "nl": "Je koopt een tweedehands toestel bij een handelaar. Welke wettelijke garantie geldt minstens?",
+        "fr": "Vous achetez un appareil d'occasion chez un commerçant. Quelle garantie légale vaut au minimum ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Geen: op tweedehands is er nooit garantie",
+            "fr": "Aucune : il n'y a jamais de garantie sur l'occasion"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Minstens één jaar",
+            "fr": "Au moins un an"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Vijf jaar",
+            "fr": "Cinq ans"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Voor tweedehandsgoederen kan een kortere garantietermijn dan twee jaar worden afgesproken, maar het minimum is één jaar.",
+        "fr": "Pour les biens d'occasion, un délai de garantie plus court que deux ans peut être convenu, mais le minimum est d'un an."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Garantie",
+          "url": "https://www.belgium.be/nl/economie/handel_en_consumptie/consumentenbescherming/waarborg"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-008",
+      "objective": "CO1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+rechten als consument"
+      ],
+      "prompt": {
+        "nl": "Je hebt een probleem met een aankoop. Wat is de eerste stap?",
+        "fr": "Vous avez un problème avec un achat. Quelle est la première étape ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Meteen naar de rechtbank stappen",
+            "fr": "Aller tout de suite au tribunal"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De politie bellen",
+            "fr": "Appeler la police"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Zelf contact opnemen met de verkoper en je klacht schriftelijk bevestigen",
+            "fr": "Contacter vous-même le vendeur et confirmer votre plainte par écrit"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Neem altijd eerst contact op met de onderneming en bevestig je klacht schriftelijk, per post of e-mail: zo heb je een bewijs. Vind je geen akkoord, dan kun je naar een ombudsdienst. Dat is een goedkope en snelle procedure.",
+        "fr": "Contactez toujours d'abord l'entreprise et confirmez votre plainte par écrit, par courrier ou e-mail : vous avez ainsi une preuve. Sans accord, vous pouvez vous adresser à un service de médiation (ombudsdienst). C'est une procédure rapide et peu coûteuse."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Consumentenbescherming",
+          "url": "https://www.vlaanderen.be/consumentenzaken/consumentenbescherming"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-009",
+      "objective": "CO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "delen"
+      ],
+      "prompt": {
+        "nl": "Voor wie is autodelen vooral nuttig?",
+        "fr": "Pour qui l'autopartage est-il surtout utile ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor wie geen auto heeft, maar er af en toe een nodig heeft",
+            "fr": "Pour ceux qui n'ont pas de voiture mais en ont parfois besoin"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Voor wie elke dag lange afstanden rijdt voor het werk",
+            "fr": "Pour ceux qui font chaque jour de longs trajets pour le travail"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor wie geen rijbewijs heeft",
+            "fr": "Pour ceux qui n'ont pas de permis"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Bij autodelen gebruiken meerdere mensen één auto. Het is vooral nuttig voor wie geen auto heeft maar er af en toe een kan gebruiken, of voor wie weinig rijdt. Zo wordt de auto beter gebruikt.",
+        "fr": "Dans l'autopartage (autodelen), plusieurs personnes utilisent une même voiture. C'est surtout utile pour ceux qui n'ont pas de voiture mais en ont parfois besoin, ou qui roulent peu. La voiture est ainsi mieux utilisée."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Autodelen",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/autodelen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-010",
+      "objective": "CO2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "belastingaangifte"
+      ],
+      "prompt": {
+        "nl": "Hoe vaak moet je een belastingaangifte indienen?",
+        "fr": "À quelle fréquence devez-vous introduire une déclaration d'impôts ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Om de vijf jaar",
+            "fr": "Tous les cinq ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Elk jaar",
+            "fr": "Chaque année"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Eén keer, bij je eerste job",
+            "fr": "Une seule fois, lors de votre premier emploi"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Elk jaar dien je een aangifte in de personenbelasting in, elektronisch of op papier. Online kan dat via MyMinfin. Getrouwde koppels en wettelijk samenwonenden dienen samen één aangifte in.",
+        "fr": "Chaque année, vous introduisez une déclaration à l'impôt des personnes physiques, par voie électronique ou sur papier. En ligne, cela se fait via MyMinfin. Les couples mariés et les cohabitants légaux introduisent une seule déclaration commune."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Aangifte van personenbelasting",
+          "url": "https://www.belgium.be/nl/belastingen/inkomstenbelastingen/particulieren_en_zelfstandigen/aangifte"
+        },
+        {
+          "title": "Belgium.be: Werken in België (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/komen_werken_belgie"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-011",
+      "objective": "CO2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "belastingaangifte"
+      ],
+      "prompt": {
+        "nl": "Wat lees je op je aanslagbiljet?",
+        "fr": "Que lisez-vous sur votre avertissement-extrait de rôle (aanslagbiljet) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Hoeveel je woning waard is als je ze wil verkopen",
+            "fr": "La valeur de votre logement si vous voulez le vendre"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Welke verzekeringen je hebt",
+            "fr": "Les assurances que vous avez"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Hoeveel belasting je moet betalen of terugkrijgt",
+            "fr": "Le montant d'impôt à payer ou à récupérer"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Na controle van je aangifte krijg je een aanslagbiljet. Daarop staat welk bedrag je terugkrijgt of moet betalen. Ben je niet akkoord, dan kun je een bezwaarschrift indienen. Bewaar het: je bewijst er ook je inkomen mee, bijvoorbeeld voor een studiebeurs.",
+        "fr": "Après le contrôle de votre déclaration, vous recevez un avertissement-extrait de rôle. Il indique le montant que vous récupérez ou devez payer. Si vous n'êtes pas d'accord, vous pouvez introduire une réclamation. Gardez-le : il prouve aussi vos revenus, par exemple pour une bourse d'études."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Aanslagbiljet",
+          "url": "https://www.belgium.be/nl/belastingen/inkomstenbelastingen/particulieren_en_zelfstandigen/aanslagbiljet"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-012",
+      "objective": "CO2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+documenten bewaren",
+        "factuur"
+      ],
+      "prompt": {
+        "nl": "Hoelang bewaar je de documenten over je belastingaangifte, zoals facturen en attesten?",
+        "fr": "Combien de temps gardez-vous les documents liés à votre déclaration d'impôts, comme les factures et attestations ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "7 jaar",
+            "fr": "7 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "1 jaar",
+            "fr": "1 an"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "3 maanden",
+            "fr": "3 mois"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Fiscale documenten bewaar je 7 jaar: een kopie van je aangifte en de stukken die ze staven, zoals loonfiches, facturen en attesten. Rekeninguittreksels bewaar je 5 jaar, loonfiches minstens 10 jaar.",
+        "fr": "Les documents fiscaux se gardent 7 ans : une copie de votre déclaration et les pièces qui la justifient, comme les fiches de paie, factures et attestations. Les extraits de compte se gardent 5 ans, les fiches de paie au moins 10 ans."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Hoe lang moet ik documenten bewaren?",
+          "url": "https://www.vlaanderen.be/consumentenzaken/hoe-lang-moet-ik-documenten-bewaren"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-013",
+      "objective": "CO2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+documenten bewaren"
+      ],
+      "prompt": {
+        "nl": "Welke documenten bewaar je je hele leven?",
+        "fr": "Quels documents gardez-vous toute votre vie ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Kassatickets van de supermarkt en van de bakker",
+            "fr": "Les tickets de caisse du supermarché et de la boulangerie"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Documenten over geboorte, huwelijk en diploma's",
+            "fr": "Les documents de naissance, de mariage et les diplômes"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Rekeninguittreksels van de bank",
+            "fr": "Les extraits de compte de la banque"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Persoonlijke en familiale documenten houd je levenslang bij: alles over geboorte, adoptie, huwelijk, scheiding, notariële aktes en diploma's.",
+        "fr": "Les documents personnels et familiaux se gardent à vie : tout ce qui concerne la naissance, l'adoption, le mariage, le divorce, les actes notariés et les diplômes."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Hoe lang moet ik documenten bewaren?",
+          "url": "https://www.vlaanderen.be/consumentenzaken/hoe-lang-moet-ik-documenten-bewaren"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-014",
+      "objective": "CO2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "gevolgen van een handtekening"
+      ],
+      "prompt": {
+        "nl": "Je ondertekent een contract voor een krediet. Wat betekent je handtekening?",
+        "fr": "Vous signez un contrat de crédit. Que signifie votre signature ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Niets, je kunt altijd stoppen met betalen zonder gevolgen",
+            "fr": "Rien, vous pouvez toujours arrêter de payer sans conséquence"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Dat de bank je het geld schenkt",
+            "fr": "Que la banque vous donne l'argent"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je verbindt je ertoe het geleende geld terug te betalen",
+            "fr": "Vous vous engagez à rembourser l'argent emprunté"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Een krediet kan je vele maanden binden. Wat je leent, moet je terugbetalen. Lees een contract dus goed voor je tekent.",
+        "fr": "Un crédit peut vous lier pendant de nombreux mois. Ce que vous empruntez, vous devez le rembourser. Lisez donc bien un contrat avant de signer."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Consumentenkrediet",
+          "url": "https://www.belgium.be/nl/economie/handel_en_consumptie/consumentenbescherming/financiele_diensten/consumentenkrediet"
+        },
+        {
+          "title": "Vlaanderen.be: Zwarte lijst van wanbetalers",
+          "url": "https://www.vlaanderen.be/consumentenzaken/zwarte-lijst-van-wanbetalers"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-015",
+      "objective": "CO2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "arbeidscontract"
+      ],
+      "prompt": {
+        "nl": "In hoeveel exemplaren wordt een arbeidsovereenkomst ondertekend?",
+        "fr": "En combien d'exemplaires signe-t-on un contrat de travail ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "In twee: één voor de werkgever en één voor de werknemer",
+            "fr": "En deux : un pour l'employeur et un pour le travailleur"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "In één, dat de werkgever bijhoudt",
+            "fr": "En un seul, que l'employeur conserve"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "In vier, ook voor de gemeente en de vakbond",
+            "fr": "En quatre, aussi pour la commune et le syndicat"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Een arbeidsovereenkomst wordt ten laatste bij de indiensttreding ondertekend, in twee exemplaren: één voor de werkgever en één voor de werknemer. Bewaar jouw exemplaar goed.",
+        "fr": "Un contrat de travail se signe au plus tard à l'entrée en service, en deux exemplaires : un pour l'employeur et un pour le travailleur. Gardez bien votre exemplaire."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Arbeidsovereenkomst",
+          "url": "https://www.vlaanderen.be/werken/werk-zoeken/arbeidsovereenkomst"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-016",
+      "objective": "CO2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "gevolgen van een handtekening"
+      ],
+      "prompt": {
+        "nl": "Welke waarde heeft een elektronische handtekening met je eID?",
+        "fr": "Quelle valeur a une signature électronique faite avec votre eID ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Geen: alleen een handtekening met pen op papier telt voor de wet",
+            "fr": "Aucune : seule une signature au stylo sur papier compte pour la loi"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Dezelfde wettelijke waarde als een handtekening op papier",
+            "fr": "La même valeur légale qu'une signature sur papier"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ze geldt alleen voor de belastingen",
+            "fr": "Elle ne vaut que pour les impôts"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Met je eID kun je als meerderjarige documenten elektronisch ondertekenen. Die handtekening is beveiligd, gekoppeld aan je officiële identiteit en heeft dezelfde wettelijke waarde als een handgeschreven handtekening.",
+        "fr": "Avec votre eID, vous pouvez, si vous êtes majeur, signer des documents électroniquement. Cette signature est sécurisée, liée à votre identité officielle et a la même valeur légale qu'une signature manuscrite."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Elektronische identiteitskaart - eID",
+          "url": "https://www.belgium.be/nl/familie/identiteit/identiteitskaart"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-017",
+      "objective": "CO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "budgethulp"
+      ],
+      "prompt": {
+        "nl": "Je hebt schulden en ziet het niet meer zitten. Waar kun je gratis terecht voor schuldbemiddeling?",
+        "fr": "Vous avez des dettes et vous ne vous en sortez plus. Où pouvez-vous obtenir gratuitement une médiation de dettes ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Bij een kredietmaatschappij",
+            "fr": "Auprès d'une société de crédit"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij de belastingdienst",
+            "fr": "À l'administration fiscale"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij het OCMW",
+            "fr": "Au CPAS (OCMW)"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Bij schuldbemiddeling helpt een maatschappelijk werker je om zicht te krijgen op je schulden, ze te beheren en af te bouwen. Hij kan contact opnemen met schuldeisers en afbetalingsplannen opstellen. Neem contact op met het OCMW: de hulp is gratis.",
+        "fr": "Dans la médiation de dettes (schuldbemiddeling), un travailleur social vous aide à y voir clair dans vos dettes, à les gérer et à les réduire. Il peut contacter les créanciers et établir des plans de remboursement. Contactez le CPAS : l'aide est gratuite."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Schuldbemiddeling",
+          "url": "https://www.vlaanderen.be/schuldbemiddeling"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-018",
+      "objective": "CO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "budgethulp"
+      ],
+      "prompt": {
+        "nl": "Wat is budgetbegeleiding?",
+        "fr": "Qu'est-ce que la guidance budgétaire (budgetbegeleiding) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Je beheert zelf je budget, maar krijgt daarbij raad en hulp",
+            "fr": "Vous gérez vous-même votre budget, avec des conseils et de l'aide"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De bank beheert je geld en je krijgt elke week zakgeld",
+            "fr": "La banque gère votre argent et vous donne de l'argent de poche chaque semaine"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een lening van de gemeente",
+            "fr": "Un prêt de la commune"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Bij budgetbegeleiding beheer je zelf je budget, maar word je met raad en daad bijgestaan. Voor advies en begeleiding bij budgetproblemen kun je terecht bij een OCMW of een CAW.",
+        "fr": "Dans la guidance budgétaire, vous gérez vous-même votre budget, mais vous êtes conseillé et aidé. Pour des conseils et un accompagnement en cas de problèmes de budget, adressez-vous à un CPAS (OCMW) ou à un CAW."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Hulp zoeken bij financiële problemen",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/armoede/hulp-zoeken-bij-financiele-problemen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-019",
+      "objective": "CO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "familiale verzekering",
+        "BA autoverzekering",
+        "ziekteverzekering"
+      ],
+      "prompt": {
+        "nl": "Welke van deze verzekeringen is niet verplicht?",
+        "fr": "Laquelle de ces assurances n'est pas obligatoire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De BA autoverzekering voor wie een auto heeft",
+            "fr": "L'assurance RC auto pour ceux qui ont une voiture"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De familiale verzekering",
+            "fr": "L'assurance familiale"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De ziekteverzekering",
+            "fr": "L'assurance maladie"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "De BA familiale verzekering is niet verplicht, maar wel heel handig. De BA autoverzekering is verplicht voor elke auto op de openbare weg. Ook de verzekering voor geneeskundige verzorging is verplicht: je sluit je daarvoor aan bij een ziekenfonds.",
+        "fr": "L'assurance RC familiale n'est pas obligatoire, mais elle est très utile. L'assurance RC auto est obligatoire pour toute voiture sur la voie publique. L'assurance soins de santé est obligatoire aussi : vous vous affiliez pour cela à une mutualité."
+      },
+      "sources": [
+        {
+          "title": "Wikifin: De BA familiale verzekering",
+          "url": "https://www.wikifin.be/nl/de-ba-familiale-verzekering"
+        },
+        {
+          "title": "Wikifin: Voor welke voertuigen is een BA Autoverzekering nodig?",
+          "url": "https://www.wikifin.be/nl/themas/verzekeren/autoverzekering/verplichte-ba/voor-welke-voertuigen"
+        },
+        {
+          "title": "Belgium.be: Verplichte verzekering voor geneeskundige verzorging en uitkeringen",
+          "url": "https://www.belgium.be/nl/gezondheid/medische_kosten/verplichte_verzekering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-020",
+      "objective": "CO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "familiale verzekering"
+      ],
+      "prompt": {
+        "nl": "Wat dekt een familiale verzekering?",
+        "fr": "Que couvre une assurance familiale ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Schade aan je eigen auto na een ongeval",
+            "fr": "Les dégâts à votre propre voiture après un accident"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je ziekenhuisfactuur",
+            "fr": "Votre facture d'hôpital"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Schade die jij, je kind of je huisdier per ongeluk aan anderen toebrengt",
+            "fr": "Les dommages que vous, votre enfant ou votre animal causez par accident à autrui"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Een BA familiale verzekering dekt schade die jij of je huisdier per ongeluk bij anderen veroorzaakt. Een voorbeeld: je kind speelt met een bal en breekt een ruit bij de buren.",
+        "fr": "Une assurance RC familiale couvre les dommages que vous ou votre animal causez par accident à d'autres personnes. Un exemple : votre enfant joue au ballon et casse une vitre chez les voisins."
+      },
+      "sources": [
+        {
+          "title": "Wikifin: De BA familiale verzekering",
+          "url": "https://www.wikifin.be/nl/de-ba-familiale-verzekering"
+        },
+        {
+          "title": "Wikifin: Waarom verzekeringen afsluiten?",
+          "url": "https://www.wikifin.be/nl/themas/verzekeren/sleutelvragen/waarom-afsluiten"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-021",
+      "objective": "CO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "Vlaamse sociale bescherming"
+      ],
+      "prompt": {
+        "nl": "Voor wie is de Vlaamse Sociale Bescherming een verplichte verzekering?",
+        "fr": "Pour qui la « Vlaamse Sociale Bescherming » (protection sociale flamande) est-elle une assurance obligatoire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor iedereen die in Vlaanderen woont en ouder is dan 25 jaar",
+            "fr": "Pour toute personne qui habite en Flandre et a plus de 25 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen voor wie een auto heeft",
+            "fr": "Seulement pour ceux qui ont une voiture"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen voor 65-plussers",
+            "fr": "Seulement pour les plus de 65 ans"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De Vlaamse Sociale Bescherming is een verplichte verzekering voor iedereen die in Vlaanderen woont en ouder is dan 25 jaar. Elke volwassene betaalt een jaarlijkse bijdrage. Wie langdurig veel zorg nodig heeft, kan een zorgbudget krijgen. In Brussel is aansluiten vrijwillig.",
+        "fr": "La Vlaamse Sociale Bescherming est une assurance obligatoire pour toute personne qui habite en Flandre et a plus de 25 ans. Chaque adulte paie une cotisation annuelle. Ceux qui ont besoin de beaucoup de soins de longue durée peuvent recevoir un budget de soins. À Bruxelles, l'affiliation est volontaire."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vlaamse Sociale Bescherming",
+          "url": "https://www.vlaanderen.be/vlaamse-sociale-bescherming"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-022",
+      "objective": "CO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "hospitalisatieverzekering"
+      ],
+      "prompt": {
+        "nl": "Waar kun je een aanvullende verzekering afsluiten, bijvoorbeeld voor ziekenhuiskosten?",
+        "fr": "Où pouvez-vous conclure une assurance complémentaire, par exemple pour des frais d'hôpital ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen bij de dienst bevolking van de gemeente waar je woont",
+            "fr": "Seulement au service de la population de la commune où vous habitez"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij je ziekenfonds of bij een privémaatschappij",
+            "fr": "Auprès de votre mutualité ou d'une société privée"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij de RVA",
+            "fr": "À l'ONEM (RVA)"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Naast de verplichte verzekering bieden ziekenfondsen meestal aanvullende verzekeringen aan. Je kunt er ook een afsluiten bij een privémaatschappij. Ze dekken bijvoorbeeld niet-dringende ziekenhuisopnamen, brillen en sommige tandzorg.",
+        "fr": "En plus de l'assurance obligatoire, les mutualités proposent le plus souvent des assurances complémentaires. Vous pouvez aussi en conclure une auprès d'une société privée. Elles couvrent par exemple les hospitalisations non urgentes, les lunettes et certains soins dentaires."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Privéverzekeringen",
+          "url": "https://www.belgium.be/nl/gezondheid/medische_kosten/priveverzekering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-023",
+      "objective": "CO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "woningverzekering"
+      ],
+      "prompt": {
+        "nl": "Welke verzekering komt tussen als er brand uitbreekt in je woning?",
+        "fr": "Quelle assurance intervient si un incendie éclate dans votre logement ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De BA autoverzekering",
+            "fr": "L'assurance RC auto"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De rechtsbijstandverzekering",
+            "fr": "L'assurance protection juridique"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De brandverzekering",
+            "fr": "L'assurance incendie"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De brandverzekering (woningverzekering) dekt schade door brand in je woning. In Vlaanderen moeten zowel de huurder als de verhuurder een brandverzekering hebben.",
+        "fr": "L'assurance incendie (assurance habitation) couvre les dégâts d'un incendie dans votre logement. En Flandre, le locataire et le bailleur doivent tous deux avoir une assurance incendie."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Een woninghuurovereenkomst sluiten",
+          "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"
+        },
+        {
+          "title": "Wikifin: Waarom verzekeringen afsluiten?",
+          "url": "https://www.wikifin.be/nl/themas/verzekeren/sleutelvragen/waarom-afsluiten"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-024",
+      "objective": "CO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "rechtsbijstandsverzekering",
+        "BA autoverzekering"
+      ],
+      "prompt": {
+        "nl": "Welke verzekeringen bij een auto zijn niet verplicht?",
+        "fr": "Quelles assurances liées à la voiture ne sont pas obligatoires ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De omnium en de rechtsbijstandverzekering",
+            "fr": "L'omnium et l'assurance protection juridique"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De BA autoverzekering",
+            "fr": "L'assurance RC auto"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alle autoverzekeringen zijn verplicht voor wie een auto bezit",
+            "fr": "Toutes les assurances auto sont obligatoires pour qui possède une voiture"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De BA autoverzekering is verplicht: ze verzekert de aansprakelijkheid van de bestuurder. Andere verzekeringen vullen ze aan en zijn niet verplicht, zoals de omnium, de bestuurdersverzekering en de rechtsbijstandverzekering.",
+        "fr": "L'assurance RC auto est obligatoire : elle couvre la responsabilité du conducteur. D'autres assurances la complètent sans être obligatoires, comme l'omnium, l'assurance conducteur et l'assurance protection juridique."
+      },
+      "sources": [
+        {
+          "title": "Wikifin: Een autoverzekering, wat is dat?",
+          "url": "https://www.wikifin.be/nl/themas/verzekeren/autoverzekering/uw-autoverzekering-een-notendop/wat-dat"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "CO-025",
+      "objective": "CO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "verzekeringen vergelijken"
+      ],
+      "prompt": {
+        "nl": "Hoe kun je familiale verzekeringen makkelijk met elkaar vergelijken?",
+        "fr": "Comment comparer facilement les assurances familiales entre elles ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Door naar verschillende gemeentehuizen te gaan",
+            "fr": "En vous rendant dans plusieurs maisons communales"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Met de verzekeringsvergelijker van Wikifin",
+            "fr": "Avec le comparateur d'assurances de Wikifin"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Dat kan niet: alle verzekeringen zijn gelijk",
+            "fr": "C'est impossible : toutes les assurances sont identiques"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Met de verzekeringsvergelijker van Wikifin, het programma voor financiële educatie van de FSMA, vergelijk je de dekking en de premies van familiale verzekeringen.",
+        "fr": "Le comparateur d'assurances de Wikifin, le programme d'éducation financière de la FSMA, permet de comparer les couvertures et les primes des assurances RC familiale."
+      },
+      "sources": [
+        {
+          "title": "Wikifin: RC familiale",
+          "url": "https://www.wikifin.be/fr/budget-payer-emprunter-et-assurer/sassurer/famille/rc-familiale"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ]
+}
