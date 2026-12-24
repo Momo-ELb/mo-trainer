@@ -8,7 +8,7 @@ MO Trainer est une app indépendante. Elle n'a aucun lien avec le gouvernement f
 
 | Étape | Période | Contenu | État |
 | --- | --- | --- | --- |
-| Cadrage | 28/12/2026 au 3/1/2027 | Dépôt, CI, format du contenu, les 11 thèmes en néerlandais et en français, maquettes du lot 1 | Livré le 24/12/2026. Reste : relecture de Mohamed, lot des 60 questions de valeurs, premier run du CI |
+| Cadrage | 28/12/2026 au 3/1/2027 | Dépôt, CI, format du contenu, les 11 thèmes en néerlandais et en français, maquettes du lot 1 | Livré le 24/12/2026. Reste : relecture de Mohamed, lot des 60 questions de valeurs |
 | Lot 1 | 4/1 au 10/1/2027 | Quiz par thème | À faire |
 | Lot 2 | 11/1 au 24/1/2027 | Simulation d'examen | À faire |
 | Lot 3 | 25/1 au 7/2/2027 | Achat unique et arabe | À faire |
@@ -17,7 +17,7 @@ MO Trainer est une app indépendante. Elle n'a aucun lien avec le gouvernement f
 
 Le détail de chaque lot est dans le plan (lien en bas de page).
 
-Au 24/12/2026, lint, tests, validation et build passent en local. Sur GitHub, les jobs Actions ne démarrent pas : le compte signale un paiement échoué ou un plafond de dépenses atteint. Tant que ce n'est pas réglé, le CI et le contrôle des liens ne tournent pas.
+Au 24/12/2026, lint, tests (110), validation et build passent en local et dans GitHub Actions : les workflows `contenu.yml` et `liens.yml` sont verts sur `main`.
 
 ## Ce que contient le dépôt
 
@@ -76,7 +76,7 @@ Ce qui n'est pas encore fait :
 - L'anglais et l'arabe.
 - La relecture de Mohamed : aucune question n'a encore le statut `reviewed`.
 
-Contrôle des liens du 24/12/2026 : les 167 adresses de vlaanderen.be et de belgium.be répondent. Les 37 adresses des autres sites officiels n'ont pas été contrôlées par un outil : le workflow `liens.yml` le fera dès que GitHub Actions tournera.
+Contrôle des liens du 24/12/2026 par `liens.yml` : 205 adresses, 202 répondent, aucune n'a disparu. Trois sont à ouvrir à la main, parce que le site refuse le robot ou ne répond pas : deux pages de senate.be (SL-004, SL-005) et un PDF d'opgroeien.be (GH-018). Le premier run avait trouvé trois pages disparues ; leurs faits ont été relus sur les pages actuelles et les sources remplacées.
 
 Les règles de rédaction sont dans [content/README.md](content/README.md).
 
