@@ -1,0 +1,1293 @@
+{
+  "$schema": "../schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "VT",
+  "slug": "vrije-tijd",
+  "title": {
+    "nl": "Vrije tijd",
+    "fr": "Loisirs"
+  },
+  "summary": {
+    "nl": "Vrijwilligerswerk, Nederlands oefenen en het vrijetijdsaanbod in je buurt.",
+    "fr": "Bénévolat, pratique du néerlandais et offre de loisirs près de chez vous."
+  },
+  "objectives": [
+    {
+      "id": "VT1",
+      "title": {
+        "nl": "Meedoen in je vrije tijd",
+        "fr": "Participer pendant son temps libre"
+      },
+      "topics": [
+        "belang van participatie",
+        "rechten en plichten",
+        "vrijwilligerswerk",
+        "vrijetijdsbesteding",
+        "oefenkansen Nederlands"
+      ]
+    },
+    {
+      "id": "VT2",
+      "title": {
+        "nl": "Het aanbod vinden",
+        "fr": "Trouver l'offre"
+      },
+      "topics": [
+        "georganiseerd aanbod",
+        "niet-georganiseerd aanbod",
+        "kortingen",
+        "aanbod in je regio"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "VT-L01",
+      "objective": "VT1",
+      "topics": [
+        "vrijwilligerswerk",
+        "rechten en plichten"
+      ],
+      "title": {
+        "nl": "Vrijwilligerswerk",
+        "fr": "Le bénévolat"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Vrijwilligerswerk doe je onbetaald, vrijwillig en voor een organisatie zonder winstdoel.",
+            "fr": "Le bénévolat se fait sans salaire, de son plein gré et pour une organisation sans but lucratif."
+          },
+          "term": {
+            "nl": "het vrijwilligerswerk",
+            "fr": "le bénévolat"
+          }
+        },
+        {
+          "text": {
+            "nl": "Het mag vanaf 16 jaar, en vanaf 15 jaar als je de eerste twee jaren van het secundair onderwijs achter de rug hebt.",
+            "fr": "Il est permis dès 16 ans, et dès 15 ans si vous avez terminé les deux premières années du secondaire."
+          },
+          "term": {
+            "nl": "de vrijwilliger",
+            "fr": "le bénévole"
+          }
+        },
+        {
+          "text": {
+            "nl": "Krijg je een uitkering of een leefloon? Meld je vrijwilligerswerk dan aan de RVA, het ziekenfonds of het OCMW.",
+            "fr": "Vous recevez une allocation ou un revenu d'intégration ? Signalez votre bénévolat à l'ONEM (RVA), à la mutualité ou au CPAS (OCMW)."
+          },
+          "term": {
+            "nl": "melden",
+            "fr": "signaler"
+          }
+        },
+        {
+          "text": {
+            "nl": "Gestructureerde organisaties moeten een vrijwilligersverzekering afsluiten.",
+            "fr": "Les organisations structurées doivent conclure une assurance pour les bénévoles."
+          },
+          "term": {
+            "nl": "de verzekering",
+            "fr": "l'assurance"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vrijwilligerswerk",
+          "url": "https://www.vlaanderen.be/werken/vrijwilligerswerk"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-L02",
+      "objective": "VT1",
+      "topics": [
+        "oefenkansen Nederlands"
+      ],
+      "title": {
+        "nl": "Nederlands oefenen in je vrije tijd",
+        "fr": "Pratiquer le néerlandais pendant ses loisirs"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Wil je Nederlands oefenen buiten de les? Op ikdoemee.be vind je initiatieven in je buurt.",
+            "fr": "Vous voulez pratiquer le néerlandais en dehors des cours ? Sur ikdoemee.be, vous trouvez des initiatives près de chez vous."
+          },
+          "term": {
+            "nl": "oefenen",
+            "fr": "pratiquer"
+          }
+        },
+        {
+          "text": {
+            "nl": "Zoek activiteiten met taaliconen, bijvoorbeeld op ikdoemee.be of UiTinVlaanderen.",
+            "fr": "Cherchez des activités avec des pictogrammes de langue (taaliconen), par exemple sur ikdoemee.be ou UiTinVlaanderen."
+          },
+          "term": {
+            "nl": "het taalicoon",
+            "fr": "le pictogramme de langue"
+          }
+        },
+        {
+          "text": {
+            "nl": "Thuis kun je ook oefenen: lees de krant, kijk televisie of gebruik een app.",
+            "fr": "À la maison aussi, vous pouvez pratiquer : lisez le journal, regardez la télévision ou utilisez une app."
+          },
+          "term": {
+            "nl": "de krant",
+            "fr": "le journal"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Agentschap Integratie en Inburgering: Nederlands oefenen",
+          "url": "https://www.integratie-inburgering.be/nl/wat-kunnen-we-voor-jou-doen/wil-je-nederlands-leren-enof-oefenen/nederlands-oefenen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-L03",
+      "objective": "VT2",
+      "topics": [
+        "georganiseerd aanbod",
+        "kortingen",
+        "aanbod in je regio",
+        "niet-georganiseerd aanbod"
+      ],
+      "title": {
+        "nl": "Wat is er te doen?",
+        "fr": "Que faire près de chez vous ?"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Op UiTinVlaanderen vind je de vrijetijdsagenda van Vlaanderen en Brussel.",
+            "fr": "Sur UiTinVlaanderen, vous trouvez l'agenda des loisirs de la Flandre et de Bruxelles."
+          },
+          "term": {
+            "nl": "de vrije tijd",
+            "fr": "les loisirs"
+          }
+        },
+        {
+          "text": {
+            "nl": "Met de UiTPAS spaar je punten. Mensen met een beperkt budget krijgen een kortingstarief.",
+            "fr": "Avec l'UiTPAS, vous épargnez des points. Les personnes à budget limité ont un tarif réduit."
+          },
+          "term": {
+            "nl": "de korting",
+            "fr": "la réduction"
+          }
+        },
+        {
+          "text": {
+            "nl": "In de Sportdatabank Vlaanderen zoek je een sportclub in je buurt.",
+            "fr": "Dans la Sportdatabank Vlaanderen, vous cherchez un club de sport près de chez vous."
+          },
+          "term": {
+            "nl": "de sportclub",
+            "fr": "le club de sport"
+          }
+        },
+        {
+          "text": {
+            "nl": "In een academie leer je in je vrije tijd muziek, dans, woordkunst of beeldende kunst.",
+            "fr": "Dans une académie, vous apprenez pendant vos loisirs la musique, la danse, les arts de la parole ou les arts plastiques."
+          },
+          "term": {
+            "nl": "de academie",
+            "fr": "l'académie"
+          }
+        },
+        {
+          "text": {
+            "nl": "Op Bibliotheek.be vind je de openbare bibliotheken, met adressen en openingsuren.",
+            "fr": "Sur Bibliotheek.be, vous trouvez les bibliothèques publiques, avec adresses et heures d'ouverture."
+          },
+          "term": {
+            "nl": "de bibliotheek",
+            "fr": "la bibliothèque"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: UiTinVlaanderen",
+          "url": "https://www.vlaanderen.be/cultuur-sport-en-vrije-tijd/cultuur/uitinvlaanderen"
+        },
+        {
+          "title": "Vlaanderen.be: UiTPAS",
+          "url": "https://www.vlaanderen.be/uitpas"
+        },
+        {
+          "title": "Vlaanderen.be: Sportdatabank Vlaanderen",
+          "url": "https://www.vlaanderen.be/cultuur-sport-en-vrije-tijd/sport/sportdatabank-vlaanderen"
+        },
+        {
+          "title": "Vlaanderen.be: Boeken en bibliotheken",
+          "url": "https://www.vlaanderen.be/cultuur-sport-en-vrije-tijd/cultuur/boeken-en-bibliotheken"
+        },
+        {
+          "title": "Vlaanderen.be: Wegwijs in het deeltijds kunstonderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-deeltijds-kunstonderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ],
+  "questions": [
+    {
+      "id": "VT-001",
+      "objective": "VT1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "vrijwilligerswerk"
+      ],
+      "prompt": {
+        "nl": "Wat is vrijwilligerswerk?",
+        "fr": "Qu'est-ce que le bénévolat (vrijwilligerswerk) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een verplichte stage die bij een opleiding hoort",
+            "fr": "Un stage obligatoire qui fait partie d'une formation"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Onbetaald en vrijwillig werk voor een organisatie zonder winstdoel",
+            "fr": "Un travail non payé et volontaire pour une organisation sans but lucratif"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Betaald werk in het weekend",
+            "fr": "Un travail payé le week-end"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Bij vrijwilligerswerk zet je je in voor een organisatie die geen winst nastreeft. Je doet het onbezoldigd en vrijwillig: niemand kan je verplichten. Een stage of gemeenschapsdienst is daarom geen vrijwilligerswerk.",
+        "fr": "Dans le bénévolat, vous vous engagez pour une organisation sans but lucratif. Vous le faites sans salaire et de votre plein gré : personne ne peut vous y obliger. Un stage ou un travail d'intérêt général n'est donc pas du bénévolat."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vrijwilligerswerk",
+          "url": "https://www.vlaanderen.be/werken/vrijwilligerswerk"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-002",
+      "objective": "VT1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "vrijwilligerswerk"
+      ],
+      "prompt": {
+        "nl": "Vanaf welke leeftijd mag iedereen vrijwilligerswerk doen?",
+        "fr": "À partir de quel âge tout le monde peut-il faire du bénévolat ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Vanaf 12 jaar",
+            "fr": "À partir de 12 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Vanaf 21 jaar",
+            "fr": "À partir de 21 ans"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Vanaf 16 jaar",
+            "fr": "À partir de 16 ans"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Vrijwilligerswerk mag vanaf 16 jaar. Het mag al vanaf 15 jaar als je de eerste twee jaren van het secundair onderwijs achter de rug hebt.",
+        "fr": "Le bénévolat est permis à partir de 16 ans. Il l'est déjà à 15 ans si vous avez terminé les deux premières années de l'enseignement secondaire."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vrijwilligerswerk",
+          "url": "https://www.vlaanderen.be/werken/vrijwilligerswerk"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-003",
+      "objective": "VT1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "rechten en plichten",
+        "vrijwilligerswerk"
+      ],
+      "prompt": {
+        "nl": "Je krijgt een werkloosheidsuitkering en wil vrijwilligerswerk doen. Wat moet je doen?",
+        "fr": "Vous recevez une allocation de chômage et voulez faire du bénévolat. Que devez-vous faire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het vrijwilligerswerk melden aan de RVA",
+            "fr": "Signaler le bénévolat à l'ONEM (RVA)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Niets: vrijwilligerswerk hoef je nooit te melden",
+            "fr": "Rien : le bénévolat ne doit jamais être signalé"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je uitkering stopzetten",
+            "fr": "Arrêter votre allocation"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Je moet vrijwilligerswerk melden aan de betrokken dienst als je een uitkering krijgt van de RVA, een leefloon van het OCMW of een ziekte- of invaliditeitsuitkering van het ziekenfonds.",
+        "fr": "Vous devez signaler le bénévolat au service concerné si vous recevez une allocation de l'ONEM (RVA), un revenu d'intégration du CPAS (OCMW) ou une indemnité de maladie ou d'invalidité de la mutualité."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vrijwilligerswerk",
+          "url": "https://www.vlaanderen.be/werken/vrijwilligerswerk"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-004",
+      "objective": "VT1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "rechten en plichten"
+      ],
+      "prompt": {
+        "nl": "Je doet vrijwilligerswerk bij een organisatie en veroorzaakt per ongeluk schade aan iemand anders. Wie is aansprakelijk?",
+        "fr": "Vous êtes bénévole dans une organisation et vous causez par accident un dommage à quelqu'un. Qui est responsable ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Jij alleen, met je eigen spaargeld",
+            "fr": "Vous seul, avec vos propres économies"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De organisatie, via haar vrijwilligersverzekering",
+            "fr": "L'organisation, par son assurance pour les bénévoles"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De gemeente",
+            "fr": "La commune"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Gestructureerde vrijwilligersorganisaties zijn verplicht een vrijwilligersverzekering af te sluiten. Daardoor is niet de vrijwilliger, maar de organisatie aansprakelijk voor eventuele schade aan derden.",
+        "fr": "Les organisations de bénévoles structurées doivent conclure une assurance pour les bénévoles. Ce n'est donc pas le bénévole, mais l'organisation qui est responsable des éventuels dommages causés à des tiers."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vrijwilligerswerk",
+          "url": "https://www.vlaanderen.be/werken/vrijwilligerswerk"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-005",
+      "objective": "VT1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "vrijwilligerswerk"
+      ],
+      "prompt": {
+        "nl": "Waar vind je vacatures voor vrijwilligerswerk?",
+        "fr": "Où trouvez-vous des offres de bénévolat ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Op MyMinfin, het platform van de belastingen",
+            "fr": "Sur MyMinfin, la plateforme des impôts"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij de Rijksdienst voor Sociale Zekerheid",
+            "fr": "À l'Office national de sécurité sociale"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Op de website vrijwilligerswerk.be",
+            "fr": "Sur le site vrijwilligerswerk.be"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Op zoek naar vrijwilligerswerk? Op vrijwilligerswerk.be, de website van het Vlaams Steunpunt Vrijwilligerswerk, vind je vacatures voor vrijwilligers.",
+        "fr": "Vous cherchez du bénévolat ? Sur vrijwilligerswerk.be, le site du Vlaams Steunpunt Vrijwilligerswerk, vous trouvez des offres pour bénévoles."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vrijwilligerswerk",
+          "url": "https://www.vlaanderen.be/werken/vrijwilligerswerk"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-006",
+      "objective": "VT1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "oefenkansen Nederlands"
+      ],
+      "prompt": {
+        "nl": "Je wil Nederlands oefenen buiten de lesuren. Waar vind je initiatieven in je buurt?",
+        "fr": "Vous voulez pratiquer le néerlandais en dehors des cours. Où trouvez-vous des initiatives près de chez vous ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Op de website ikdoemee.be",
+            "fr": "Sur le site ikdoemee.be"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Op de website van de belastingen",
+            "fr": "Sur le site des impôts"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen in je eigen school",
+            "fr": "Seulement dans votre propre école"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Op ikdoemee.be kun je zoeken naar initiatieven in je buurt om Nederlands te oefenen. Je kunt ook activiteiten met taaliconen zoeken, bijvoorbeeld op UiTinVlaanderen.",
+        "fr": "Sur ikdoemee.be, vous pouvez chercher des initiatives près de chez vous pour pratiquer le néerlandais. Vous pouvez aussi chercher des activités avec des pictogrammes de langue (taaliconen), par exemple sur UiTinVlaanderen."
+      },
+      "sources": [
+        {
+          "title": "Agentschap Integratie en Inburgering: Nederlands oefenen",
+          "url": "https://www.integratie-inburgering.be/nl/wat-kunnen-we-voor-jou-doen/wil-je-nederlands-leren-enof-oefenen/nederlands-oefenen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-007",
+      "objective": "VT1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "oefenkansen Nederlands"
+      ],
+      "prompt": {
+        "nl": "Hoe kun je thuis Nederlands oefenen?",
+        "fr": "Comment pouvez-vous pratiquer le néerlandais à la maison ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen met een privéleraar die elke dag bij je thuis langskomt",
+            "fr": "Seulement avec un professeur particulier qui vient chaque jour chez vous"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De krant lezen, televisie kijken of een app gebruiken",
+            "fr": "Lire le journal, regarder la télévision ou utiliser une app"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Dat kan niet zonder cursus",
+            "fr": "C'est impossible sans cours"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Thuis Nederlands oefenen kan heel makkelijk: lees de krant, kijk televisie, download apps.",
+        "fr": "Pratiquer le néerlandais à la maison est très simple : lisez le journal, regardez la télévision, téléchargez des apps."
+      },
+      "sources": [
+        {
+          "title": "Agentschap Integratie en Inburgering: Nederlands oefenen",
+          "url": "https://www.integratie-inburgering.be/nl/wat-kunnen-we-voor-jou-doen/wil-je-nederlands-leren-enof-oefenen/nederlands-oefenen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-008",
+      "objective": "VT1",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "belang van participatie"
+      ],
+      "prompt": {
+        "nl": "Waarom is meedoen aan activiteiten in je vrije tijd goed als je nieuw bent in België?",
+        "fr": "Pourquoi participer à des activités de loisirs est-il bon quand on est nouveau en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Omdat het verplicht is voor je verblijfskaart",
+            "fr": "Parce que c'est obligatoire pour votre carte de séjour"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Omdat je er een loon voor krijgt",
+            "fr": "Parce que vous êtes payé pour cela"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je leert mensen kennen en oefent Nederlands",
+            "fr": "Vous rencontrez des gens et pratiquez le néerlandais"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "In een vereniging, een sportclub of als vrijwilliger ontmoet je andere mensen en krijg je kansen om Nederlands te oefenen. Zo doe je mee in de samenleving.",
+        "fr": "Dans une association, un club de sport ou comme bénévole, vous rencontrez d'autres personnes et vous avez l'occasion de pratiquer le néerlandais. Vous participez ainsi à la société."
+      },
+      "sources": [
+        {
+          "title": "Agentschap Integratie en Inburgering: Onderwijsdoelen maatschappelijke oriëntatie",
+          "url": "https://www.integratie-inburgering.be/sites/default/files/2024-06/20240617_Onderwijsdoelen%20MO.pdf"
+        },
+        {
+          "title": "Agentschap Integratie en Inburgering: Nederlands oefenen",
+          "url": "https://www.integratie-inburgering.be/nl/wat-kunnen-we-voor-jou-doen/wil-je-nederlands-leren-enof-oefenen/nederlands-oefenen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "VT-009",
+      "objective": "VT1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "vrijetijdsbesteding"
+      ],
+      "prompt": {
+        "nl": "Welke feestdag viert Vlaanderen op 11 juli?",
+        "fr": "Quelle fête la Flandre célèbre-t-elle le 11 juillet ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De feestdag van de Vlaamse Gemeenschap",
+            "fr": "La fête de la Communauté flamande"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De nationale feestdag van België",
+            "fr": "La fête nationale de la Belgique"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De wapenstilstand van 1918",
+            "fr": "L'armistice de 1918"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "11 juli is de officiële feestdag van de Vlaamse Gemeenschap. De nationale feestdag van België is op 21 juli.",
+        "fr": "Le 11 juillet est la fête officielle de la Communauté flamande. La fête nationale belge a lieu le 21 juillet."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: 11 juli, feestdag van de Vlaamse Gemeenschap",
+          "url": "https://www.vlaanderen.be/uw-overheid/over-vlaanderen/11-juli-feestdag-van-de-vlaamse-gemeenschap"
+        },
+        {
+          "title": "Belgium.be: Nationale feestdagen in België",
+          "url": "https://www.belgium.be/nl/over_belgie/land/belgie_in_een_notendop/feestdagen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-010",
+      "objective": "VT1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "vrijetijdsbesteding"
+      ],
+      "prompt": {
+        "nl": "Welke dag is een wettelijke feestdag in België?",
+        "fr": "Quel jour est un jour férié légal en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "2 januari, de dag na Nieuwjaar",
+            "fr": "Le 2 janvier, le lendemain du Nouvel An"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "1 mei, de Dag van de Arbeid",
+            "fr": "Le 1er mai, la fête du Travail"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Elke eerste maandag van de maand",
+            "fr": "Chaque premier lundi du mois"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Wettelijke feestdagen zijn onder meer 1 januari, paasmaandag, 1 mei, 21 juli, 15 augustus, 1 november, 11 november en 25 december.",
+        "fr": "Les jours fériés légaux sont notamment le 1er janvier, le lundi de Pâques, le 1er mai, le 21 juillet, le 15 août, le 1er novembre, le 11 novembre et le 25 décembre."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Nationale feestdagen in België",
+          "url": "https://www.belgium.be/nl/over_belgie/land/belgie_in_een_notendop/feestdagen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-011",
+      "objective": "VT1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "vrijetijdsbesteding"
+      ],
+      "prompt": {
+        "nl": "Wanneer hebben kinderen in het basisonderwijs elke week een vrije namiddag?",
+        "fr": "Quand les enfants de l'enseignement fondamental ont-ils chaque semaine un après-midi libre ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Op maandagnamiddag",
+            "fr": "Le lundi après-midi"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Op vrijdagnamiddag",
+            "fr": "Le vendredi après-midi"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Op woensdagnamiddag",
+            "fr": "Le mercredi après-midi"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "In het basisonderwijs wordt les gegeven op vijf dagen per week. De woensdagnamiddag is vrij.",
+        "fr": "Dans l'enseignement fondamental, les cours se donnent cinq jours par semaine. Le mercredi après-midi est libre."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Schooljaar, schoolweek, schooldag in het basisonderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/schooljaar-schoolweek-schooldag/schooljaar-schoolweek-schooldag-basisonderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-012",
+      "objective": "VT2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "aanbod in je regio"
+      ],
+      "prompt": {
+        "nl": "Waar vind je de meest volledige vrijetijdsagenda van Vlaanderen en Brussel?",
+        "fr": "Où trouvez-vous l'agenda de loisirs le plus complet de Flandre et de Bruxelles ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Op UiTinVlaanderen",
+            "fr": "Sur UiTinVlaanderen"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Op Mijn Burgerprofiel",
+            "fr": "Sur Mijn Burgerprofiel"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Op Mijn Loopbaan",
+            "fr": "Sur Mijn Loopbaan"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Op UiTinVlaanderen vind je de meest volledige vrijetijdsagenda van Vlaanderen en Brussel, voor alle leeftijden. Je kunt filteren op plaats, datum en soort activiteit.",
+        "fr": "UiTinVlaanderen propose l'agenda de loisirs le plus complet de Flandre et de Bruxelles, pour tous les âges. Vous pouvez filtrer par lieu, date et type d'activité."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: UiTinVlaanderen",
+          "url": "https://www.vlaanderen.be/cultuur-sport-en-vrije-tijd/cultuur/uitinvlaanderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-013",
+      "objective": "VT2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "georganiseerd aanbod"
+      ],
+      "prompt": {
+        "nl": "Wat betekent het label Vlieg bij een activiteit?",
+        "fr": "Que signifie le label « Vlieg » sur une activité ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Dat ze alleen toegankelijk is voor volwassenen vanaf 18 jaar",
+            "fr": "Qu'elle est accessible seulement aux adultes à partir de 18 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Dat ze bedoeld is voor kinderen jonger dan 12 jaar",
+            "fr": "Qu'elle est destinée aux enfants de moins de 12 ans"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Dat ze buiten plaatsvindt",
+            "fr": "Qu'elle a lieu à l'extérieur"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Vlieg is een label dat het cultuuraanbod voor kinderen jonger dan 12 jaar zichtbaar maakt. Op UiTmetVlieg.be vinden kinderen en ouders activiteiten zoals muziek, theater, film en dans.",
+        "fr": "Vlieg est un label qui rend visible l'offre culturelle pour les enfants de moins de 12 ans. Sur UiTmetVlieg.be, enfants et parents trouvent des activités comme la musique, le théâtre, le cinéma et la danse."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: UiTinVlaanderen",
+          "url": "https://www.vlaanderen.be/cultuur-sport-en-vrije-tijd/cultuur/uitinvlaanderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-014",
+      "objective": "VT2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "kortingen"
+      ],
+      "prompt": {
+        "nl": "Wat is de UiTPAS?",
+        "fr": "Qu'est-ce que l'UiTPAS ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een abonnement voor de trein en de bus",
+            "fr": "Un abonnement pour le train et le bus"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een identiteitskaart voor kinderen",
+            "fr": "Une carte d'identité pour enfants"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een voordeelkaart waarmee je punten spaart voor vrijetijdsactiviteiten",
+            "fr": "Une carte d'avantages qui permet d'épargner des points pour les loisirs"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De UiTPAS is een voordeelkaart voor vrije tijd buitenshuis. Je spaart punten en ruilt die voor extra's, zoals kortingen, cadeaus of gratis tickets.",
+        "fr": "L'UiTPAS est une carte d'avantages pour les loisirs à l'extérieur. Vous épargnez des points et vous les échangez contre des extras, comme des réductions, des cadeaux ou des tickets gratuits."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: UiTPAS",
+          "url": "https://www.vlaanderen.be/uitpas"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-015",
+      "objective": "VT2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "kortingen"
+      ],
+      "prompt": {
+        "nl": "Wie krijgt met de UiTPAS een kortingstarief op activiteiten?",
+        "fr": "Qui obtient avec l'UiTPAS un tarif réduit sur les activités ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Mensen met een beperkt budget",
+            "fr": "Les personnes qui ont un budget limité"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen ambtenaren van de gemeente",
+            "fr": "Seulement les fonctionnaires de la commune"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Iedereen ouder dan 18 jaar",
+            "fr": "Toute personne de plus de 18 ans"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Mensen met een beperkt budget krijgen met de UiTPAS discreet een kortingstarief op UiTPAS-activiteiten in hun regio. Je vraagt de kaart aan in je gemeente, als die deelneemt.",
+        "fr": "Les personnes à budget limité obtiennent discrètement, avec l'UiTPAS, un tarif réduit sur les activités UiTPAS de leur région. Vous demandez la carte dans votre commune, si elle participe."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: UiTPAS",
+          "url": "https://www.vlaanderen.be/uitpas"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-016",
+      "objective": "VT2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "georganiseerd aanbod",
+        "aanbod in je regio"
+      ],
+      "prompt": {
+        "nl": "Hoe vind je een sportclub in je buurt?",
+        "fr": "Comment trouver un club de sport près de chez vous ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Via de Kruispuntbank van Ondernemingen",
+            "fr": "Via la Banque-Carrefour des Entreprises"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Via de Sportdatabank Vlaanderen",
+            "fr": "Via la Sportdatabank Vlaanderen"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Via de RVA",
+            "fr": "Via l'ONEM (RVA)"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "In de Sportdatabank Vlaanderen vind je een sportclub in je buurt die de sport van je keuze aanbiedt, met adres en contactgegevens. Er staan ongeveer 17.000 sportclubs in.",
+        "fr": "La Sportdatabank Vlaanderen (banque de données du sport) vous aide à trouver un club de sport près de chez vous pour le sport de votre choix, avec adresse et coordonnées. Elle contient environ 17 000 clubs."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Sportdatabank Vlaanderen",
+          "url": "https://www.vlaanderen.be/cultuur-sport-en-vrije-tijd/sport/sportdatabank-vlaanderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-017",
+      "objective": "VT2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "niet-georganiseerd aanbod",
+        "aanbod in je regio"
+      ],
+      "prompt": {
+        "nl": "Waar vind je de adressen en openingsuren van de openbare bibliotheken in Vlaanderen?",
+        "fr": "Où trouvez-vous les adresses et heures d'ouverture des bibliothèques publiques en Flandre ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Op de website van de NMBS",
+            "fr": "Sur le site de la NMBS (SNCB)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Op MyPension",
+            "fr": "Sur MyPension"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Op Bibliotheek.be",
+            "fr": "Sur Bibliotheek.be"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Op Bibliotheek.be vind je informatie over de Vlaamse openbare bibliotheken, zoals adressen, openingsuren en activiteiten.",
+        "fr": "Bibliotheek.be donne des informations sur les bibliothèques publiques flamandes, comme les adresses, les heures d'ouverture et les activités."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Boeken en bibliotheken",
+          "url": "https://www.vlaanderen.be/cultuur-sport-en-vrije-tijd/cultuur/boeken-en-bibliotheken"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-018",
+      "objective": "VT2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "georganiseerd aanbod"
+      ],
+      "prompt": {
+        "nl": "Waar vind je vakantiekampen voor kinderen in Vlaanderen en Brussel?",
+        "fr": "Où trouvez-vous des stages de vacances pour enfants en Flandre et à Bruxelles ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Op kampkompas.be",
+            "fr": "Sur kampkompas.be"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Op de website van de VDAB",
+            "fr": "Sur le site du VDAB"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij het ziekenfonds van je werkgever",
+            "fr": "À la mutualité de votre employeur"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Tijdens de schoolvakanties zijn er veel kampen voor kinderen en jongeren, van creatieve kampen tot sportkampen. Op kampkompas.be vind je vakantiekampen voor kinderen tot en met 18 jaar. Sport Vlaanderen organiseert ook sportkampen.",
+        "fr": "Pendant les vacances scolaires, il y a beaucoup de stages (kampen) pour enfants et jeunes, créatifs ou sportifs. Sur kampkompas.be, vous trouvez des stages de vacances pour les enfants jusqu'à 18 ans. Sport Vlaanderen organise aussi des stages sportifs."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Op kamp",
+          "url": "https://www.vlaanderen.be/cultuur-sport-en-vrije-tijd/jeugdwerking/op-kamp"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-019",
+      "objective": "VT2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "georganiseerd aanbod"
+      ],
+      "prompt": {
+        "nl": "Waar kun je in je vrije tijd muziek, dans, toneel of tekenen leren?",
+        "fr": "Où pouvez-vous apprendre pendant vos loisirs la musique, la danse, le théâtre ou le dessin ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "In een centrum voor basiseducatie",
+            "fr": "Dans un centre d'éducation de base"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "In een academie voor deeltijds kunstonderwijs",
+            "fr": "Dans une académie d'enseignement artistique à temps partiel"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij de VDAB",
+            "fr": "Au VDAB"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Kinderen, jongeren en volwassenen kunnen in hun vrije tijd naar een academie gaan. Het deeltijds kunstonderwijs heeft vier domeinen: beeldende en audiovisuele kunsten, dans, muziek en woordkunst-drama.",
+        "fr": "Enfants, jeunes et adultes peuvent aller à l'académie pendant leur temps libre. L'enseignement artistique à temps partiel compte quatre domaines : arts plastiques et audiovisuels, danse, musique et arts de la parole."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wegwijs in het deeltijds kunstonderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-deeltijds-kunstonderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-020",
+      "objective": "VT2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "kortingen",
+        "aanbod in je regio"
+      ],
+      "prompt": {
+        "nl": "Waar kun je een UiTPAS krijgen?",
+        "fr": "Où pouvez-vous obtenir un UiTPAS ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen in Brussel, in het stadhuis op de Grote Markt",
+            "fr": "Seulement à Bruxelles, à l'hôtel de ville de la Grand-Place"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij de Federale Pensioendienst",
+            "fr": "Au Service fédéral des Pensions"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "In je gemeente, als die deelneemt aan UiTPAS",
+            "fr": "Dans votre commune, si elle participe à UiTPAS"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Neemt je gemeente deel aan UiTPAS, dan kun je de kaart op verschillende plaatsen in je gemeente aanschaffen. Je kunt ze ook aanvragen via Mijn Burgerprofiel of de app van je gemeente.",
+        "fr": "Si votre commune participe à UiTPAS, vous pouvez acheter la carte à plusieurs endroits dans votre commune. Vous pouvez aussi la demander via Mijn Burgerprofiel ou l'app de votre commune."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: UiTPAS",
+          "url": "https://www.vlaanderen.be/uitpas"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VT-021",
+      "objective": "VT2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "georganiseerd aanbod",
+        "aanbod in je regio"
+      ],
+      "prompt": {
+        "nl": "Voor wie zijn de sportcentra van Sport Vlaanderen?",
+        "fr": "À qui s'adressent les centres sportifs de Sport Vlaanderen ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor iedereen, van jong tot oud en van beginner tot topsporter",
+            "fr": "À tout le monde, des jeunes aux aînés et du débutant au sportif de haut niveau"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen voor professionele sporters met een contract",
+            "fr": "Seulement aux sportifs professionnels sous contrat"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen voor scholen",
+            "fr": "Seulement aux écoles"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Sport Vlaanderen heeft 14 sportcentra verspreid over Vlaanderen. Iedereen is er welkom: individuele sporters, sportclubs, verenigingen, scholen en bedrijven.",
+        "fr": "Sport Vlaanderen a 14 centres sportifs répartis en Flandre. Tout le monde y est le bienvenu : sportifs individuels, clubs, associations, écoles et entreprises."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Plaatsen om te sporten",
+          "url": "https://www.vlaanderen.be/cultuur-sport-en-vrije-tijd/sport/plaatsen-om-te-sporten"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ]
+}

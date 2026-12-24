@@ -118,7 +118,7 @@
       "id": "VT",
       "slug": "vrije-tijd",
       "order": 11,
-      "status": "planned",
+      "status": "ready",
       "title": {
         "nl": "Vrije tijd",
         "fr": "Loisirs"
