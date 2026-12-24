@@ -1,0 +1,2005 @@
+{
+  "$schema": "../schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "SL",
+  "slug": "stad-en-land",
+  "title": {
+    "nl": "Stad en land",
+    "fr": "Ville et pays"
+  },
+  "summary": {
+    "nl": "Geschiedenis, bestuur, solidariteit en samenleven in België en Vlaanderen.",
+    "fr": "Histoire, institutions, solidarité et vie en société en Belgique et en Flandre."
+  },
+  "objectives": [
+    {
+      "id": "SL1",
+      "title": {
+        "nl": "Geschiedenis van België",
+        "fr": "Histoire de la Belgique"
+      },
+      "topics": [
+        "ontstaan van België",
+        "stemrecht",
+        "sociale strijd",
+        "wereldoorlogen",
+        "dekolonisatie",
+        "Europese integratie",
+        "migratie"
+      ]
+    },
+    {
+      "id": "SL2",
+      "title": {
+        "nl": "Rechtsstaat en democratie",
+        "fr": "État de droit et démocratie"
+      },
+      "topics": [
+        "parlementaire monarchie",
+        "scheiding der machten",
+        "grondrechten in de grondwet",
+        "+federale staat, gemeenschappen en gewesten",
+        "+verkiezingen",
+        "+talen en taalgebieden"
+      ]
+    },
+    {
+      "id": "SL3",
+      "title": {
+        "nl": "Solidariteit",
+        "fr": "Solidarité"
+      },
+      "topics": [
+        "belastingen",
+        "sociale bijdragen",
+        "sociale zekerheid",
+        "solidariteit via de overheid",
+        "solidariteit tussen burgers"
+      ]
+    },
+    {
+      "id": "SL4",
+      "title": {
+        "nl": "Diversiteit",
+        "fr": "Diversité"
+      },
+      "topics": [
+        "diversiteit in de samenleving",
+        "verbod op discriminatie",
+        "dialoog",
+        "racisme herkennen en melden"
+      ]
+    },
+    {
+      "id": "SL5",
+      "title": {
+        "nl": "Participatie",
+        "fr": "Participation"
+      },
+      "topics": [
+        "onderwijs",
+        "arbeidsmarkt",
+        "vrijwilligerswerk",
+        "verenigingsleven",
+        "vrije tijd",
+        "ondersteunende instanties"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "SL-L01",
+      "objective": "SL1",
+      "topics": [
+        "ontstaan van België",
+        "stemrecht",
+        "Europese integratie",
+        "migratie"
+      ],
+      "title": {
+        "nl": "België sinds 1830",
+        "fr": "La Belgique depuis 1830"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "België werd onafhankelijk in 1830. De grondwet dateert van 1831.",
+            "fr": "La Belgique est devenue indépendante en 1830. La Constitution date de 1831."
+          },
+          "term": {
+            "nl": "de onafhankelijkheid",
+            "fr": "l'indépendance"
+          }
+        },
+        {
+          "text": {
+            "nl": "De nationale feestdag is 21 juli.",
+            "fr": "La fête nationale est le 21 juillet."
+          },
+          "term": {
+            "nl": "de nationale feestdag",
+            "fr": "la fête nationale"
+          }
+        },
+        {
+          "text": {
+            "nl": "Eerst mochten alleen mannen stemmen die genoeg belastingen betaalden. Sinds 1919 heeft elke man één stem.",
+            "fr": "Au début, seuls les hommes qui payaient assez d'impôts votaient. Depuis 1919, chaque homme a une voix."
+          },
+          "term": {
+            "nl": "het stemrecht",
+            "fr": "le droit de vote"
+          }
+        },
+        {
+          "text": {
+            "nl": "Vrouwen kregen in 1948 algemeen stemrecht.",
+            "fr": "Les femmes ont obtenu le suffrage universel en 1948."
+          },
+          "term": {
+            "nl": "het vrouwenstemrecht",
+            "fr": "le droit de vote des femmes"
+          }
+        },
+        {
+          "text": {
+            "nl": "België is sinds 1958 lid van wat nu de Europese Unie is.",
+            "fr": "La Belgique est membre depuis 1958 de ce qui est aujourd'hui l'Union européenne."
+          },
+          "term": {
+            "nl": "de Europese Unie",
+            "fr": "l'Union européenne"
+          }
+        },
+        {
+          "text": {
+            "nl": "In 1964 sloot België akkoorden met Marokko en Turkije om arbeiders te laten komen.",
+            "fr": "En 1964, la Belgique a conclu des accords avec le Maroc et la Turquie pour faire venir des travailleurs."
+          },
+          "term": {
+            "nl": "de arbeidsmigratie",
+            "fr": "la migration de travail"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Belgium.be: Geschiedenis",
+          "url": "https://www.belgium.be/nl/over_belgie/land/geschiedenis"
+        },
+        {
+          "title": "Belgium.be: De eerste, unitaire grondwet",
+          "url": "https://www.belgium.be/nl/over_belgie/land/geschiedenis/belgie_vanaf_1830/ontstaan_en_groei/eerste_unitaire_grondwet"
+        },
+        {
+          "title": "Senaat: 1919, eindelijk één man, één stem",
+          "url": "https://www.senate.be/home/sections/geschiedenis_en_erfgoed/AES-SU/art-1-0_nl.html"
+        },
+        {
+          "title": "Senaat: Het stemrecht voor vrouwen",
+          "url": "https://www.senate.be/home/sections/geschiedenis_en_erfgoed/AES-SU/art-5-6_nl.html"
+        },
+        {
+          "title": "Europese Unie: landenprofiel België",
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/belgium_fr"
+        },
+        {
+          "title": "FOD Buitenlandse Zaken: 60 ans d'immigration turque et marocaine en Belgique",
+          "url": "https://diplomatie.belgium.be/fr/politique/themes-politiques/sous-la-loupe/60-ans-dimmigration-turque-et-marocaine-en-belgique"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-L02",
+      "objective": "SL2",
+      "topics": [
+        "parlementaire monarchie",
+        "scheiding der machten",
+        "+federale staat, gemeenschappen en gewesten"
+      ],
+      "title": {
+        "nl": "Hoe België bestuurd wordt",
+        "fr": "Comment la Belgique est gouvernée"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "België is een federale staat met drie gemeenschappen en drie gewesten.",
+            "fr": "La Belgique est un État fédéral avec trois communautés et trois régions."
+          },
+          "term": {
+            "nl": "de federale staat",
+            "fr": "l'État fédéral"
+          }
+        },
+        {
+          "text": {
+            "nl": "De gemeenschappen beslissen over taal, onderwijs en cultuur. De gewesten over hun grondgebied en werk.",
+            "fr": "Les communautés décident de la langue, de l'enseignement et de la culture. Les régions de leur territoire et de l'emploi."
+          },
+          "term": {
+            "nl": "de bevoegdheid",
+            "fr": "la compétence"
+          }
+        },
+        {
+          "text": {
+            "nl": "Er zijn drie machten: de wetgevende, de uitvoerende en de rechterlijke macht.",
+            "fr": "Il y a trois pouvoirs : législatif, exécutif et judiciaire."
+          },
+          "term": {
+            "nl": "de scheiding der machten",
+            "fr": "la séparation des pouvoirs"
+          }
+        },
+        {
+          "text": {
+            "nl": "Het parlement maakt de wetten. De regering voert ze uit. Hoven en rechtbanken doen uitspraak over geschillen.",
+            "fr": "Le parlement fait les lois. Le gouvernement les exécute. Les cours et tribunaux tranchent les litiges."
+          },
+          "term": {
+            "nl": "het parlement",
+            "fr": "le parlement"
+          }
+        },
+        {
+          "text": {
+            "nl": "De koning ondertekent de wetten, samen met een minister. De minister is verantwoordelijk.",
+            "fr": "Le Roi signe les lois avec un ministre. C'est le ministre qui est responsable."
+          },
+          "term": {
+            "nl": "de koning",
+            "fr": "le Roi"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Belgium.be: België, een federale staat",
+          "url": "https://www.belgium.be/nl/over_belgie/overheid/federale_staat"
+        },
+        {
+          "title": "Belgium.be: De federale staat (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/de_federale_staat"
+        },
+        {
+          "title": "Belgium.be: België (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/belgie"
+        },
+        {
+          "title": "Belgium.be: De drie machten",
+          "url": "https://www.belgium.be/nl/over_belgie/overheid/democratie/drie_machten"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-L03",
+      "objective": "SL3",
+      "topics": [
+        "sociale bijdragen",
+        "sociale zekerheid",
+        "belastingen"
+      ],
+      "title": {
+        "nl": "Solidariteit",
+        "fr": "La solidarité"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Werknemers en werkgevers betalen bijdragen voor de sociale zekerheid.",
+            "fr": "Les travailleurs et les employeurs paient des cotisations pour la sécurité sociale."
+          },
+          "term": {
+            "nl": "de sociale bijdrage",
+            "fr": "la cotisation sociale"
+          }
+        },
+        {
+          "text": {
+            "nl": "De sociale zekerheid geeft een vervangingsinkomen bij werkloosheid, arbeidsongeschiktheid of pensioen.",
+            "fr": "La sécurité sociale donne un revenu de remplacement en cas de chômage, d'incapacité de travail ou de pension."
+          },
+          "term": {
+            "nl": "het vervangingsinkomen",
+            "fr": "le revenu de remplacement"
+          }
+        },
+        {
+          "text": {
+            "nl": "Bij zwartwerk worden geen belastingen en bijdragen betaald. De werknemer is niet verzekerd.",
+            "fr": "Dans le travail au noir, ni impôts ni cotisations ne sont payés. Le travailleur n'est pas assuré."
+          },
+          "term": {
+            "nl": "het zwartwerk",
+            "fr": "le travail au noir"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "FOD Sociale Zekerheid: Financiering",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid/financiering"
+        },
+        {
+          "title": "FOD Sociale Zekerheid: Mijn sociale zekerheid",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid/mijn-sociale-zekerheid"
+        },
+        {
+          "title": "Vlaanderen.be: Zwartwerk en sociale fraude",
+          "url": "https://www.vlaanderen.be/werken/zwartwerk-en-sociale-fraude"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-L04",
+      "objective": "SL4",
+      "topics": [
+        "verbod op discriminatie",
+        "racisme herkennen en melden",
+        "diversiteit in de samenleving"
+      ],
+      "title": {
+        "nl": "Samenleven in diversiteit",
+        "fr": "Vivre ensemble dans la diversité"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Discriminatie is bij wet verboden in België.",
+            "fr": "La discrimination est interdite par la loi en Belgique."
+          },
+          "term": {
+            "nl": "de discriminatie",
+            "fr": "la discrimination"
+          }
+        },
+        {
+          "text": {
+            "nl": "Beschermde kenmerken zijn onder meer huidskleur, leeftijd, handicap en seksuele oriëntatie.",
+            "fr": "Les caractéristiques protégées sont notamment la couleur de peau, l'âge, le handicap et l'orientation sexuelle."
+          },
+          "term": {
+            "nl": "het beschermd kenmerk",
+            "fr": "la caractéristique protégée"
+          }
+        },
+        {
+          "text": {
+            "nl": "De antiracismewet verbiedt ook het aanzetten tot haat.",
+            "fr": "La loi antiracisme interdit aussi l'incitation à la haine."
+          },
+          "term": {
+            "nl": "de antiracismewet",
+            "fr": "la loi antiracisme"
+          }
+        },
+        {
+          "text": {
+            "nl": "Discriminatie melden kan bij het Vlaams Mensenrechteninstituut of bij Unia.",
+            "fr": "On peut signaler une discrimination au Vlaams Mensenrechteninstituut ou à Unia."
+          },
+          "term": {
+            "nl": "melden",
+            "fr": "signaler"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Unia: Wat is discriminatie?",
+          "url": "https://www.unia.be/nl/discriminatie-begrijpen"
+        },
+        {
+          "title": "Unia: 45 jaar Antiracismewet",
+          "url": "https://www.unia.be/nl/actua/45-ans-loi-antiracisme-protection-toujours-essentielle"
+        },
+        {
+          "title": "Vlaanderen.be: Discriminatie melden",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/conflicten-en-misdrijven/hulp-en-melding/discriminatie-melden"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-L05",
+      "objective": "SL5",
+      "topics": [
+        "vrijwilligerswerk",
+        "verenigingsleven"
+      ],
+      "title": {
+        "nl": "Meedoen",
+        "fr": "Participer"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Vrijwilligerswerk doe je onbetaald, vrijwillig en voor een organisatie zonder winstdoel.",
+            "fr": "Le bénévolat se fait sans salaire, de son plein gré et pour une organisation sans but lucratif."
+          },
+          "term": {
+            "nl": "het vrijwilligerswerk",
+            "fr": "le bénévolat"
+          }
+        },
+        {
+          "text": {
+            "nl": "Je mag een onkostenvergoeding krijgen, volgens strikte regels.",
+            "fr": "Vous pouvez recevoir un défraiement, selon des règles strictes."
+          },
+          "term": {
+            "nl": "de onkostenvergoeding",
+            "fr": "le défraiement"
+          }
+        },
+        {
+          "text": {
+            "nl": "De grondwet garandeert de vrijheid om een vereniging op te richten.",
+            "fr": "La Constitution garantit la liberté de créer une association."
+          },
+          "term": {
+            "nl": "de vereniging",
+            "fr": "l'association"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vrijwilligerswerk",
+          "url": "https://www.vlaanderen.be/werken/vrijwilligerswerk"
+        },
+        {
+          "title": "Belgium.be: De eerste, unitaire grondwet",
+          "url": "https://www.belgium.be/nl/over_belgie/land/geschiedenis/belgie_vanaf_1830/ontstaan_en_groei/eerste_unitaire_grondwet"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ],
+  "questions": [
+    {
+      "id": "SL-001",
+      "objective": "SL1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "ontstaan van België"
+      ],
+      "prompt": {
+        "nl": "In welk jaar werd België onafhankelijk?",
+        "fr": "En quelle année la Belgique est-elle devenue indépendante ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "In 1914",
+            "fr": "En 1914"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "In 1830",
+            "fr": "En 1830"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "In 1958",
+            "fr": "En 1958"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "België werd in 1830 onafhankelijk. In 1831 keurde het Nationaal Congres de grondwet goed: België werd een parlementaire monarchie.",
+        "fr": "La Belgique est devenue indépendante en 1830. En 1831, le Congrès national a adopté la Constitution : la Belgique est devenue une monarchie parlementaire."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: België, een federale staat",
+          "url": "https://www.belgium.be/nl/over_belgie/overheid/federale_staat"
+        },
+        {
+          "title": "Belgium.be: Geschiedenis",
+          "url": "https://www.belgium.be/nl/over_belgie/land/geschiedenis"
+        },
+        {
+          "title": "Belgium.be: De eerste, unitaire grondwet",
+          "url": "https://www.belgium.be/nl/over_belgie/land/geschiedenis/belgie_vanaf_1830/ontstaan_en_groei/eerste_unitaire_grondwet"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-002",
+      "objective": "SL1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "ontstaan van België"
+      ],
+      "prompt": {
+        "nl": "Wanneer is de nationale feestdag van België?",
+        "fr": "Quand a lieu la fête nationale de la Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Op 11 juli",
+            "fr": "Le 11 juillet"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Op 11 november",
+            "fr": "Le 11 novembre"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Op 21 juli",
+            "fr": "Le 21 juillet"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De nationale feestdag van België is op 21 juli. 11 juli is de feestdag van de Vlaamse Gemeenschap. Op 11 november wordt de wapenstilstand van 1918 herdacht.",
+        "fr": "La fête nationale belge a lieu le 21 juillet. Le 11 juillet est la fête de la Communauté flamande. Le 11 novembre commémore l'armistice de 1918."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: België (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/belgie"
+        },
+        {
+          "title": "Belgium.be: Nationale feestdagen in België",
+          "url": "https://www.belgium.be/nl/over_belgie/land/belgie_in_een_notendop/feestdagen"
+        },
+        {
+          "title": "Vlaanderen.be: 11 juli, feestdag van de Vlaamse Gemeenschap",
+          "url": "https://www.vlaanderen.be/uw-overheid/over-vlaanderen/11-juli-feestdag-van-de-vlaamse-gemeenschap"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-003",
+      "objective": "SL1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "stemrecht"
+      ],
+      "prompt": {
+        "nl": "Wie mocht stemmen onder de eerste grondwet van 1831?",
+        "fr": "Qui pouvait voter sous la première Constitution de 1831 ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen mannen die genoeg belastingen betaalden",
+            "fr": "Seulement les hommes qui payaient assez d'impôts"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alle mannen en vrouwen vanaf de leeftijd van 21 jaar",
+            "fr": "Tous les hommes et toutes les femmes à partir de l'âge de 21 ans"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alle inwoners, ook kinderen",
+            "fr": "Tous les habitants, même les enfants"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De eerste grondwet werkte met een cijnskiesstelsel: je moest een bepaald bedrag aan belastingen betalen om te mogen kiezen. Daardoor had maar een heel kleine groep stemrecht.",
+        "fr": "La première Constitution appliquait le suffrage censitaire (cijnskiesstelsel) : il fallait payer un certain montant d'impôts pour pouvoir voter. Seul un très petit groupe avait donc le droit de vote."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: De eerste, unitaire grondwet",
+          "url": "https://www.belgium.be/nl/over_belgie/land/geschiedenis/belgie_vanaf_1830/ontstaan_en_groei/eerste_unitaire_grondwet"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-004",
+      "objective": "SL1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "stemrecht"
+      ],
+      "prompt": {
+        "nl": "Sinds wanneer geldt bij parlementsverkiezingen het principe 'één man, één stem'?",
+        "fr": "Depuis quand le principe « un homme, une voix » s'applique-t-il aux élections législatives ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Sinds 1830",
+            "fr": "Depuis 1830"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Sinds 1919",
+            "fr": "Depuis 1919"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Sinds 1993",
+            "fr": "Depuis 1993"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Op 16 november 1919, kort na de Eerste Wereldoorlog, konden alle Belgische mannen voor het eerst stemmen volgens het principe 'één man, één stem'. Dat is het algemeen enkelvoudig stemrecht.",
+        "fr": "Le 16 novembre 1919, peu après la Première Guerre mondiale, tous les hommes belges ont pu voter pour la première fois selon le principe « un homme, une voix ». C'est le suffrage universel pur et simple."
+      },
+      "sources": [
+        {
+          "title": "Senaat: 1919, eindelijk één man, één stem",
+          "url": "https://www.senate.be/home/sections/geschiedenis_en_erfgoed/AES-SU/art-1-0_nl.html"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-005",
+      "objective": "SL1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "stemrecht"
+      ],
+      "prompt": {
+        "nl": "In welk jaar kregen vrouwen in België algemeen stemrecht voor het parlement?",
+        "fr": "En quelle année les femmes ont-elles obtenu le suffrage universel pour le parlement en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "In 1919",
+            "fr": "En 1919"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "In 1831",
+            "fr": "En 1831"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "In 1948",
+            "fr": "En 1948"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De wet die vrouwen algemeen stemrecht geeft, werd goedgekeurd op 27 maart 1948. Voor de gemeenteraad mochten vrouwen al sinds 1920 stemmen.",
+        "fr": "La loi qui accorde le suffrage universel aux femmes a été adoptée le 27 mars 1948. Aux élections communales, les femmes votaient déjà depuis 1920."
+      },
+      "sources": [
+        {
+          "title": "Senaat: Het stemrecht voor vrouwen",
+          "url": "https://www.senate.be/home/sections/geschiedenis_en_erfgoed/AES-SU/art-5-6_nl.html"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-006",
+      "objective": "SL1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "wereldoorlogen"
+      ],
+      "prompt": {
+        "nl": "Wat herdenkt België op de feestdag van 11 november?",
+        "fr": "Que commémore la Belgique le jour férié du 11 novembre ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De wapenstilstand van 1918",
+            "fr": "L'armistice de 1918"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De onafhankelijkheid van België in 1830",
+            "fr": "L'indépendance de la Belgique en 1830"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De invoering van de euro",
+            "fr": "L'introduction de l'euro"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "11 november is een wettelijke feestdag: op die dag wordt de wapenstilstand van 1918 herdacht.",
+        "fr": "Le 11 novembre est un jour férié légal : on y commémore l'armistice de 1918."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Nationale feestdagen in België",
+          "url": "https://www.belgium.be/nl/over_belgie/land/belgie_in_een_notendop/feestdagen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-007",
+      "objective": "SL1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "Europese integratie"
+      ],
+      "prompt": {
+        "nl": "Sinds wanneer is België lid van wat nu de Europese Unie is?",
+        "fr": "Depuis quand la Belgique est-elle membre de ce qui est aujourd'hui l'Union européenne ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Sinds 1995",
+            "fr": "Depuis 1995"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Sinds 1958",
+            "fr": "Depuis 1958"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Sinds 2002",
+            "fr": "Depuis 2002"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "België is lid sinds 1 januari 1958. Het hoort bij de zes landen die de Europese Economische Gemeenschap oprichtten. België betaalt met de euro en is lid van de Schengenruimte.",
+        "fr": "La Belgique est membre depuis le 1er janvier 1958. Elle fait partie des six pays qui ont créé la Communauté économique européenne. Elle utilise l'euro et fait partie de l'espace Schengen."
+      },
+      "sources": [
+        {
+          "title": "Europese Unie: landenprofiel België",
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/belgium_fr"
+        },
+        {
+          "title": "Europese Commissie: Introductie in de EU",
+          "url": "https://netherlands.representation.ec.europa.eu/over-ons/introductie-de-eu_nl"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-008",
+      "objective": "SL1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "migratie"
+      ],
+      "prompt": {
+        "nl": "Met welke landen sloot België in 1964 akkoorden om arbeiders te laten komen?",
+        "fr": "Avec quels pays la Belgique a-t-elle conclu en 1964 des accords pour faire venir des travailleurs ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Met Italië en Spanje",
+            "fr": "Avec l'Italie et l'Espagne"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Met Congo en Rwanda",
+            "fr": "Avec le Congo et le Rwanda"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Met Marokko en Turkije",
+            "fr": "Avec le Maroc et la Turquie"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Na de Tweede Wereldoorlog had de Belgische economie arbeiders nodig. België sloot een eerste akkoord met Italië in 1946, later met Spanje en Griekenland. In 1964 volgden akkoorden met Marokko en Turkije.",
+        "fr": "Après la Seconde Guerre mondiale, l'économie belge avait besoin de travailleurs. La Belgique a conclu un premier accord avec l'Italie en 1946, puis avec l'Espagne et la Grèce. En 1964 ont suivi les accords avec le Maroc et la Turquie."
+      },
+      "sources": [
+        {
+          "title": "FOD Buitenlandse Zaken: 60 ans d'immigration turque et marocaine en Belgique",
+          "url": "https://diplomatie.belgium.be/fr/politique/themes-politiques/sous-la-loupe/60-ans-dimmigration-turque-et-marocaine-en-belgique"
+        },
+        {
+          "title": "Agentschap Integratie en Inburgering: Tijdslijn migratiegeschiedenis",
+          "url": "https://www.integratie-inburgering.be/sites/default/files/2021-11/Tijdslijn-migratiegeschiedenis.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-009",
+      "objective": "SL2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+federale staat, gemeenschappen en gewesten"
+      ],
+      "prompt": {
+        "nl": "Wat zegt het eerste artikel van de Belgische grondwet?",
+        "fr": "Que dit le premier article de la Constitution belge ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "België is een federale staat, samengesteld uit de gemeenschappen en de gewesten",
+            "fr": "La Belgique est un État fédéral qui se compose des communautés et des régions"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "België is een republiek met een president",
+            "fr": "La Belgique est une république avec un président"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "België is één staat zonder regio's",
+            "fr": "La Belgique est un seul État sans régions"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Tussen 1970 en 1993 werd België via staatshervormingen een federale staat. De macht om te beslissen is verdeeld over de federale overheid, de gemeenschappen en de gewesten.",
+        "fr": "Entre 1970 et 1993, des réformes de l'État ont fait de la Belgique un État fédéral. Le pouvoir de décision est réparti entre l'autorité fédérale, les communautés et les régions."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: België, een federale staat",
+          "url": "https://www.belgium.be/nl/over_belgie/overheid/federale_staat"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-010",
+      "objective": "SL2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+federale staat, gemeenschappen en gewesten"
+      ],
+      "prompt": {
+        "nl": "Welke drie gemeenschappen telt België?",
+        "fr": "Quelles sont les trois communautés de la Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De Vlaamse, de Waalse en de Brusselse Gemeenschap",
+            "fr": "Les Communautés flamande, wallonne et bruxelloise"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De Vlaamse, de Franse en de Duitstalige Gemeenschap",
+            "fr": "Les Communautés flamande, française et germanophone"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De Nederlandse, de Franse en de Engelse Gemeenschap",
+            "fr": "Les Communautés néerlandaise, française et anglaise"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "België heeft drie gemeenschappen (Vlaamse, Franse, Duitstalige) en drie gewesten (Vlaams, Waals, Brussels Hoofdstedelijk). De gemeenschappen hangen samen met taal en cultuur, de gewesten met het grondgebied en de economie.",
+        "fr": "La Belgique a trois communautés (flamande, française, germanophone) et trois régions (flamande, wallonne, Bruxelles-Capitale). Les communautés sont liées à la langue et à la culture, les régions au territoire et à l'économie."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: België, een federale staat",
+          "url": "https://www.belgium.be/nl/over_belgie/overheid/federale_staat"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-011",
+      "objective": "SL2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+federale staat, gemeenschappen en gewesten"
+      ],
+      "prompt": {
+        "nl": "Welke overheid is bevoegd voor het onderwijs?",
+        "fr": "Quelle autorité est compétente pour l'enseignement ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De federale overheid",
+            "fr": "L'autorité fédérale"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De provincies",
+            "fr": "Les provinces"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De gemeenschappen",
+            "fr": "Les communautés"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De gemeenschappen zijn bevoegd voor cultuur, onderwijs, het gebruik van talen en persoonsgebonden zaken zoals gezondheidsbeleid en hulp aan personen.",
+        "fr": "Les communautés sont compétentes pour la culture, l'enseignement, l'emploi des langues et les matières liées aux personnes, comme la politique de santé et l'aide aux personnes."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: De bevoegdheden van de gemeenschappen",
+          "url": "https://www.belgium.be/nl/over_belgie/overheid/gemeenschappen/bevoegdheden"
+        },
+        {
+          "title": "Belgium.be: België (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/belgie"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-012",
+      "objective": "SL2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "scheiding der machten"
+      ],
+      "prompt": {
+        "nl": "Welke macht maakt de wetten en controleert de regering?",
+        "fr": "Quel pouvoir fait les lois et contrôle le gouvernement ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De wetgevende macht",
+            "fr": "Le pouvoir législatif"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De uitvoerende macht",
+            "fr": "Le pouvoir exécutif"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De rechterlijke macht",
+            "fr": "Le pouvoir judiciaire"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De staatsmacht is verdeeld over drie machten. De wetgevende macht (het parlement) maakt de wetten en controleert de uitvoerende macht. De uitvoerende macht (de regering) bestuurt het land. De rechterlijke macht (hoven en rechtbanken) doet uitspraak over geschillen.",
+        "fr": "Le pouvoir de l'État est réparti entre trois pouvoirs. Le pouvoir législatif (le parlement) fait les lois et contrôle le pouvoir exécutif. Le pouvoir exécutif (le gouvernement) dirige le pays. Le pouvoir judiciaire (les cours et tribunaux) tranche les litiges."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: De drie machten",
+          "url": "https://www.belgium.be/nl/over_belgie/overheid/democratie/drie_machten"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-013",
+      "objective": "SL2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "scheiding der machten"
+      ],
+      "prompt": {
+        "nl": "Waarom is de staatsmacht in België verdeeld over drie machten?",
+        "fr": "Pourquoi le pouvoir de l'État est-il réparti entre trois pouvoirs en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Omdat het land drie officiële talen heeft",
+            "fr": "Parce que le pays a trois langues officielles"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Omdat elke macht de andere controleert en beperkt",
+            "fr": "Parce que chaque pouvoir contrôle et limite les autres"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Omdat de koning dat elk jaar zo beslist",
+            "fr": "Parce que le Roi le décide chaque année"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Elke macht controleert en beperkt de andere machten. De rechterlijke macht controleert bijvoorbeeld of de daden van de uitvoerende macht wettelijk zijn.",
+        "fr": "Chaque pouvoir contrôle et limite les autres. Le pouvoir judiciaire contrôle par exemple la légalité des actes du pouvoir exécutif."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: De drie machten",
+          "url": "https://www.belgium.be/nl/over_belgie/overheid/democratie/drie_machten"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-014",
+      "objective": "SL2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "parlementaire monarchie"
+      ],
+      "prompt": {
+        "nl": "Wat is de rol van de koning bij een wet?",
+        "fr": "Quel est le rôle du Roi dans une loi ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Hij schrijft de wet en stemt erover in het parlement",
+            "fr": "Il écrit la loi et la vote au parlement"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Hij kan elke wet alleen afschaffen",
+            "fr": "Il peut supprimer seul n'importe quelle loi"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Hij ondertekent de wet, samen met een minister",
+            "fr": "Il signe la loi, avec un ministre"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De koning ondertekent de wetten, maar hij beslist niet alleen: een minister moet de wet ook ondertekenen. De minister is verantwoordelijk, niet de koning. De koning staat voor de eenheid van België.",
+        "fr": "Le Roi signe les lois, mais il ne décide pas seul : un ministre doit aussi signer. C'est le ministre qui est responsable, pas le Roi. Le Roi représente l'unité de la Belgique."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: De federale staat (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/de_federale_staat"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-015",
+      "objective": "SL2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "parlementaire monarchie",
+        "+verkiezingen"
+      ],
+      "prompt": {
+        "nl": "Wie kiest de leden van de Kamer van volksvertegenwoordigers?",
+        "fr": "Qui élit les membres de la Chambre des représentants ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De burgers",
+            "fr": "Les citoyens"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De koning",
+            "fr": "Le Roi"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De ministers van de federale regering",
+            "fr": "Les ministres du gouvernement fédéral"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De burgers kiezen de leden van de Kamer van volksvertegenwoordigers. De Kamer stemt over de wetten en controleert de federale regering. De leden van de Senaat worden niet door de burgers gekozen, maar door de gemeenschappen en de gewesten.",
+        "fr": "Les citoyens élisent les membres de la Chambre des représentants. La Chambre vote les lois et contrôle le gouvernement fédéral. Les membres du Sénat ne sont pas élus par les citoyens, mais choisis par les communautés et les régions."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: De federale staat (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/de_federale_staat"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-016",
+      "objective": "SL2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "grondrechten in de grondwet"
+      ],
+      "prompt": {
+        "nl": "Welk recht staat sinds 1831 in de Belgische grondwet?",
+        "fr": "Quel droit figure depuis 1831 dans la Constitution belge ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De overheid kiest één godsdienst voor alle inwoners",
+            "fr": "L'État choisit une seule religion pour tous les habitants"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Iedereen mag vrij zijn mening uiten en zijn godsdienst kiezen",
+            "fr": "Chacun peut exprimer librement son opinion et choisir sa religion"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen wie belastingen betaalt, is gelijk voor de wet",
+            "fr": "Seuls ceux qui paient des impôts sont égaux devant la loi"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "De grondwet garandeert rechten en vrijheden: alle Belgen zijn gelijk voor de wet, iedereen mag vrij zijn mening uiten en de godsdienst belijden die hij wil. Ook de vrijheid van onderwijs, van drukpers, van vergadering en van vereniging staan erin.",
+        "fr": "La Constitution garantit des droits et libertés : tous les Belges sont égaux devant la loi, chacun peut exprimer librement son opinion et pratiquer la religion qu'il veut. La liberté d'enseignement, de la presse, de réunion et d'association y figurent aussi."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: De eerste, unitaire grondwet",
+          "url": "https://www.belgium.be/nl/over_belgie/land/geschiedenis/belgie_vanaf_1830/ontstaan_en_groei/eerste_unitaire_grondwet"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-017",
+      "objective": "SL2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+verkiezingen"
+      ],
+      "prompt": {
+        "nl": "Wat geldt bij verkiezingen voor de Kamer in België?",
+        "fr": "Quelle règle vaut pour les élections de la Chambre en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De stemming is openbaar: iedereen ziet voor wie je stemt",
+            "fr": "Le vote est public : tout le monde voit pour qui vous votez"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen wie belastingen betaalt, mag stemmen",
+            "fr": "Seuls ceux qui paient des impôts peuvent voter"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De stemming is geheim en verplicht",
+            "fr": "Le vote est secret et obligatoire"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De grondbeginselen staan in de grondwet: algemeen kiesstelsel, één stem per kiezer, de stemming is geheim en verplicht. Voor de lokale en provinciale verkiezingen in Vlaanderen is de opkomstplicht afgeschaft.",
+        "fr": "Les principes de base figurent dans la Constitution : suffrage universel, une voix par électeur, vote secret et obligatoire. Pour les élections locales et provinciales en Flandre, l'obligation de se présenter a été supprimée."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Verkiezingen",
+          "url": "https://www.belgium.be/nl/over_belgie/overheid/democratie/verkiezingen"
+        },
+        {
+          "title": "Vlaanderen.be: Stemrecht",
+          "url": "https://www.vlaanderen.be/stemrecht"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-018",
+      "objective": "SL2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+verkiezingen"
+      ],
+      "prompt": {
+        "nl": "Kan een niet-Belg stemmen bij de gemeenteraadsverkiezingen?",
+        "fr": "Un non-Belge peut-il voter aux élections communales ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, onder voorwaarden en na registratie als kiezer",
+            "fr": "Oui, sous conditions et après s'être inscrit comme électeur"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, alleen Belgen mogen in België stemmen",
+            "fr": "Non, seuls les Belges peuvent voter en Belgique"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, en ook voor het federale parlement",
+            "fr": "Oui, et aussi pour le parlement fédéral"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Niet-Belgische EU-burgers mogen stemmen bij gemeenteraadsverkiezingen als ze zich registreren. Niet-EU-burgers kunnen dat ook als ze aan extra voorwaarden voldoen. Belgische kiezers kunnen stemmen voor alle verkiezingen.",
+        "fr": "Les citoyens de l'UE non belges peuvent voter aux élections communales s'ils s'inscrivent. Les citoyens hors UE le peuvent aussi s'ils remplissent des conditions supplémentaires. Les électeurs belges peuvent voter à toutes les élections."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Stemrecht",
+          "url": "https://www.vlaanderen.be/stemrecht"
+        },
+        {
+          "title": "Belgium.be: Verkiezingen",
+          "url": "https://www.belgium.be/nl/over_belgie/overheid/democratie/verkiezingen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-019",
+      "objective": "SL2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+talen en taalgebieden"
+      ],
+      "prompt": {
+        "nl": "Wat zijn de drie officiële talen van België?",
+        "fr": "Quelles sont les trois langues officielles de la Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nederlands, Frans en Engels",
+            "fr": "Le néerlandais, le français et l'anglais"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nederlands, Frans en Duits",
+            "fr": "Le néerlandais, le français et l'allemand"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Vlaams, Waals en Brussels",
+            "fr": "Le flamand, le wallon et le bruxellois"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "België heeft drie officiële talen: Nederlands, Frans en Duits. Het land is ingedeeld in vier taalgebieden: het Nederlandse, het Franse, het Duitse en het tweetalige gebied Brussel-Hoofdstad.",
+        "fr": "La Belgique a trois langues officielles : le néerlandais, le français et l'allemand. Le pays est divisé en quatre régions linguistiques : néerlandaise, française, allemande et la région bilingue de Bruxelles-Capitale."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: België (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/belgie"
+        },
+        {
+          "title": "Vlaanderen.be: Taalwetwijzer",
+          "url": "https://www.vlaanderen.be/uw-overheid/over-vlaanderen/taalwetwijzer"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-020",
+      "objective": "SL2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+federale staat, gemeenschappen en gewesten"
+      ],
+      "prompt": {
+        "nl": "Welk bestuursniveau staat het dichtst bij de burger?",
+        "fr": "Quel niveau de pouvoir est le plus proche du citoyen ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De provincie",
+            "fr": "La province"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De federale overheid",
+            "fr": "L'autorité fédérale"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De gemeente",
+            "fr": "La commune"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De gemeente is het bestuursniveau dat het dichtst bij de burger staat. België telt 565 gemeenten. Je gaat er onder meer naartoe voor je identiteitspapieren en je inschrijving in het bevolkingsregister.",
+        "fr": "La commune est le niveau de pouvoir le plus proche du citoyen. La Belgique compte 565 communes. Vous vous y rendez notamment pour vos papiers d'identité et votre inscription au registre de la population."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: De gemeenten",
+          "url": "https://www.belgium.be/nl/over_belgie/overheid/gemeenten"
+        },
+        {
+          "title": "Belgium.be: België (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/belgie"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-021",
+      "objective": "SL3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "sociale bijdragen"
+      ],
+      "prompt": {
+        "nl": "Wie betaalt bijdragen voor de sociale zekerheid van werknemers?",
+        "fr": "Qui paie des cotisations pour la sécurité sociale des travailleurs salariés ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De werknemers en de werkgevers",
+            "fr": "Les travailleurs et les employeurs"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen de werkgevers",
+            "fr": "Seulement les employeurs"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen wie ziek of werkloos is",
+            "fr": "Seulement les personnes malades ou au chômage"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "In het werknemersstelsel moeten zowel de werknemers als de werkgevers bijdragen betalen aan de RSZ. Zelfstandigen betalen een bijdrage aan hun sociaal verzekeringsfonds. Ook de federale overheid draagt bij.",
+        "fr": "Dans le régime des salariés, les travailleurs comme les employeurs doivent payer des cotisations à l'ONSS (RSZ). Les indépendants paient une cotisation à leur caisse d'assurances sociales. L'État fédéral contribue aussi."
+      },
+      "sources": [
+        {
+          "title": "FOD Sociale Zekerheid: Financiering",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid/financiering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-022",
+      "objective": "SL3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "sociale zekerheid",
+        "solidariteit via de overheid"
+      ],
+      "prompt": {
+        "nl": "Wat doet de sociale zekerheid als je je loon verliest door werkloosheid of ziekte?",
+        "fr": "Que fait la sécurité sociale si vous perdez votre salaire à cause du chômage ou de la maladie ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ze betaalt al je schulden terug",
+            "fr": "Elle rembourse toutes vos dettes"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ze zorgt voor een vervangingsinkomen",
+            "fr": "Elle assure un revenu de remplacement"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ze geeft je meteen een nieuwe job bij de overheid",
+            "fr": "Elle vous donne tout de suite un nouvel emploi dans l'administration"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "De sociale zekerheid geeft een vervangingsinkomen als je je loon verliest, bijvoorbeeld bij werkloosheid, pensioen of arbeidsongeschiktheid. Ze helpt ook bij bepaalde kosten, zoals de opvoeding van kinderen en ziektekosten.",
+        "fr": "La sécurité sociale donne un revenu de remplacement si vous perdez votre salaire, par exemple en cas de chômage, de pension ou d'incapacité de travail. Elle aide aussi pour certaines charges, comme l'éducation des enfants et les frais de santé."
+      },
+      "sources": [
+        {
+          "title": "FOD Sociale Zekerheid: Mijn sociale zekerheid",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid/mijn-sociale-zekerheid"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-023",
+      "objective": "SL3",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "belastingen",
+        "solidariteit via de overheid"
+      ],
+      "prompt": {
+        "nl": "Waarom is zwartwerk slecht voor de samenleving?",
+        "fr": "Pourquoi le travail au noir est-il mauvais pour la société ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Omdat zwartwerkers te veel loon krijgen van de overheid",
+            "fr": "Parce que les travailleurs au noir reçoivent trop de salaire de l'État"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Omdat het werk alleen 's nachts gebeurt",
+            "fr": "Parce que le travail se fait seulement la nuit"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Er worden geen belastingen en sociale bijdragen betaald",
+            "fr": "Ni impôts ni cotisations sociales ne sont payés"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Zwartwerk is sociale en fiscale fraude. Werknemer en werkgever betalen geen sociale bijdragen en geen belastingen. De overheid loopt zo inkomsten mis, terwijl de sociale zekerheid met die bijdragen betaald wordt.",
+        "fr": "Le travail au noir (zwartwerk) est une fraude sociale et fiscale. Ni le travailleur ni l'employeur ne paient de cotisations sociales et d'impôts. L'État perd ainsi des recettes, alors que la sécurité sociale est financée par ces cotisations."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Zwartwerk en sociale fraude",
+          "url": "https://www.vlaanderen.be/werken/zwartwerk-en-sociale-fraude"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-024",
+      "objective": "SL3",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "solidariteit tussen burgers"
+      ],
+      "prompt": {
+        "nl": "Wat is een voorbeeld van directe solidariteit tussen burgers?",
+        "fr": "Quel est un exemple de solidarité directe entre citoyens ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Als vrijwilliger helpen in een vereniging",
+            "fr": "Aider comme bénévole dans une association"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Elk jaar je belastingaangifte invullen en op tijd indienen",
+            "fr": "Remplir chaque année sa déclaration d'impôts et la rendre à temps"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een verzekering afsluiten",
+            "fr": "Conclure une assurance"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Solidariteit kan indirect zijn, via de overheid: iedereen betaalt belastingen en bijdragen. Ze kan ook direct zijn, tussen burgers: bijvoorbeeld als je je als vrijwilliger inzet in de sport, de zorg of een vereniging.",
+        "fr": "La solidarité peut être indirecte, par l'État : chacun paie des impôts et des cotisations. Elle peut aussi être directe, entre citoyens : par exemple quand vous vous engagez comme bénévole dans le sport, les soins ou une association."
+      },
+      "sources": [
+        {
+          "title": "Agentschap Integratie en Inburgering: Onderwijsdoelen maatschappelijke oriëntatie",
+          "url": "https://www.integratie-inburgering.be/sites/default/files/2024-06/20240617_Onderwijsdoelen%20MO.pdf"
+        },
+        {
+          "title": "Vlaanderen.be: Vrijwilligerswerk",
+          "url": "https://www.vlaanderen.be/werken/vrijwilligerswerk"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-025",
+      "objective": "SL4",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "verbod op discriminatie",
+        "racisme herkennen en melden"
+      ],
+      "prompt": {
+        "nl": "Een verhuurder weigert je als huurder omdat je een andere huidskleur hebt. Wat zegt de wet?",
+        "fr": "Un propriétaire vous refuse comme locataire à cause de votre couleur de peau. Que dit la loi ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een verhuurder kiest vrij, dus het mag altijd",
+            "fr": "Le propriétaire choisit librement, donc c'est toujours permis"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Dat is discriminatie en verboden",
+            "fr": "C'est une discrimination interdite"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het mag als hij het vooraf zegt",
+            "fr": "C'est permis s'il le dit à l'avance"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Discriminatie is bij wet verboden in België. Iemand anders behandelen om zijn huidskleur of afkomst, zonder geldige reden, is discriminatie. Je kunt dat gratis melden, bijvoorbeeld bij het Vlaams Mensenrechteninstituut.",
+        "fr": "La discrimination est interdite par la loi en Belgique. Traiter quelqu'un autrement à cause de sa couleur de peau ou de son origine, sans raison valable, est une discrimination. Vous pouvez le signaler gratuitement, par exemple au Vlaams Mensenrechteninstituut."
+      },
+      "sources": [
+        {
+          "title": "Unia: Wat is discriminatie?",
+          "url": "https://www.unia.be/nl/discriminatie-begrijpen"
+        },
+        {
+          "title": "Vlaanderen.be: Discriminatie melden",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/conflicten-en-misdrijven/hulp-en-melding/discriminatie-melden"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-026",
+      "objective": "SL4",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "racisme herkennen en melden"
+      ],
+      "prompt": {
+        "nl": "Bij welke instelling meld je in Vlaanderen gratis discriminatie op school of bij het huren van een woning?",
+        "fr": "À quelle institution signale-t-on gratuitement, en Flandre, une discrimination à l'école ou lors de la location d'un logement ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Bij de Rijksdienst voor Arbeidsvoorziening",
+            "fr": "À l'Office national de l'emploi (RVA)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij de Federale Pensioendienst",
+            "fr": "Au Service fédéral des Pensions"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij het Vlaams Mensenrechteninstituut",
+            "fr": "Au Vlaams Mensenrechteninstituut"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Discriminatie in een situatie die onder de Vlaamse bevoegdheden valt, zoals op school, bij De Lijn of bij het huren van een woning, meld je gratis bij het Vlaams Mensenrechteninstituut. Voor andere situaties kun je terecht bij Unia.",
+        "fr": "Une discrimination dans une situation qui relève des compétences flamandes, comme à l'école, chez De Lijn ou lors de la location d'un logement, se signale gratuitement au Vlaams Mensenrechteninstituut (Institut flamand des droits humains). Pour les autres situations, adressez-vous à Unia."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Discriminatie melden",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/conflicten-en-misdrijven/hulp-en-melding/discriminatie-melden"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-027",
+      "objective": "SL4",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "racisme herkennen en melden",
+        "verbod op discriminatie"
+      ],
+      "prompt": {
+        "nl": "Iemand roept op sociale media op tot haat tegen mensen van een bepaalde afkomst. Mag dat?",
+        "fr": "Quelqu'un appelle sur les réseaux sociaux à la haine contre des personnes d'une certaine origine. Est-ce permis ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, de antiracismewet verbiedt aanzetten tot haat",
+            "fr": "Non, la loi antiracisme interdit l'incitation à la haine"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, het is een mening en dus altijd toegelaten",
+            "fr": "Oui, c'est une opinion, donc c'est toujours permis"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, zolang het niet op televisie komt",
+            "fr": "Oui, tant que cela ne passe pas à la télévision"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De antiracismewet beschermt tegen discriminatie op grond van nationaliteit, zogenaamd ras, huidskleur, afkomst en nationale of etnische afstamming. Ze verbiedt onder meer het aanzetten tot haat en het verspreiden van racistische ideeën.",
+        "fr": "La loi antiracisme protège contre la discrimination fondée sur la nationalité, la prétendue race, la couleur de peau, l'ascendance et l'origine nationale ou ethnique. Elle interdit notamment l'incitation à la haine et la diffusion d'idées racistes."
+      },
+      "sources": [
+        {
+          "title": "Unia: 45 jaar Antiracismewet",
+          "url": "https://www.unia.be/nl/actua/45-ans-loi-antiracisme-protection-toujours-essentielle"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-028",
+      "objective": "SL4",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "diversiteit in de samenleving",
+        "verbod op discriminatie"
+      ],
+      "prompt": {
+        "nl": "Welke kenmerken zijn in België wettelijk beschermd tegen discriminatie?",
+        "fr": "Quelles caractéristiques sont protégées par la loi contre la discrimination en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen de nationaliteit",
+            "fr": "Seulement la nationalité"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Onder meer huidskleur, leeftijd, handicap en seksuele oriëntatie",
+            "fr": "Notamment la couleur de peau, l'âge, le handicap et l'orientation sexuelle"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen het geslacht",
+            "fr": "Seulement le sexe"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Drie federale wetten verbieden discriminatie: de antiracismewet, de antidiscriminatiewet en de genderwet. Ze beschermen kenmerken zoals huidskleur, afkomst, leeftijd, handicap, geloof, seksuele oriëntatie en geslacht.",
+        "fr": "Trois lois fédérales interdisent la discrimination : la loi antiracisme, la loi antidiscrimination et la loi Genre. Elles protègent des caractéristiques comme la couleur de peau, l'origine, l'âge, le handicap, la religion, l'orientation sexuelle et le sexe."
+      },
+      "sources": [
+        {
+          "title": "Unia: Wat is discriminatie?",
+          "url": "https://www.unia.be/nl/discriminatie-begrijpen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-029",
+      "objective": "SL5",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "vrijwilligerswerk"
+      ],
+      "prompt": {
+        "nl": "Word je betaald voor vrijwilligerswerk?",
+        "fr": "Êtes-vous payé pour un travail de bénévole ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, je krijgt het minimumloon",
+            "fr": "Oui, vous recevez le salaire minimum"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, vanaf tien uur per week",
+            "fr": "Oui, à partir de dix heures par semaine"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Nee, maar je mag een onkostenvergoeding krijgen",
+            "fr": "Non, mais vous pouvez recevoir un défraiement"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Vrijwilligerswerk doe je onbetaald, vrijwillig en voor een organisatie die geen winst nastreeft. Je mag wel een onkostenvergoeding krijgen, volgens strikte regels.",
+        "fr": "Le bénévolat (vrijwilligerswerk) se fait sans salaire, de son plein gré et pour une organisation sans but lucratif. Vous pouvez toutefois recevoir un défraiement, selon des règles strictes."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vrijwilligerswerk",
+          "url": "https://www.vlaanderen.be/werken/vrijwilligerswerk"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "SL-030",
+      "objective": "SL5",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "verenigingsleven"
+      ],
+      "prompt": {
+        "nl": "Mag je in België vrij een vereniging oprichten of er lid van worden?",
+        "fr": "Pouvez-vous librement créer une association ou en devenir membre en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, de grondwet garandeert de vrijheid van vereniging",
+            "fr": "Oui, la Constitution garantit la liberté d'association"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, je hebt altijd de toestemming van de burgemeester nodig",
+            "fr": "Non, il faut toujours l'autorisation du bourgmestre"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen als je de Belgische nationaliteit hebt",
+            "fr": "Seulement si vous avez la nationalité belge"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "In de grondwet staat dat iedereen vrij mag vergaderen en een vereniging mag oprichten.",
+        "fr": "La Constitution prévoit que chacun peut se réunir librement et créer une association."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: De eerste, unitaire grondwet",
+          "url": "https://www.belgium.be/nl/over_belgie/land/geschiedenis/belgie_vanaf_1830/ontstaan_en_groei/eerste_unitaire_grondwet"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    }
+  ]
+}
