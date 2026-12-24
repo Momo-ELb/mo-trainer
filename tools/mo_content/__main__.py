@@ -34,7 +34,10 @@ def main(argv: list[str] | None = None) -> int:
 
     commands.add_parser("stats", help="affiche les compteurs par thème (tableau Markdown)")
     commands.add_parser("links", help="contrôle que les sources répondent encore (réseau requis)")
-    commands.add_parser("coverage", help="notions officielles couvertes par les questions")
+    covered = commands.add_parser(
+        "coverage", help="notions officielles couvertes par les questions"
+    )
+    covered.add_argument("--write", action="store_true", help="écrit aussi content/COUVERTURE.md")
 
     arguments = parser.parse_args(argv)
     if arguments.command == "validate":
@@ -44,7 +47,7 @@ def main(argv: list[str] | None = None) -> int:
     if arguments.command == "links":
         return _links(arguments.content)
     if arguments.command == "coverage":
-        return _coverage(arguments.content)
+        return _coverage(arguments.content, arguments.write)
     return _stats(arguments.content)
 
 
@@ -79,9 +82,13 @@ def _stats(content_dir: Path) -> int:
     return 0 if result.ok else 1
 
 
-def _coverage(content_dir: Path) -> int:
+def _coverage(content_dir: Path, write: bool = False) -> int:
     result = validate_content(content_dir)
     print(coverage.render(result))
+    if write:
+        (content_dir / coverage.REPORT_NAME).write_text(
+            coverage.report_file(result), encoding="utf-8"
+        )
     return 0 if result.ok else 1
 
 

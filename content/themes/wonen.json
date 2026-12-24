@@ -148,8 +148,8 @@
       ],
       "sources": [
         {
-          "title": "Vlaanderen.be: Woninghuurovereenkomst sluiten",
-          "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"
+          "title": "Vlaanderen.be: Een woninghuurovereenkomst sluiten",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/een-woninghuurovereenkomst-sluiten"
         },
         {
           "title": "Vlaanderen.be: Huurwaarborg",
@@ -158,6 +158,10 @@
         {
           "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
           "url": "https://publicaties.vlaanderen.be/view-file/74813"
+        },
+        {
+          "title": "Vlaanderen.be: Tijdens de huurovereenkomst",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/tijdens-de-huurovereenkomst"
         }
       ],
       "verifiedOn": "2026-12-24",
@@ -235,8 +239,8 @@
           "url": "https://publicaties.vlaanderen.be/view-file/74813"
         },
         {
-          "title": "Vlaanderen.be: Einde en opzegging van het huurcontract",
-          "url": "https://www.vlaanderen.be/einde-en-opzegging-van-het-huurcontract"
+          "title": "Vlaanderen.be: Het huurcontract eindigen of opzeggen",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/het-huurcontract-eindigen-of-opzeggen"
         },
         {
           "title": "Vlaanderen.be: Een huis of appartement verhuren op de privémarkt",
@@ -627,8 +631,8 @@
       },
       "sources": [
         {
-          "title": "Vlaanderen.be: Woninghuurovereenkomst sluiten",
-          "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"
+          "title": "Vlaanderen.be: Een woninghuurovereenkomst sluiten",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/een-woninghuurovereenkomst-sluiten"
         }
       ],
       "verifiedOn": "2026-12-24",
@@ -676,12 +680,12 @@
       },
       "sources": [
         {
-          "title": "Vlaanderen.be: Woninghuurovereenkomst sluiten",
-          "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"
+          "title": "Vlaanderen.be: Een woninghuurovereenkomst sluiten",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/een-woninghuurovereenkomst-sluiten"
         },
         {
-          "title": "Vlaanderen.be: Einde en opzegging van het huurcontract",
-          "url": "https://www.vlaanderen.be/einde-en-opzegging-van-het-huurcontract"
+          "title": "Vlaanderen.be: Het huurcontract eindigen of opzeggen",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/het-huurcontract-eindigen-of-opzeggen"
         }
       ],
       "verifiedOn": "2026-12-24",
@@ -778,8 +782,8 @@
       },
       "sources": [
         {
-          "title": "Vlaanderen.be: Woninghuurovereenkomst sluiten",
-          "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"
+          "title": "Vlaanderen.be: Een woninghuurovereenkomst sluiten",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/een-woninghuurovereenkomst-sluiten"
         }
       ],
       "verifiedOn": "2026-12-24",
@@ -827,12 +831,13 @@
       },
       "sources": [
         {
-          "title": "Vlaanderen.be: Woninghuurovereenkomst sluiten",
-          "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"
+          "title": "Vlaanderen.be: Tijdens de huurovereenkomst",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/tijdens-de-huurovereenkomst"
         }
       ],
       "verifiedOn": "2026-12-24",
-      "status": "verified"
+      "status": "verified",
+      "note": "Exception non traitée : clause « afstand van verhaal » dans l'assurance du bailleur. À revérifier à chaque livraison."
     },
     {
       "id": "WO-006",
@@ -969,13 +974,13 @@
       ],
       "answer": "b",
       "explanation": {
-        "nl": "Bij contracten sinds 2019 mag de huurder altijd opzeggen, zonder reden, met een opzegtermijn van 3 maanden. De termijn begint op de eerste dag van de maand na de opzegging. Eindigt de huur tijdens de eerste drie jaar, dan betaal je meestal ook een vergoeding.",
-        "fr": "Pour les baux conclus depuis 2019, le locataire peut toujours résilier, sans motif, avec un préavis (opzegtermijn) de 3 mois. Le délai commence le premier jour du mois qui suit la résiliation. Si le bail prend fin pendant les trois premières années, une indemnité est le plus souvent due aussi."
+        "nl": "Bij contracten sinds 2019 mag de huurder altijd opzeggen, zonder reden, met een opzegtermijn van 3 maanden. Eindigt de huur tijdens de eerste drie jaar, dan betaal je meestal ook een vergoeding.",
+        "fr": "Pour les baux conclus depuis 2019, le locataire peut toujours résilier, sans motif, avec un préavis (opzegtermijn) de 3 mois. Si le bail prend fin pendant les trois premières années, une indemnité est le plus souvent due aussi."
       },
       "sources": [
         {
-          "title": "Vlaanderen.be: Einde en opzegging van het huurcontract",
-          "url": "https://www.vlaanderen.be/einde-en-opzegging-van-het-huurcontract"
+          "title": "Vlaanderen.be: Het huurcontract eindigen of opzeggen",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/het-huurcontract-eindigen-of-opzeggen"
         }
       ],
       "verifiedOn": "2026-12-24",

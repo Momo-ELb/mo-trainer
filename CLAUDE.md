@@ -30,8 +30,8 @@ Avant de coder un lot, relire la section du plan qui le décrit. Si une demande 
 
 ## Organisation du dépôt
 
-- `content/` : source de vérité du contenu. Un fichier par thème, toutes langues côte à côte.
-- `tools/mo_content/` : validateur (`validate`), générateur de packs (`build`), compteurs (`stats`).
+- `content/` : source de vérité du contenu. Un fichier par thème, toutes langues côte à côte. `COUVERTURE.md` est généré.
+- `tools/mo_content/` : validateur (`validate`), générateur de packs (`build`), compteurs (`stats`), couverture des objectifs officiels (`coverage`).
 - `tools/tests/` : tests de l'outillage et tests de spécification du contenu réel.
 - `design/icon/` : icône B7 et couches de l'icône adaptative.
 - Le projet Android (lot 1) se place à la racine : `app/`, `settings.gradle.kts`, `gradle/`.
@@ -43,6 +43,7 @@ cd tools
 python -m pip install -r requirements.txt
 python -m mo_content validate
 python -m mo_content build      # build/packs/<langue>.json + manifest.json
+python -m mo_content coverage --write   # notions officielles couvertes, met à jour content/COUVERTURE.md
 python -m mo_content links      # les sources répondent-elles encore ? (réseau requis)
 python -m pytest
 python -m ruff check . && python -m ruff format --check .
@@ -68,11 +69,15 @@ Chaque lot se termine avec des tests unitaires, d'intégration, de spécificatio
 
 ## Contenu : où on en est
 
-- Prêts : Wonen (WO) et Gezondheid (GH), 20 questions chacun, en néerlandais et en français, vérifiés le 24/12/2026.
-- À écrire : les 9 autres thèmes du catalogue et le lot de 60 questions de valeurs.
+- Prêts : les 11 thèmes, en néerlandais et en français, 300 questions et 49 fiches, vérifiés le 24/12/2026. 20 questions par thème est un minimum.
+- Couverture : chaque objectif liste ses notions officielles (`topics`), chaque question et chaque fiche dit lesquelles elle couvre. 247 notions sur 286 ont une question. Les notions sans question sont dans `content/COUVERTURE.md`, les raisons dans `content/README.md`. Après tout changement du contenu : `python -m mo_content coverage --write` (un test échoue si le fichier n'est pas à jour).
+- Une notion dont le libellé commence par « + » est un point pratique ajouté par nous. Elle peut porter des questions, elle ne compte jamais dans le taux.
+- À écrire : le lot de 60 questions de valeurs (26 existent déjà dans les thèmes), l'anglais et l'arabe.
 - Laissés pour le lot des valeurs, avec relecture de Mohamed : euthanasie et avortement (objectif GH4).
-- Les règles propres à Bruxelles (`scope: BRU`) ne sont pas encore écrites : les thèmes pilotes donnent les règles flamandes et fédérales.
+- Les règles propres à Bruxelles (`scope: BRU`) ne sont pas encore écrites : les thèmes donnent les règles flamandes et fédérales.
+- Aucune question n'a encore le statut `reviewed`. Mohamed relit les questions de valeurs et un quart des autres.
 - À revérifier à chaque livraison : les questions qui portent une `note`.
+- Liens : le 24/12/2026, les adresses de vlaanderen.be et de belgium.be répondaient toutes. Celles des autres sites n'ont pas été contrôlées par un outil.
 
 ## Échéances hors code
 

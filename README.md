@@ -8,7 +8,7 @@ MO Trainer est une app indépendante. Elle n'a aucun lien avec le gouvernement f
 
 | Étape | Période | Contenu | État |
 | --- | --- | --- | --- |
-| Cadrage | 28/12/2026 au 3/1/2027 | Dépôt, CI, format du contenu, deux thèmes pilotes, maquettes du lot 1 | Livré le 24/12/2026. Reste : relecture de Mohamed, premier run du CI |
+| Cadrage | 28/12/2026 au 3/1/2027 | Dépôt, CI, format du contenu, les 11 thèmes en néerlandais et en français, maquettes du lot 1 | Livré le 24/12/2026. Reste : relecture de Mohamed, lot des 60 questions de valeurs, premier run du CI |
 | Lot 1 | 4/1 au 10/1/2027 | Quiz par thème | À faire |
 | Lot 2 | 11/1 au 24/1/2027 | Simulation d'examen | À faire |
 | Lot 3 | 25/1 au 7/2/2027 | Achat unique et arabe | À faire |
@@ -42,15 +42,43 @@ python -m pip install -r requirements.txt
 
 python -m mo_content validate          # contrôle le contenu
 python -m mo_content stats             # compteurs par thème
+python -m mo_content coverage --write  # notions officielles couvertes, met à jour content/COUVERTURE.md
 python -m mo_content build             # écrit build/packs/<langue>.json et manifest.json
 python -m mo_content links             # contrôle que les sources répondent encore (réseau requis)
 python -m pytest                       # tests de l'outillage et du contenu
 python -m ruff check . && python -m ruff format --check .
 ```
 
-## Contenu livré aujourd'hui
+## Contenu livré au 24/12/2026
 
-Deux thèmes pilotes, en néerlandais et en français : Wonen (4 fiches, 20 questions) et Gezondheid (5 fiches, 20 questions). Chaque fait a été contrôlé le 24/12/2026 sur la source citée. Les règles de rédaction sont dans [content/README.md](content/README.md).
+Les 11 thèmes du cours, en néerlandais et en français : 300 questions et 49 fiches. Chaque question cite la page officielle où le fait a été lu le 24/12/2026.
+
+| Thème | Fiches | Questions |
+| --- | ---: | ---: |
+| Stad en land | 5 | 31 |
+| Verblijfssituatie | 4 | 23 |
+| Gezin | 4 | 28 |
+| Werk | 4 | 26 |
+| Wonen | 6 | 35 |
+| Gezondheid | 6 | 28 |
+| Onderwijs | 5 | 32 |
+| Publieke diensten | 4 | 24 |
+| Mobiliteit | 5 | 27 |
+| Consumptie | 3 | 25 |
+| Vrije tijd | 3 | 21 |
+
+Chaque question dit quelles notions des objectifs officiels elle couvre. 247 notions sur 286 ont au moins une question (86 %). Les 39 notions sans question sont listées dans [content/COUVERTURE.md](content/COUVERTURE.md), et [content/README.md](content/README.md) dit pourquoi elles manquent.
+
+Ce qui n'est pas encore fait :
+
+- Le lot de 60 questions de valeurs. 26 questions de valeurs existent déjà dans les thèmes. L'euthanasie et l'avortement attendent ce lot et la relecture de Mohamed.
+- Les règles propres à Bruxelles (`scope: BRU`).
+- L'anglais et l'arabe.
+- La relecture de Mohamed : aucune question n'a encore le statut `reviewed`.
+
+Contrôle des liens du 24/12/2026 : les 167 adresses de vlaanderen.be et de belgium.be répondent. Les 37 adresses des autres sites officiels n'ont pas été contrôlées par un outil : le workflow `liens.yml` le fera dès que GitHub Actions tournera.
+
+Les règles de rédaction sont dans [content/README.md](content/README.md).
 
 ## Liens
 

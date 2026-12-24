@@ -64,3 +64,17 @@ def test_report_lists_the_gaps(tree: ContentTree, capsys: pytest.CaptureFixture[
 def test_stats_show_the_coverage(tree: ContentTree, capsys: pytest.CaptureFixture[str]) -> None:
     assert main(["--content", str(tree.write()), "stats"]) == 0
     assert "| WO Wonen | ready | 1 | 2 | 0 | 2 | 0 | 0 | 1/3 |" in capsys.readouterr().out
+
+
+def test_write_option_keeps_the_report_in_the_content_folder(tree: ContentTree) -> None:
+    content_dir = tree.write()
+    assert main(["--content", str(content_dir), "coverage", "--write"]) == 0
+    written = (content_dir / coverage.REPORT_NAME).read_text(encoding="utf-8")
+    assert written.startswith("# Couverture des objectifs officiels\n")
+    assert written == coverage.report_file(validate_content(content_dir, today=TODAY))
+
+
+def test_without_the_option_nothing_is_written(tree: ContentTree) -> None:
+    content_dir = tree.write()
+    assert main(["--content", str(content_dir), "coverage"]) == 0
+    assert not (content_dir / coverage.REPORT_NAME).exists()

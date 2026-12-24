@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import pytest
 
+from mo_content import coverage
 from mo_content.common import DEFAULT_CONTENT_DIR, is_shipped
 from mo_content.validate import ValidationResult, validate_content
 
@@ -41,5 +42,25 @@ def test_each_lesson_points_at_an_objective_with_questions(content: ValidationRe
             assert lesson["objective"] in covered, f"{theme_id} {lesson['id']}"
 
 
-def test_pilot_themes_are_ready(content: ValidationResult) -> None:
-    assert {"WO", "GH"} <= set(content.themes)
+def test_the_eleven_themes_are_ready(content: ValidationResult) -> None:
+    assert content.catalog is not None
+    assert set(content.themes) == {theme["id"] for theme in content.catalog["themes"]}
+    assert len(content.themes) == 11
+
+
+def test_every_question_names_the_official_notions_it_covers(content: ValidationResult) -> None:
+    for theme_id, theme in content.themes.items():
+        for question in theme["questions"]:
+            assert question.get("topics"), f"{theme_id} {question['id']}"
+
+
+def test_four_official_notions_out_of_five_have_a_question(content: ValidationResult) -> None:
+    asked, total = coverage.totals(coverage.content_coverage(content))
+    assert asked / total >= 0.8, f"{asked}/{total}"
+
+
+def test_coverage_report_in_the_repository_is_up_to_date(content: ValidationResult) -> None:
+    report = DEFAULT_CONTENT_DIR / coverage.REPORT_NAME
+    assert report.read_text(encoding="utf-8") == coverage.report_file(content), (
+        "lancer : python -m mo_content coverage --write"
+    )

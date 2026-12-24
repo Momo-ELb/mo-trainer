@@ -17,6 +17,7 @@ from .common import is_shipped
 from .validate import ValidationResult
 
 ADDED_PREFIX = "+"
+REPORT_NAME = "COUVERTURE.md"
 
 
 @dataclass(frozen=True)
@@ -96,6 +97,17 @@ def render(result: ValidationResult) -> str:
     if added:
         lines += ["", f"Notions ajoutées par nous, hors décompte : {added}."]
     return "\n".join(lines)
+
+
+def report_file(result: ValidationResult) -> str:
+    """Text of content/COUVERTURE.md: the report, kept in the repository for the reviewers."""
+    header = [
+        "# Couverture des objectifs officiels",
+        "",
+        "Fichier généré par `python -m mo_content coverage --write`. Ne pas le modifier à la main.",
+        "",
+    ]
+    return "\n".join(header) + render(result) + "\n"
 
 
 def _percent(part: int, whole: int) -> str:
