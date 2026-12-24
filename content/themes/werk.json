@@ -371,11 +371,11 @@
   "questions": [
     {
       "id": "WE-001",
-      "objective": "WE1",
+      "objective": "WE2",
       "kind": "practical",
       "scope": "BE",
       "topics": [
-        "werkloosheidsuitkering"
+        "RVA"
       ],
       "prompt": {
         "nl": "Wie beslist of je recht hebt op een werkloosheidsuitkering?",
@@ -1620,6 +1620,56 @@
         {
           "title": "Vlaanderen.be: Sociale bijdragen betalen als zelfstandige",
           "url": "https://www.vlaanderen.be/economie-en-ondernemen/een-eigen-zaak-starten/sociale-bijdragen-betalen-als-zelfstandige"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-026",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "zoekkanalen",
+        "uitzendkantoor"
+      ],
+      "prompt": {
+        "nl": "Waar kun je vacatures vinden als je werk zoekt?",
+        "fr": "Où pouvez-vous trouver des offres d'emploi quand vous cherchez du travail ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen aan het loket van je gemeente",
+            "fr": "Seulement au guichet de votre commune"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen bij de VDAB: andere kanalen zijn niet toegelaten",
+            "fr": "Seulement au VDAB : les autres canaux ne sont pas autorisés"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Online, via uitzendkantoren, in kranten, op sociale media of via je netwerk",
+            "fr": "En ligne, via les agences d'intérim, dans les journaux, sur les réseaux sociaux ou par votre réseau"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Vacatures vind je online, via uitzendkantoren, in kranten, op sociale media of via je netwerk. De bemiddelaars van de VDAB helpen je ook in je zoektocht naar een geschikte baan.",
+        "fr": "Vous trouvez des offres d'emploi en ligne, via les agences d'intérim (uitzendkantoren), dans les journaux, sur les réseaux sociaux ou par votre réseau. Les médiateurs du VDAB vous aident aussi dans votre recherche d'un emploi qui vous convient."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Werk zoeken",
+          "url": "https://www.vlaanderen.be/werken/werk-zoeken"
         }
       ],
       "verifiedOn": "2026-12-24",

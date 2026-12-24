@@ -2000,6 +2000,60 @@
       "verifiedOn": "2026-12-24",
       "status": "verified",
       "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-031",
+      "objective": "SL5",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "onderwijs",
+        "arbeidsmarkt",
+        "vrije tijd",
+        "vrijwilligerswerk",
+        "verenigingsleven"
+      ],
+      "prompt": {
+        "nl": "Hoe kun je meedoen aan de samenleving in België?",
+        "fr": "Comment pouvez-vous participer à la société en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen door te stemmen bij de verkiezingen",
+            "fr": "Seulement en votant aux élections"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Door te leren, te werken, vrijwilligerswerk te doen of lid te worden van een vereniging",
+            "fr": "En apprenant, en travaillant, en faisant du bénévolat ou en rejoignant une association"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen door belastingen te betalen",
+            "fr": "Seulement en payant des impôts"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Participeren betekent meedoen. Dat kan op veel manieren: op school of in een opleiding, op het werk, als vrijwilliger, in een vereniging en in je vrije tijd.",
+        "fr": "Participer, c'est prendre part. Il y a beaucoup de façons de le faire : à l'école ou en formation, au travail, comme bénévole, dans une association et pendant vos loisirs."
+      },
+      "sources": [
+        {
+          "title": "Agentschap Integratie en Inburgering: Onderwijsdoelen maatschappelijke oriëntatie",
+          "url": "https://www.integratie-inburgering.be/sites/default/files/2024-06/20240617_Onderwijsdoelen%20MO.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
     }
   ]
 }
