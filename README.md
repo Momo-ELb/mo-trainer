@@ -75,7 +75,7 @@ Ce qui n'est pas encore fait :
 - L'anglais et l'arabe.
 - La relecture de Mohamed : aucune question n'a encore le statut `reviewed`. Les 60 questions de valeurs portent toutes la note « à relire par Mohamed » ; l'euthanasie et l'avortement en font partie (GH-029 à GH-032).
 
-Contrôle des liens du 24/12/2026 par `liens.yml` : 205 adresses, 202 répondent, aucune n'a disparu. Trois sont à ouvrir à la main, parce que le site refuse le robot ou ne répond pas : deux pages de senate.be (SL-004, SL-005) et un PDF d'opgroeien.be (GH-018). Le premier run avait trouvé trois pages disparues ; leurs faits ont été relus sur les pages actuelles et les sources remplacées.
+Contrôle des liens du 24/12/2026 par `liens.yml` : 211 adresses, 205 répondent, aucune n'a disparu. Six sont à ouvrir à la main, parce que le site refuse le robot ou ne répond pas : trois pages du SPF Santé publique (GH-029 à GH-035, lues le 24/12/2026), deux pages de senate.be (SL-004, SL-005) et un PDF d'opgroeien.be (GH-018). Le premier run avait trouvé trois pages disparues ; leurs faits ont été relus sur les pages actuelles et les sources remplacées.
 
 Les règles de rédaction sont dans [content/README.md](content/README.md).
 

@@ -78,7 +78,7 @@ Chaque lot se termine avec des tests unitaires, d'intégration, de spécificatio
 - Les règles propres à Bruxelles (`scope: BRU`) ne sont pas encore écrites : les thèmes donnent les règles flamandes et fédérales.
 - Aucune question n'a encore le statut `reviewed`. Mohamed relit les questions de valeurs et un quart des autres.
 - À revérifier à chaque livraison : les questions qui portent une `note`.
-- Liens : le 24/12/2026, `liens.yml` a contrôlé 205 adresses. 202 répondent, aucune n'a disparu, 3 sont à ouvrir à la main (senate.be refuse le robot pour SL-004 et SL-005, un PDF d'opgroeien.be ne répond pas pour GH-018).
+- Liens : le 24/12/2026, `liens.yml` a contrôlé 211 adresses. 205 répondent, aucune n'a disparu, 6 sont à ouvrir à la main : health.belgium.be coupe la connexion du robot (GH-029 à GH-035), senate.be le refuse (SL-004, SL-005), un PDF d'opgroeien.be ne répond pas (GH-018).
 - CI : GitHub Actions tourne depuis le 24/12/2026 au soir, `contenu.yml` et `liens.yml` sont verts sur `main`.
 
 ## Échéances hors code
