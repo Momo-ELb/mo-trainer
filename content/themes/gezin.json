@@ -1,0 +1,1873 @@
+{
+  "$schema": "../schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "GE",
+  "slug": "gezin",
+  "title": {
+    "nl": "Gezin",
+    "fr": "Famille"
+  },
+  "summary": {
+    "nl": "Samenleven, trouwen, kinderen opvoeden en hulp voor gezinnen.",
+    "fr": "Vivre ensemble, se marier, élever des enfants et aides aux familles."
+  },
+  "objectives": [
+    {
+      "id": "GE1",
+      "title": {
+        "nl": "Gezinsvormen en samenleven",
+        "fr": "Formes de famille et vie commune"
+      },
+      "topics": [
+        "gezinsvormen",
+        "huwelijk",
+        "wettelijk samenwonen",
+        "feitelijk samenwonen",
+        "alleenstaand",
+        "vrije partnerkeuze",
+        "gezinsplanning",
+        "echtscheiding",
+        "verbod op polygamie"
+      ]
+    },
+    {
+      "id": "GE2",
+      "title": {
+        "nl": "Gender en gelijkheid",
+        "fr": "Genre et égalité"
+      },
+      "topics": [
+        "genderidentiteit",
+        "rolpatronen",
+        "gelijkheid van vrouwen en mannen",
+        "wet tegen discriminatie op grond van geslacht"
+      ]
+    },
+    {
+      "id": "GE3",
+      "title": {
+        "nl": "Kinderen opvoeden",
+        "fr": "Élever des enfants"
+      },
+      "topics": [
+        "kinderrechten",
+        "bescherming tegen geweld en misbruik",
+        "opgroeien bij de ouders",
+        "gezond opgroeien",
+        "welbevinden van kinderen",
+        "meertaligheid",
+        "gedeelde verantwoordelijkheid van de ouders",
+        "Kind en Gezin",
+        "Huis van het Kind",
+        "centra voor kinderzorg en gezinsondersteuning (CKG)",
+        "intrafamiliaal geweld",
+        "+geboorte en erkenning",
+        "+Groeipakket",
+        "+kinderopvang"
+      ]
+    },
+    {
+      "id": "GE4",
+      "title": {
+        "nl": "Seksuele integriteit en hulp",
+        "fr": "Intégrité sexuelle et aide"
+      },
+      "topics": [
+        "seksuele vrijheid",
+        "seksuele geaardheid",
+        "lichamelijke integriteit",
+        "CAW",
+        "CGG",
+        "JAC",
+        "Tele-Onthaal",
+        "Awel"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "GE-L01",
+      "objective": "GE1",
+      "topics": [
+        "huwelijk",
+        "wettelijk samenwonen",
+        "feitelijk samenwonen",
+        "echtscheiding",
+        "vrije partnerkeuze",
+        "verbod op polygamie"
+      ],
+      "title": {
+        "nl": "Samenleven als koppel",
+        "fr": "Vivre en couple"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Een koppel kan feitelijk samenwonen, wettelijk samenwonen of trouwen.",
+            "fr": "Un couple peut cohabiter de fait, cohabiter légalement ou se marier."
+          },
+          "term": {
+            "nl": "het samenwonen",
+            "fr": "la cohabitation"
+          }
+        },
+        {
+          "text": {
+            "nl": "Voor wettelijk samenwonen leg je een verklaring af bij de gemeente.",
+            "fr": "Pour la cohabitation légale, vous faites une déclaration à la commune."
+          },
+          "term": {
+            "nl": "de verklaring",
+            "fr": "la déclaration"
+          }
+        },
+        {
+          "text": {
+            "nl": "Trouwen kan vanaf 18 jaar. Beide partners moeten vrij toestemmen: een gedwongen huwelijk is verboden.",
+            "fr": "On peut se marier à partir de 18 ans. Les deux partenaires doivent consentir librement : le mariage forcé est interdit."
+          },
+          "term": {
+            "nl": "het huwelijk",
+            "fr": "le mariage"
+          }
+        },
+        {
+          "text": {
+            "nl": "Je mag maar met één persoon getrouwd zijn. Bigamie is strafbaar.",
+            "fr": "On ne peut être marié qu'à une seule personne. La bigamie est punissable."
+          },
+          "term": {
+            "nl": "de bigamie",
+            "fr": "la bigamie"
+          }
+        },
+        {
+          "text": {
+            "nl": "Het burgerlijk huwelijk komt altijd vóór een religieus huwelijk.",
+            "fr": "Le mariage civil a toujours lieu avant un mariage religieux."
+          },
+          "term": {
+            "nl": "het burgerlijk huwelijk",
+            "fr": "le mariage civil"
+          }
+        },
+        {
+          "text": {
+            "nl": "Er zijn twee vormen van echtscheiding: door onderlinge toestemming of wegens onherstelbare ontwrichting.",
+            "fr": "Il y a deux formes de divorce : par consentement mutuel ou pour désunion irrémédiable."
+          },
+          "term": {
+            "nl": "de echtscheiding",
+            "fr": "le divorce"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Belgium.be: Het leven als koppel (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/het_leven_als_koppel"
+        },
+        {
+          "title": "Vlaanderen.be: Huwelijk",
+          "url": "https://www.vlaanderen.be/huwelijk"
+        },
+        {
+          "title": "Vlaanderen.be: Wettelijk samenwonen",
+          "url": "https://www.vlaanderen.be/wettelijk-samenwonen"
+        },
+        {
+          "title": "Vlaanderen.be: Echtscheiding",
+          "url": "https://www.vlaanderen.be/gezin/samenwonen-huwen-en-scheiden/scheiden/echtscheiding"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-L02",
+      "objective": "GE2",
+      "topics": [
+        "gelijkheid van vrouwen en mannen",
+        "wet tegen discriminatie op grond van geslacht",
+        "genderidentiteit"
+      ],
+      "title": {
+        "nl": "Gelijkheid van vrouwen en mannen",
+        "fr": "Égalité des femmes et des hommes"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "De Genderwet van 10 mei 2007 verbiedt elke discriminatie op grond van geslacht.",
+            "fr": "La loi Genre du 10 mai 2007 interdit toute discrimination fondée sur le sexe."
+          },
+          "term": {
+            "nl": "de Genderwet",
+            "fr": "la loi Genre"
+          }
+        },
+        {
+          "text": {
+            "nl": "Discriminatie wegens zwangerschap, bevalling of moederschap is ook verboden.",
+            "fr": "La discrimination pour cause de grossesse, d'accouchement ou de maternité est aussi interdite."
+          },
+          "term": {
+            "nl": "de zwangerschap",
+            "fr": "la grossesse"
+          }
+        },
+        {
+          "text": {
+            "nl": "Ook discriminatie op grond van genderidentiteit is verboden.",
+            "fr": "La discrimination fondée sur l'identité de genre est interdite aussi."
+          },
+          "term": {
+            "nl": "de genderidentiteit",
+            "fr": "l'identité de genre"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een klacht kun je melden bij het Instituut voor de Gelijkheid van Vrouwen en Mannen.",
+            "fr": "Vous pouvez signaler une plainte à l'Institut pour l'égalité des femmes et des hommes."
+          },
+          "term": {
+            "nl": "de klacht",
+            "fr": "la plainte"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Instituut voor de gelijkheid van vrouwen en mannen: Een discriminatievrije toegang tot werk",
+          "url": "https://igvm-iefh.belgium.be/sites/default/files/129_-_toegang_tot_werk_sollicitanten.pdf"
+        },
+        {
+          "title": "Vlaanderen.be: Discriminatie melden",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/conflicten-en-misdrijven/hulp-en-melding/discriminatie-melden"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-L03",
+      "objective": "GE3",
+      "topics": [
+        "+geboorte en erkenning",
+        "+Groeipakket",
+        "gedeelde verantwoordelijkheid van de ouders",
+        "Kind en Gezin",
+        "bescherming tegen geweld en misbruik"
+      ],
+      "title": {
+        "nl": "Kinderen krijgen en opvoeden",
+        "fr": "Avoir et élever des enfants"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Je geeft een geboorte aan binnen 15 dagen, bij de gemeente waar het kind geboren is.",
+            "fr": "Vous déclarez une naissance dans les 15 jours, à la commune où l'enfant est né."
+          },
+          "term": {
+            "nl": "de geboorteaangifte",
+            "fr": "la déclaration de naissance"
+          }
+        },
+        {
+          "text": {
+            "nl": "In Vlaanderen krijgt elk kind automatisch een basisbedrag van het Groeipakket.",
+            "fr": "En Flandre, chaque enfant reçoit automatiquement un montant de base du Groeipakket."
+          },
+          "term": {
+            "nl": "het Groeipakket",
+            "fr": "les allocations familiales flamandes"
+          }
+        },
+        {
+          "text": {
+            "nl": "Ouders oefenen het ouderlijk gezag samen uit, ook na een scheiding.",
+            "fr": "Les parents exercent ensemble l'autorité parentale, même après une séparation."
+          },
+          "term": {
+            "nl": "het ouderlijk gezag",
+            "fr": "l'autorité parentale"
+          }
+        },
+        {
+          "text": {
+            "nl": "Met vragen over je baby of peuter kun je terecht bij Kind en Gezin.",
+            "fr": "Pour vos questions sur votre bébé ou tout-petit, adressez-vous à Kind en Gezin."
+          },
+          "term": {
+            "nl": "de opvoeding",
+            "fr": "l'éducation"
+          }
+        },
+        {
+          "text": {
+            "nl": "Maak je je zorgen over geweld of kindermishandeling? Bel 1712.",
+            "fr": "Vous vous inquiétez d'une violence ou d'une maltraitance d'enfant ? Appelez le 1712."
+          },
+          "term": {
+            "nl": "de kindermishandeling",
+            "fr": "la maltraitance d'enfants"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Geboorteaangifte",
+          "url": "https://www.vlaanderen.be/geboorteaangifte"
+        },
+        {
+          "title": "Belgium.be: Kinderen (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/kinderen"
+        },
+        {
+          "title": "Vlaanderen.be: Vlaams Groeipakket",
+          "url": "https://www.vlaanderen.be/vlaams-groeipakket"
+        },
+        {
+          "title": "Vlaanderen.be: Een scheiding en kinderen",
+          "url": "https://www.vlaanderen.be/gezin/samenwonen-huwen-en-scheiden/scheiden/een-scheiding-en-kinderen"
+        },
+        {
+          "title": "Vlaanderen.be: Hulp bij opvoedingsvragen",
+          "url": "https://www.vlaanderen.be/gezin/kinderen/opvoeding/hulp-bij-opvoedingsvragen"
+        },
+        {
+          "title": "Vlaanderen.be: Vertrouwenscentrum kindermishandeling",
+          "url": "https://www.vlaanderen.be/gezin/kinderen/jeugdhulp/vertrouwenscentrum-kindermishandeling"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-L04",
+      "objective": "GE4",
+      "topics": [
+        "CAW",
+        "JAC",
+        "Tele-Onthaal",
+        "Awel",
+        "CGG"
+      ],
+      "title": {
+        "nl": "Hulp vinden",
+        "fr": "Trouver de l'aide"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Het CAW helpt bij persoonlijke en relationele problemen. Gratis nummer: 0800 13 500.",
+            "fr": "Le CAW aide en cas de problèmes personnels et relationnels. Numéro gratuit : 0800 13 500."
+          },
+          "term": {
+            "nl": "het welzijnswerk",
+            "fr": "l'aide sociale"
+          }
+        },
+        {
+          "text": {
+            "nl": "Het JAC is er voor jongeren van 12 tot 25 jaar.",
+            "fr": "Le JAC s'adresse aux jeunes de 12 à 25 ans."
+          },
+          "term": {
+            "nl": "de jongere",
+            "fr": "le jeune"
+          }
+        },
+        {
+          "text": {
+            "nl": "Tele-Onthaal luistert 24 uur op 24 op het nummer 106.",
+            "fr": "Tele-Onthaal écoute 24 heures sur 24 au numéro 106."
+          },
+          "term": {
+            "nl": "de hulplijn",
+            "fr": "la ligne d'aide"
+          }
+        },
+        {
+          "text": {
+            "nl": "Awel is er voor kinderen en jongeren, gratis en anoniem, op het nummer 102.",
+            "fr": "Awel s'adresse aux enfants et aux jeunes, gratuitement et anonymement, au numéro 102."
+          },
+          "term": {
+            "nl": "anoniem",
+            "fr": "anonyme"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een CGG behandelt ernstige psychische problemen, zonder opname.",
+            "fr": "Un CGG soigne les problèmes psychiques graves, sans hospitalisation."
+          },
+          "term": {
+            "nl": "de geestelijke gezondheid",
+            "fr": "la santé mentale"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: CAW: Centrum voor Algemeen Welzijnswerk",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/zorg-vinden/caw-centrum-voor-algemeen-welzijnswerk"
+        },
+        {
+          "title": "Vlaanderen.be: Openbare hulpdiensten en infolijnen",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/noodhulp/openbare-hulpdiensten-en-infolijnen"
+        },
+        {
+          "title": "Vlaanderen.be: Psychische gezondheid",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/psychische-gezondheid"
+        },
+        {
+          "title": "Vlaanderen.be: Awel",
+          "url": "https://www.vlaanderen.be/gezin/kinderen/jeugdhulp/awel"
+        },
+        {
+          "title": "Vlaanderen.be: Voorzieningen voor geestelijke gezondheidszorg",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/psychische-gezondheid/voorzieningen-voor-geestelijke-gezondheidszorg"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ],
+  "questions": [
+    {
+      "id": "GE-001",
+      "objective": "GE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "feitelijk samenwonen",
+        "gezinsvormen"
+      ],
+      "prompt": {
+        "nl": "Jullie wonen samen in hetzelfde huis, maar hebben geen enkel papier ondertekend. Hoe heet dat?",
+        "fr": "Vous vivez ensemble dans la même maison, mais vous n'avez signé aucun papier. Comment cela s'appelle-t-il ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Wettelijk samenwonen",
+            "fr": "La cohabitation légale (wettelijk samenwonen)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Feitelijk samenwonen",
+            "fr": "La cohabitation de fait"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een burgerlijk huwelijk zonder getuigen",
+            "fr": "Un mariage civil sans témoins"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Een koppel kan op drie manieren samenleven: feitelijk samenwonen, wettelijk samenwonen of trouwen. Bij feitelijk samenwonen onderteken je niets. Je bent dan niet beschermd: je erft bijvoorbeeld niet automatisch van je partner.",
+        "fr": "Un couple peut vivre ensemble de trois manières : cohabitation de fait, cohabitation légale ou mariage. Dans la cohabitation de fait (feitelijk samenwonen), on ne signe rien. Vous n'êtes alors pas protégé : par exemple, vous n'héritez pas automatiquement de votre partenaire."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Het leven als koppel (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/het_leven_als_koppel"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-002",
+      "objective": "GE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "wettelijk samenwonen"
+      ],
+      "prompt": {
+        "nl": "Waar leg je een verklaring van wettelijk samenwonen af?",
+        "fr": "Où fait-on une déclaration de cohabitation légale (wettelijk samenwonen) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Bij de notaris, met twee getuigen",
+            "fr": "Chez le notaire, avec deux témoins"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij de rechtbank",
+            "fr": "Au tribunal"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij de gemeente",
+            "fr": "À la commune"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Voor wettelijk samenwonen leg je een verklaring af bij de ambtenaar van de burgerlijke stand van je gemeente. Wettelijk samenwonen geeft een beperkte bescherming, bijvoorbeeld voor de gezinswoning. Het kan ook met een vriend of een familielid.",
+        "fr": "Pour la cohabitation légale, vous faites une déclaration devant l'officier de l'état civil de votre commune. Elle donne une protection limitée, par exemple pour le logement familial. Elle est aussi possible avec un ami ou un membre de la famille."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wettelijk samenwonen",
+          "url": "https://www.vlaanderen.be/wettelijk-samenwonen"
+        },
+        {
+          "title": "Belgium.be: Het leven als koppel (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/het_leven_als_koppel"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-003",
+      "objective": "GE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "huwelijk"
+      ],
+      "prompt": {
+        "nl": "Hoe oud moet je minstens zijn om in België te trouwen?",
+        "fr": "Quel âge faut-il avoir au minimum pour se marier en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "18 jaar",
+            "fr": "18 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "16 jaar",
+            "fr": "16 ans"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "21 jaar",
+            "fr": "21 ans"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Om te trouwen moet je minstens 18 jaar zijn. Beide partners moeten vrij toestemmen. Het huwelijk wordt gesloten door de ambtenaar van de burgerlijke stand van de gemeente.",
+        "fr": "Pour se marier, il faut avoir au moins 18 ans. Les deux partenaires doivent consentir librement. Le mariage est célébré par l'officier de l'état civil de la commune."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Huwelijk",
+          "url": "https://www.vlaanderen.be/huwelijk"
+        },
+        {
+          "title": "Belgium.be: Het leven als koppel (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/het_leven_als_koppel"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-004",
+      "objective": "GE1",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "vrije partnerkeuze"
+      ],
+      "prompt": {
+        "nl": "Je familie wil dat je trouwt met iemand die je zelf niet kiest. Wat zegt de Belgische wet?",
+        "fr": "Votre famille veut que vous épousiez quelqu'un que vous n'avez pas choisi. Que dit la loi belge ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De ouders beslissen tot je 21 jaar bent",
+            "fr": "Les parents décident jusqu'à vos 21 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een gedwongen huwelijk is verboden",
+            "fr": "Le mariage forcé est interdit"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het mag als de twee families akkoord gaan",
+            "fr": "C'est permis si les deux familles sont d'accord"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Je kiest zelf met wie je trouwt. Beide partners moeten vrij toestemmen. Een gedwongen huwelijk is verboden en wie iemand dwingt om te trouwen, kan gestraft worden.",
+        "fr": "Vous choisissez vous-même la personne que vous épousez. Les deux partenaires doivent consentir librement. Le mariage forcé est interdit et la personne qui force quelqu'un à se marier peut être punie."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Huwelijk",
+          "url": "https://www.vlaanderen.be/huwelijk"
+        },
+        {
+          "title": "Belgium.be: Het leven als koppel (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/het_leven_als_koppel"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-005",
+      "objective": "GE1",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "verbod op polygamie"
+      ],
+      "prompt": {
+        "nl": "Een man is al getrouwd en wil in België met een tweede vrouw trouwen. Mag dat?",
+        "fr": "Un homme est déjà marié et veut épouser une deuxième femme en Belgique. Est-ce permis ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, als de eerste echtgenote schriftelijk akkoord gaat",
+            "fr": "Oui, si la première épouse donne son accord par écrit"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, als de wet van zijn land van herkomst het toelaat",
+            "fr": "Oui, si la loi de son pays d'origine le permet"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Nee, je mag maar met één persoon getrouwd zijn",
+            "fr": "Non, on ne peut être marié qu'à une seule personne"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "In België is bigamie verboden en strafbaar. Dat geldt ook voor buitenlanders die in België trouwen, zelfs als de wet van hun land polygamie toelaat.",
+        "fr": "En Belgique, la bigamie est interdite et punissable. Cela vaut aussi pour les étrangers qui se marient en Belgique, même si la loi de leur pays autorise la polygamie."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Huwelijk",
+          "url": "https://www.vlaanderen.be/huwelijk"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-006",
+      "objective": "GE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "huwelijk"
+      ],
+      "prompt": {
+        "nl": "Je wil ook een religieus huwelijk. Wat moet eerst gebeuren?",
+        "fr": "Vous voulez aussi un mariage religieux. Qu'est-ce qui doit avoir lieu en premier ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het burgerlijk huwelijk bij de gemeente",
+            "fr": "Le mariage civil à la commune"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het religieuze huwelijk, daarna het burgerlijke",
+            "fr": "Le mariage religieux, puis le mariage civil"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De volgorde kies je zelf",
+            "fr": "Vous choisissez l'ordre vous-même"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Het burgerlijk huwelijk moet plaatsvinden vóór het eventuele religieuze huwelijk. Het wordt gesloten door de ambtenaar van de burgerlijke stand.",
+        "fr": "Le mariage civil doit avoir lieu avant l'éventuel mariage religieux. Il est célébré par l'officier de l'état civil."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Huwelijk",
+          "url": "https://www.vlaanderen.be/huwelijk"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-007",
+      "objective": "GE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "echtscheiding"
+      ],
+      "prompt": {
+        "nl": "Jullie willen scheiden en zijn het over alles eens. Welke echtscheiding past daarbij?",
+        "fr": "Vous voulez divorcer et vous êtes d'accord sur tout. Quel divorce convient ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Echtscheiding op grond van onherstelbare ontwrichting",
+            "fr": "Le divorce pour désunion irrémédiable"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Echtscheiding door onderlinge toestemming",
+            "fr": "Le divorce par consentement mutuel"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een scheiding per brief aan de gemeente",
+            "fr": "Un divorce par lettre envoyée à la commune"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Er zijn twee vormen van echtscheiding. Bij onderlinge toestemming zijn de partners het over alles eens. Zijn ze het niet eens, dan is er de echtscheiding op grond van onherstelbare ontwrichting. Hulp vind je onder meer bij een bemiddelaar, een advocaat, een notaris of het CAW.",
+        "fr": "Il existe deux formes de divorce. Par consentement mutuel (onderlinge toestemming), les partenaires sont d'accord sur tout. Sinon, il y a le divorce pour désunion irrémédiable (onherstelbare ontwrichting). Vous trouvez de l'aide auprès d'un médiateur, d'un avocat, d'un notaire ou du CAW."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Echtscheiding",
+          "url": "https://www.vlaanderen.be/gezin/samenwonen-huwen-en-scheiden/scheiden/echtscheiding"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-008",
+      "objective": "GE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "gezinsplanning"
+      ],
+      "prompt": {
+        "nl": "Waar kun je terecht voor advies over voorbehoedsmiddelen?",
+        "fr": "Où pouvez-vous demander conseil sur les moyens de contraception ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen in het ziekenhuis, na een opname van één dag",
+            "fr": "Seulement à l'hôpital, après une hospitalisation d'une journée complète"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij de dienst burgerzaken",
+            "fr": "Au service de la population"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij je huisarts of een centrum voor gezinsplanning",
+            "fr": "Chez votre médecin généraliste ou dans un centre de planning familial"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Met voorbehoedsmiddelen kun je geboorten plannen. Advies krijg je bij je huisarts, je gynaecoloog of een centrum voor gezinsplanning. In Vlaanderen kun je ook terecht bij een CAW of op de website Alles over seks.",
+        "fr": "Les moyens de contraception permettent de planifier les naissances. Vous êtes conseillé par votre médecin généraliste, votre gynécologue ou un centre de planning familial. En Flandre, vous pouvez aussi vous adresser à un CAW ou consulter le site « Alles over seks »."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Gezinsplanning",
+          "url": "https://www.belgium.be/nl/familie/kinderen/gezinsplanning"
+        },
+        {
+          "title": "Belgium.be: Kinderen (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/kinderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-009",
+      "objective": "GE2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "wet tegen discriminatie op grond van geslacht",
+        "gelijkheid van vrouwen en mannen"
+      ],
+      "prompt": {
+        "nl": "Een werkgever weigert een sollicitante omdat ze zwanger is. Wat zegt de wet?",
+        "fr": "Un employeur refuse une candidate parce qu'elle est enceinte. Que dit la loi ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Dat is discriminatie en verboden",
+            "fr": "C'est une discrimination interdite"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Dat mag, want de werkgever kiest vrij wie hij aanneemt",
+            "fr": "C'est permis, car l'employeur choisit librement qui il engage"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Dat mag tijdens de eerste zes maanden",
+            "fr": "C'est permis pendant les six premiers mois"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De Genderwet van 10 mei 2007 verbiedt elke discriminatie op grond van geslacht. Discriminatie wegens zwangerschap, bevalling of moederschap is daarmee gelijkgesteld.",
+        "fr": "La loi Genre du 10 mai 2007 interdit toute discrimination fondée sur le sexe. La discrimination pour cause de grossesse, d'accouchement ou de maternité y est assimilée."
+      },
+      "sources": [
+        {
+          "title": "Instituut voor de gelijkheid van vrouwen en mannen: Een discriminatievrije toegang tot werk",
+          "url": "https://igvm-iefh.belgium.be/sites/default/files/129_-_toegang_tot_werk_sollicitanten.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-010",
+      "objective": "GE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "gelijkheid van vrouwen en mannen"
+      ],
+      "prompt": {
+        "nl": "Je wordt gediscrimineerd omdat je een vrouw bent. Bij welke instelling kun je terecht?",
+        "fr": "Vous êtes discriminée parce que vous êtes une femme. À quelle institution pouvez-vous vous adresser ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De Vlaamse Dienst voor Arbeidsbemiddeling en Beroepsopleiding",
+            "fr": "Le service flamand de l'emploi et de la formation professionnelle (VDAB)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het Instituut voor de Gelijkheid van Vrouwen en Mannen",
+            "fr": "L'Institut pour l'égalité des femmes et des hommes"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het Kinderrechtencommissariaat",
+            "fr": "Le Commissariat aux droits de l'enfant"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Voor een melding of klacht over discriminatie op basis van geslacht neem je contact op met het Instituut voor de Gelijkheid van Vrouwen en Mannen.",
+        "fr": "Pour un signalement ou une plainte concernant une discrimination fondée sur le sexe, vous contactez l'Institut pour l'égalité des femmes et des hommes (Instituut voor de Gelijkheid van Vrouwen en Mannen)."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Discriminatie melden",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/conflicten-en-misdrijven/hulp-en-melding/discriminatie-melden"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-011",
+      "objective": "GE2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "genderidentiteit"
+      ],
+      "prompt": {
+        "nl": "Beschermt de wet ook transgender personen tegen discriminatie?",
+        "fr": "La loi protège-t-elle aussi les personnes transgenres contre la discrimination ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, de wet beschermt alleen vrouwen die zwanger zijn of pas bevallen",
+            "fr": "Non, la loi protège seulement les femmes enceintes ou qui viennent d'accoucher"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen in de openbare sector",
+            "fr": "Seulement dans le secteur public"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, discriminatie op grond van genderidentiteit is verboden",
+            "fr": "Oui, la discrimination fondée sur l'identité de genre est interdite"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De Genderwet stelt discriminatie op basis van geslachtsverandering, genderidentiteit en genderexpressie gelijk aan discriminatie op grond van geslacht. Ze is dus verboden.",
+        "fr": "La loi Genre assimile la discrimination fondée sur le changement de sexe, l'identité de genre et l'expression de genre à une discrimination fondée sur le sexe. Elle est donc interdite."
+      },
+      "sources": [
+        {
+          "title": "Instituut voor de gelijkheid van vrouwen en mannen: Een discriminatievrije toegang tot werk",
+          "url": "https://igvm-iefh.belgium.be/sites/default/files/129_-_toegang_tot_werk_sollicitanten.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-012",
+      "objective": "GE2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "rolpatronen",
+        "gelijkheid van vrouwen en mannen"
+      ],
+      "prompt": {
+        "nl": "Een bedrijf zoekt een magazijnier en schrijft in de vacature: 'alleen mannen'. Mag dat?",
+        "fr": "Une entreprise cherche un magasinier et écrit dans l'offre : « hommes uniquement ». Est-ce permis ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, een job staat open voor vrouwen en mannen",
+            "fr": "Non, un emploi est ouvert aux femmes et aux hommes"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, voor zwaar werk mag een bedrijf altijd alleen mannen vragen",
+            "fr": "Oui, pour un travail lourd, on peut toujours demander seulement des hommes"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, als het bedrijf klein is",
+            "fr": "Oui, si l'entreprise est petite"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De Genderwet verbiedt elke vorm van discriminatie op grond van geslacht, ook bij de toegang tot werk. Een uitzondering kan alleen bij een wezenlijke en bepalende beroepsvereiste.",
+        "fr": "La loi Genre interdit toute discrimination fondée sur le sexe, y compris dans l'accès à l'emploi. Une exception n'est possible que pour une exigence professionnelle essentielle et déterminante."
+      },
+      "sources": [
+        {
+          "title": "Instituut voor de gelijkheid van vrouwen en mannen: Een discriminatievrije toegang tot werk",
+          "url": "https://igvm-iefh.belgium.be/sites/default/files/129_-_toegang_tot_werk_sollicitanten.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-013",
+      "objective": "GE3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "kinderrechten",
+        "opgroeien bij de ouders",
+        "gezond opgroeien"
+      ],
+      "prompt": {
+        "nl": "Welke rechten geeft het Kinderrechtenverdrag van de Verenigde Naties aan kinderen?",
+        "fr": "Quels droits la Convention des Nations unies relative aux droits de l'enfant donne-t-elle aux enfants ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Recht op een eigen inkomen vanaf de leeftijd van twaalf jaar",
+            "fr": "Le droit à un revenu propre à partir de l'âge de douze ans, payé par l'État"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Recht op onderwijs, gezondheidszorg en een gezinsleven",
+            "fr": "Le droit à l'enseignement, aux soins de santé et à une vie de famille"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Recht om zelf te stemmen",
+            "fr": "Le droit de voter eux-mêmes"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Het Kinderrechtenverdrag van 20 november 1989 geeft kinderen onder meer recht op een goed leven, onderwijs, gezondheidszorg en een gezinsleven. Het beschermt hen ook tegen alle vormen van geweld en uitbuiting.",
+        "fr": "La Convention du 20 novembre 1989 donne notamment aux enfants le droit à une bonne vie, à l'enseignement, aux soins de santé et à une vie de famille. Elle les protège aussi contre toute forme de violence et d'exploitation."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Kinderrechten",
+          "url": "https://www.belgium.be/nl/familie/kinderen/kinderrechten"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-014",
+      "objective": "GE3",
+      "kind": "values",
+      "scope": "VL",
+      "topics": [
+        "bescherming tegen geweld en misbruik",
+        "intrafamiliaal geweld"
+      ],
+      "prompt": {
+        "nl": "Je maakt je zorgen over een kind in je buurt dat misschien mishandeld wordt. Wat kun je doen?",
+        "fr": "Vous vous inquiétez pour un enfant de votre quartier qui est peut-être maltraité. Que pouvez-vous faire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Niets, opvoeding is een privézaak van de ouders",
+            "fr": "Rien, l'éducation est une affaire privée des parents"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het nummer 1733 bellen",
+            "fr": "Appeler le numéro 1733"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De hulplijn 1712 bellen",
+            "fr": "Appeler la ligne d'aide 1712"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Als burger kun je met je bezorgdheid terecht bij de hulplijn 1712. Een hulpverlener luistert en bekijkt samen met jou welke stappen mogelijk zijn om het kind te helpen.",
+        "fr": "En tant que citoyen, vous pouvez appeler la ligne d'aide 1712. Un intervenant vous écoute et regarde avec vous quelles démarches sont possibles pour aider l'enfant."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vertrouwenscentrum kindermishandeling",
+          "url": "https://www.vlaanderen.be/gezin/kinderen/jeugdhulp/vertrouwenscentrum-kindermishandeling"
+        },
+        {
+          "title": "Vlaanderen.be: Hulplijn geweld, misbruik en kindermishandeling 1712",
+          "url": "https://www.vlaanderen.be/hulplijn-geweld-misbruik-en-kindermishandeling-1712"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-015",
+      "objective": "GE3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "Kind en Gezin",
+        "gezond opgroeien"
+      ],
+      "prompt": {
+        "nl": "Je hebt vragen over de opvoeding van je baby. Waar kun je in Vlaanderen terecht?",
+        "fr": "Vous avez des questions sur l'éducation de votre bébé. Où pouvez-vous vous adresser en Flandre ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Bij Kind en Gezin",
+            "fr": "À Kind en Gezin"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij het centrum voor leerlingenbegeleiding",
+            "fr": "Au centre d'encadrement des élèves (CLB)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij de VDAB",
+            "fr": "Au VDAB"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Ouders van kinderen tot 3 jaar kunnen met opvoedingsvragen terecht bij Kind en Gezin, bijvoorbeeld op het spreekuur opvoedingsondersteuning of via de Kind en Gezin-Lijn. Voor oudere kinderen zijn er de Opvoedingslijn en het CLB.",
+        "fr": "Les parents d'enfants jusqu'à 3 ans peuvent poser leurs questions d'éducation à Kind en Gezin, par exemple à la consultation de soutien à l'éducation ou via la Kind en Gezin-Lijn. Pour les enfants plus âgés, il y a l'Opvoedingslijn et le CLB."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Hulp bij opvoedingsvragen",
+          "url": "https://www.vlaanderen.be/gezin/kinderen/opvoeding/hulp-bij-opvoedingsvragen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-016",
+      "objective": "GE3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "Huis van het Kind"
+      ],
+      "prompt": {
+        "nl": "Wat is een Huis van het Kind?",
+        "fr": "Qu'est-ce qu'un « Huis van het Kind » ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een internaat voor kinderen van wie de ouders in het buitenland werken",
+            "fr": "Un internat pour les enfants dont les parents travaillent à l'étranger"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een plek waar gezinnen terechtkunnen met opvoedingsvragen",
+            "fr": "Un lieu où les familles peuvent poser leurs questions d'éducation"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een kinderafdeling van het ziekenhuis",
+            "fr": "Le service pédiatrique de l'hôpital"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "In sommige gemeenten is er een Huis van het Kind of een opvoedingswinkel. Het is een laagdrempelig samenwerkingsinitiatief van verschillende partners uit de regio, waar je terechtkunt met je vragen over opvoeding.",
+        "fr": "Dans certaines communes, il y a un Huis van het Kind ou un opvoedingswinkel. C'est une initiative accessible, portée par plusieurs partenaires de la région, où vous pouvez poser vos questions sur l'éducation."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Hulp bij opvoedingsvragen",
+          "url": "https://www.vlaanderen.be/gezin/kinderen/opvoeding/hulp-bij-opvoedingsvragen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-017",
+      "objective": "GE3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+geboorte en erkenning"
+      ],
+      "prompt": {
+        "nl": "Waar en wanneer geef je de geboorte van je kind aan?",
+        "fr": "Où et quand déclarez-vous la naissance de votre enfant ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Bij de gemeente waar je woont, binnen het eerste jaar na de geboorte",
+            "fr": "À la commune où vous habitez, dans l'année qui suit la naissance"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij het ziekenfonds, binnen drie maanden",
+            "fr": "À la mutualité, dans les trois mois"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij de gemeente waar het kind geboren is, binnen 15 dagen",
+            "fr": "À la commune où l'enfant est né, dans les 15 jours"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Je geeft de geboorte aan bij de burgerlijke stand van de gemeente waar je kind geboren is, ten laatste 15 dagen na de bevalling. Met de geboortebewijzen vraag je onder meer het Groeipakket aan en schrijf je je kind in bij het ziekenfonds.",
+        "fr": "Vous déclarez la naissance à l'état civil de la commune où votre enfant est né, au plus tard 15 jours après l'accouchement. Les attestations de naissance servent notamment à demander le Groeipakket et à inscrire l'enfant à la mutualité."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Geboorteaangifte",
+          "url": "https://www.vlaanderen.be/geboorteaangifte"
+        },
+        {
+          "title": "Belgium.be: Kinderen (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/kinderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-018",
+      "objective": "GE3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+geboorte en erkenning",
+        "gedeelde verantwoordelijkheid van de ouders"
+      ],
+      "prompt": {
+        "nl": "Jullie zijn niet getrouwd en krijgen een kind. Hoe wordt de vader officieel ouder?",
+        "fr": "Vous n'êtes pas mariés et vous attendez un enfant. Comment le père devient-il officiellement parent ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Hij erkent het kind, bijvoorbeeld bij de gemeente",
+            "fr": "Il reconnaît l'enfant, par exemple à la commune"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Hij stuurt een brief naar het ziekenfonds van de moeder",
+            "fr": "Il envoie une lettre recommandée à la mutualité de la mère"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Dat gebeurt altijd automatisch",
+            "fr": "Cela se fait toujours automatiquement"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Bij een getrouwd koppel is de partner van de moeder automatisch de ouder. Ben je niet getrouwd, dan kun je je kind erkennen, voor of na de geboorte. Dat kan bij de gemeente of bij een notaris. Daarna heb je dezelfde rechten en plichten als ouder.",
+        "fr": "Dans un couple marié, le partenaire de la mère est automatiquement le parent. Si vous n'êtes pas marié, vous pouvez reconnaître votre enfant, avant ou après la naissance, à la commune ou chez un notaire. Vous avez ensuite les mêmes droits et devoirs de parent."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Een kind erkennen",
+          "url": "https://www.vlaanderen.be/een-kind-erkennen"
+        },
+        {
+          "title": "Belgium.be: Kinderen (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/kinderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-019",
+      "objective": "GE3",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "gedeelde verantwoordelijkheid van de ouders"
+      ],
+      "prompt": {
+        "nl": "Ouders zijn gescheiden. Wie beslist over de school en de medische behandelingen van hun kind?",
+        "fr": "Des parents sont séparés. Qui décide de l'école et des traitements médicaux de leur enfant ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen de ouder bij wie het kind het grootste deel van de tijd woont",
+            "fr": "Seulement le parent chez qui l'enfant habite la plus grande partie du temps"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De twee ouders samen",
+            "fr": "Les deux parents ensemble"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen de vader",
+            "fr": "Seulement le père"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Ook na een scheiding oefenen de ouders het ouderlijk gezag samen uit. Ze beslissen samen over belangrijke zaken, zoals de schoolkeuze en medische behandelingen. Raken ze het niet eens over de regeling voor de kinderen, dan beslist de rechter in het belang van het kind.",
+        "fr": "Même après une séparation, les parents exercent ensemble l'autorité parentale. Ils décident ensemble des choses importantes, comme le choix de l'école et les traitements médicaux. S'ils ne s'accordent pas sur l'organisation pour les enfants, le juge décide dans l'intérêt de l'enfant."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Een scheiding en kinderen",
+          "url": "https://www.vlaanderen.be/gezin/samenwonen-huwen-en-scheiden/scheiden/een-scheiding-en-kinderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-020",
+      "objective": "GE3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "+Groeipakket"
+      ],
+      "prompt": {
+        "nl": "Wat is het Vlaams Groeipakket?",
+        "fr": "Qu'est-ce que le « Groeipakket » flamand ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een pakket schoolboeken dat elke leerling gratis van de school krijgt",
+            "fr": "Un colis de livres scolaires que chaque élève reçoit gratuitement de l'école"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een spaarrekening voor kinderen",
+            "fr": "Un compte d'épargne pour enfants"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Financiële steun voor gezinnen met kinderen",
+            "fr": "Une aide financière pour les familles avec enfants"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Heb je kinderen en woon je in Vlaanderen, dan kun je het Groeipakket krijgen. Elk kind krijgt automatisch een maandelijks basisbedrag. Soms komen daar toeslagen bij.",
+        "fr": "Si vous avez des enfants et que vous habitez en Flandre, vous pouvez recevoir le Groeipakket. Chaque enfant reçoit automatiquement un montant de base mensuel. Des suppléments s'y ajoutent parfois."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vlaams Groeipakket",
+          "url": "https://www.vlaanderen.be/vlaams-groeipakket"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Mesures annoncées par le gouvernement flamand, décret attendu : à revérifier."
+    },
+    {
+      "id": "GE-021",
+      "objective": "GE3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "+kinderopvang"
+      ],
+      "prompt": {
+        "nl": "Hoeveel betaal je in een kinderopvang met inkomenstarief?",
+        "fr": "Combien payez-vous dans une crèche à tarif lié au revenu (kinderopvang met inkomenstarief) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een prijs die afhangt van je inkomen",
+            "fr": "Un prix qui dépend de vos revenus"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Voor elk gezin dezelfde vaste prijs per dag",
+            "fr": "Le même prix fixe par jour pour chaque famille"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Niets, de opvang is altijd gratis",
+            "fr": "Rien, l'accueil est toujours gratuit"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "In een kinderopvang met inkomenstarief betaal je volgens je inkomen. Je hebt een attest inkomenstarief nodig. Dat vraag je aan bij het agentschap Opgroeien, via Mijn Opgroeien.",
+        "fr": "Dans une kinderopvang met inkomenstarief, vous payez selon vos revenus. Il vous faut une attestation (attest inkomenstarief), à demander à l'agence Opgroeien via Mijn Opgroeien."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Kinderopvang met inkomenstarief",
+          "url": "https://www.vlaanderen.be/kinderopvang-met-inkomenstarief"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-022",
+      "objective": "GE4",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "seksuele vrijheid",
+        "lichamelijke integriteit"
+      ],
+      "prompt": {
+        "nl": "Vanaf welke leeftijd kan een jongere in principe toestemmen met seksuele handelingen?",
+        "fr": "À partir de quel âge un jeune peut-il en principe consentir à des actes sexuels ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Vanaf 12 jaar",
+            "fr": "À partir de 12 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Vanaf 16 jaar",
+            "fr": "À partir de 16 ans"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Vanaf 21 jaar",
+            "fr": "À partir de 21 ans"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Een minderjarige jonger dan 16 jaar kan in principe geen toestemming geven voor seksuele handelingen. Er bestaat een uitzondering voor leeftijdsgenoten tussen 14 en 16 jaar. Seksuele handelingen zonder toestemming zijn strafbaar.",
+        "fr": "Un mineur de moins de 16 ans ne peut en principe pas consentir à des actes sexuels. Une exception existe entre jeunes du même âge, de 14 à 16 ans. Les actes sexuels sans consentement sont punissables."
+      },
+      "sources": [
+        {
+          "title": "FOD Justitie: Seksuele misdrijven (infractions sexuelles)",
+          "url": "https://justice.belgium.be/fr/themes/securite_et_criminalite/infractions_sexuelles"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-023",
+      "objective": "GE4",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "seksuele geaardheid"
+      ],
+      "prompt": {
+        "nl": "Kunnen twee mannen of twee vrouwen in België met elkaar trouwen?",
+        "fr": "Deux hommes ou deux femmes peuvent-ils se marier en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, zij kunnen alleen wettelijk samenwonen",
+            "fr": "Non, ils peuvent seulement cohabiter légalement"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen als ze allebei Belg zijn",
+            "fr": "Seulement s'ils sont tous les deux belges"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, dat kan",
+            "fr": "Oui, c'est possible"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "In België kunnen twee personen van hetzelfde geslacht trouwen. Ze kunnen ook wettelijk samenwonen.",
+        "fr": "En Belgique, deux personnes du même sexe peuvent se marier. Elles peuvent aussi faire une déclaration de cohabitation légale."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Het leven als koppel (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/het_leven_als_koppel"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-024",
+      "objective": "GE4",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "Awel"
+      ],
+      "prompt": {
+        "nl": "Voor wie is Awel, op het gratis nummer 102?",
+        "fr": "À qui s'adresse Awel, au numéro gratuit 102 ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor kinderen en jongeren met een vraag of een probleem",
+            "fr": "Aux enfants et aux jeunes qui ont une question ou un problème"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Voor ouders die een plaats in de kinderopvang of een school zoeken",
+            "fr": "Aux parents qui cherchent une place en crèche ou dans une école"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor werkzoekenden",
+            "fr": "Aux demandeurs d'emploi"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Awel luistert naar alle kinderen en jongeren met een vraag, een verhaal of een probleem. Een gesprek is gratis en anoniem. Je kunt bellen naar 102, mailen of chatten.",
+        "fr": "Awel écoute tous les enfants et les jeunes qui ont une question, une histoire ou un problème. L'entretien est gratuit et anonyme. On peut appeler le 102, envoyer un mail ou chatter."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Awel",
+          "url": "https://www.vlaanderen.be/gezin/kinderen/jeugdhulp/awel"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-025",
+      "objective": "GE4",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "CAW"
+      ],
+      "prompt": {
+        "nl": "Je hebt relatieproblemen of er is geweld thuis. Welke dienst helpt je gratis en in vertrouwen?",
+        "fr": "Vous avez des problèmes de couple ou il y a de la violence à la maison. Quel service vous aide gratuitement et en toute confiance ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De dienst burgerzaken van de gemeente",
+            "fr": "Le service de la population de la commune"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het CAW",
+            "fr": "Le CAW"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De VDAB",
+            "fr": "Le VDAB"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Een centrum voor algemeen welzijnswerk (CAW) helpt mensen met problemen, bijvoorbeeld bij relatieproblemen, partnergeweld of schulden. De hulp is vertrouwelijk, vrijwillig en in eerste instantie gratis. Je kunt bellen naar het gratis nummer 0800 13 500, mailen, chatten of langsgaan.",
+        "fr": "Un centre d'aide sociale générale (CAW) aide les personnes en difficulté, par exemple en cas de problèmes de couple, de violence conjugale ou de dettes. L'aide est confidentielle, volontaire et gratuite dans un premier temps. Vous pouvez appeler le numéro gratuit 0800 13 500, envoyer un mail, chatter ou vous rendre sur place."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: CAW: Centrum voor Algemeen Welzijnswerk",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/zorg-vinden/caw-centrum-voor-algemeen-welzijnswerk"
+        },
+        {
+          "title": "Belgium.be: Gezinsproblemen",
+          "url": "https://www.belgium.be/nl/familie/koppel/gezinsproblemen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-026",
+      "objective": "GE4",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "JAC"
+      ],
+      "prompt": {
+        "nl": "Voor wie is het JAC?",
+        "fr": "À qui s'adresse le JAC ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor ouders van baby's en peuters tot 3 jaar",
+            "fr": "Aux parents de bébés et de tout-petits jusqu'à 3 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Voor 65-plussers",
+            "fr": "Aux personnes de 65 ans et plus"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor jongeren van 12 tot 25 jaar",
+            "fr": "Aux jeunes de 12 à 25 ans"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Het JAC is het Jongeren Advies Centrum van het CAW. Jongeren tussen 12 en 25 jaar kunnen er terecht met hun vragen en problemen.",
+        "fr": "Le JAC est le centre de conseil pour jeunes (Jongeren Advies Centrum) du CAW. Les jeunes de 12 à 25 ans peuvent s'y adresser avec leurs questions et leurs problèmes."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Openbare hulpdiensten en infolijnen",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/noodhulp/openbare-hulpdiensten-en-infolijnen"
+        },
+        {
+          "title": "Vlaanderen.be: CAW: Centrum voor Algemeen Welzijnswerk",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/zorg-vinden/caw-centrum-voor-algemeen-welzijnswerk"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-027",
+      "objective": "GE4",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "Tele-Onthaal"
+      ],
+      "prompt": {
+        "nl": "Je hebt het moeilijk en wil anoniem met iemand praten. Welk nummer is van Tele-Onthaal?",
+        "fr": "Vous traversez une période difficile et voulez parler à quelqu'un de façon anonyme. Quel est le numéro de Tele-Onthaal ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "106",
+            "fr": "106"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "101",
+            "fr": "101"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "1733",
+            "fr": "1733"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Tele-Onthaal is een telefonische hulpdienst die je bijstaat als je het moeilijk hebt. Je kunt 24 uur op 24 bellen naar 106 en je verhaal doen bij een vrijwilliger. Chatten kan ook.",
+        "fr": "Tele-Onthaal est un service d'aide par téléphone qui vous soutient quand vous traversez une période difficile. Vous pouvez appeler le 106, 24 heures sur 24, et parler à un bénévole. Le chat est aussi possible."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Psychische gezondheid",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/psychische-gezondheid"
+        },
+        {
+          "title": "Vlaanderen.be: Openbare hulpdiensten en infolijnen",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/noodhulp/openbare-hulpdiensten-en-infolijnen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GE-028",
+      "objective": "GE4",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "CGG"
+      ],
+      "prompt": {
+        "nl": "Wat doet een centrum voor geestelijke gezondheidszorg (CGG)?",
+        "fr": "Que fait un centre de santé mentale (CGG) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het betaalt de uitkeringen van mensen die langdurig ziek zijn en niet kunnen werken",
+            "fr": "Il paie les indemnités des personnes malades de longue durée qui ne peuvent pas travailler"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het behandelt mensen met ernstige psychische problemen, zonder opname",
+            "fr": "Il soigne des personnes qui ont de graves problèmes psychiques, sans hospitalisation"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het organiseert het inburgeringstraject",
+            "fr": "Il organise le parcours d'intégration"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Een CGG biedt gespecialiseerde behandeling aan mensen met een ernstige psychische zorgnood. De hulp is ambulant: er is geen opname. Er zijn teams voor volwassenen, ouderen en kinderen en jongeren.",
+        "fr": "Un CGG offre un traitement spécialisé aux personnes qui ont un besoin sérieux de soins psychiques. L'aide est ambulatoire : il n'y a pas d'hospitalisation. Il y a des équipes pour les adultes, les personnes âgées et les enfants et jeunes."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Voorzieningen voor geestelijke gezondheidszorg",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/psychische-gezondheid/voorzieningen-voor-geestelijke-gezondheidszorg"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ]
+}

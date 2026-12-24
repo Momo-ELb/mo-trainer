@@ -31,6 +31,23 @@ def test_a_draft_question_covers_nothing(tree: ContentTree) -> None:
     assert row.missing == ("opzegtermijn",)
 
 
+def test_an_added_notion_never_counts(tree: ContentTree) -> None:
+    tree.theme["objectives"][0]["topics"].append("+verhuizen")
+    tree.theme["questions"][1]["topics"] = ["+verhuizen"]
+    (row,) = rows(tree)
+    assert row.topics == ("huurovereenkomst", "huurwaarborg", "opzegtermijn")
+    assert row.added == ("+verhuizen",)
+    assert coverage.totals([row]) == (1, 3)
+
+
+def test_report_counts_the_added_notions(
+    tree: ContentTree, capsys: pytest.CaptureFixture[str]
+) -> None:
+    tree.theme["objectives"][0]["topics"].append("+verhuizen")
+    assert main(["--content", str(tree.write()), "coverage"]) == 0
+    assert "Notions ajoutées par nous, hors décompte : 1." in capsys.readouterr().out
+
+
 def test_totals(tree: ContentTree) -> None:
     tree.theme["questions"][1]["topics"] = ["opzegtermijn", "huurovereenkomst"]
     assert coverage.totals(rows(tree)) == (3, 3)

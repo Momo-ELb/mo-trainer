@@ -12,6 +12,10 @@
     {"domain": "opgroeien.be", "owner": "Agentschap Opgroeien (Kind en Gezin)"},
     {"domain": "kindengezin.be", "owner": "Kind en Gezin (Agentschap Opgroeien)"},
     {"domain": "1712.be", "owner": "Hulplijn 1712, soutenue par les autorités flamandes"},
-    {"domain": "vvsg.be", "owner": "Vereniging van Vlaamse Steden en Gemeenten"}
+    {"domain": "vvsg.be", "owner": "Vereniging van Vlaamse Steden en Gemeenten"},
+    {"domain": "unia.be", "owner": "Unia, institution publique indépendante de lutte contre la discrimination"},
+    {"domain": "wikifin.be", "owner": "Wikifin, programme d'éducation financière de la FSMA"},
+    {"domain": "senate.be", "owner": "Sénat de Belgique"},
+    {"domain": "europa.eu", "owner": "Union européenne (dont european-union.europa.eu)"}
   ]
 }

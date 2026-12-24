@@ -28,7 +28,7 @@
       "id": "VS",
       "slug": "verblijfssituatie",
       "order": 2,
-      "status": "planned",
+      "status": "ready",
       "title": {
         "nl": "Verblijfssituatie",
         "fr": "Situation de séjour"
@@ -38,7 +38,7 @@
       "id": "GE",
       "slug": "gezin",
       "order": 3,
-      "status": "planned",
+      "status": "ready",
       "title": {
         "nl": "Gezin",
         "fr": "Famille"

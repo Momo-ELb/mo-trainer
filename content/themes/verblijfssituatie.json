@@ -1,0 +1,1494 @@
+{
+  "$schema": "../schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "VS",
+  "slug": "verblijfssituatie",
+  "title": {
+    "nl": "Verblijfssituatie",
+    "fr": "Situation de séjour"
+  },
+  "summary": {
+    "nl": "Verblijfsdocumenten, inburgering en de weg naar de Belgische nationaliteit.",
+    "fr": "Documents de séjour, parcours d'intégration et chemin vers la nationalité belge."
+  },
+  "objectives": [
+    {
+      "id": "VE1",
+      "title": {
+        "nl": "Waarom mensen migreren",
+        "fr": "Pourquoi les gens migrent"
+      },
+      "topics": [
+        "migratiemotieven",
+        "werk",
+        "gezinshereniging",
+        "internationale bescherming",
+        "vrij verkeer in de Europese Unie",
+        "invloed op de leefsituatie"
+      ]
+    },
+    {
+      "id": "VE2",
+      "title": {
+        "nl": "Verblijf en documenten",
+        "fr": "Séjour et documents"
+      },
+      "topics": [
+        "soorten verblijfsdocumenten",
+        "rechten en plichten",
+        "stappen naar de Belgische nationaliteit",
+        "identiteitskaart",
+        "Dienst Vreemdelingenzaken",
+        "Agentschap Integratie en Inburgering"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "VS-L01",
+      "objective": "VE1",
+      "topics": [
+        "migratiemotieven",
+        "werk",
+        "internationale bescherming",
+        "vrij verkeer in de Europese Unie"
+      ],
+      "title": {
+        "nl": "Waarom mensen naar België komen",
+        "fr": "Pourquoi on vient en Belgique"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Welke documenten je nodig hebt, hangt af van je nationaliteit en van de duur en het doel van je verblijf.",
+            "fr": "Les documents nécessaires dépendent de votre nationalité, de la durée et du but de votre séjour."
+          },
+          "term": {
+            "nl": "het verblijf",
+            "fr": "le séjour"
+          }
+        },
+        {
+          "text": {
+            "nl": "Burgers van de Europese Unie genieten van het vrij verkeer van personen.",
+            "fr": "Les citoyens de l'Union européenne bénéficient de la libre circulation des personnes."
+          },
+          "term": {
+            "nl": "het vrij verkeer",
+            "fr": "la libre circulation"
+          }
+        },
+        {
+          "text": {
+            "nl": "Wie in zijn land vervolging of ernstige schade riskeert, kan asiel aanvragen.",
+            "fr": "La personne qui risque des persécutions ou des atteintes graves dans son pays peut demander l'asile."
+          },
+          "term": {
+            "nl": "het asiel",
+            "fr": "l'asile"
+          }
+        },
+        {
+          "text": {
+            "nl": "Het CGVS onderzoekt de asielaanvraag. Fedasil regelt de opvang.",
+            "fr": "Le CGVS examine la demande d'asile. Fedasil organise l'accueil."
+          },
+          "term": {
+            "nl": "de opvang",
+            "fr": "l'accueil"
+          }
+        },
+        {
+          "text": {
+            "nl": "Wie niet uit de EU, de EER of Zwitserland komt, heeft een werkvergunning nodig om als werknemer te werken.",
+            "fr": "Les personnes qui ne viennent pas de l'UE, de l'EEE ou de Suisse ont besoin d'un permis de travail pour travailler comme salarié."
+          },
+          "term": {
+            "nl": "de werkvergunning",
+            "fr": "le permis de travail"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Belgium.be: Verblijfsdocumenten voor België",
+          "url": "https://www.belgium.be/nl/familie/internationaal/buitenlanders/verblijfsdocumenten"
+        },
+        {
+          "title": "Belgium.be: Als buitenlander naar België verhuizen",
+          "url": "https://www.belgium.be/nl/huisvesting/verhuizen/naar_belgie/buitenlanders"
+        },
+        {
+          "title": "Belgium.be: Vluchtelingen",
+          "url": "https://www.belgium.be/nl/familie/internationaal/buitenlanders/vluchtelingen"
+        },
+        {
+          "title": "Belgium.be: Werken in België (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/komen_werken_belgie"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-L02",
+      "objective": "VE2",
+      "topics": [
+        "soorten verblijfsdocumenten",
+        "rechten en plichten",
+        "identiteitskaart",
+        "Dienst Vreemdelingenzaken"
+      ],
+      "title": {
+        "nl": "Je verblijfsdocumenten",
+        "fr": "Vos documents de séjour"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Blijf je langer dan drie maanden? Meld je dan binnen acht dagen na je aankomst bij de gemeente.",
+            "fr": "Vous restez plus de trois mois ? Présentez-vous à la commune dans les huit jours après votre arrivée."
+          },
+          "term": {
+            "nl": "de inschrijving",
+            "fr": "l'inscription"
+          }
+        },
+        {
+          "text": {
+            "nl": "De elektronische vreemdelingenkaart is er voor EU-burgers en niet-EU-burgers vanaf 12 jaar.",
+            "fr": "La carte électronique pour étrangers existe pour les citoyens de l'UE et hors UE, à partir de 12 ans."
+          },
+          "term": {
+            "nl": "de vreemdelingenkaart",
+            "fr": "la carte pour étrangers"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een A kaart is voor een verblijf van beperkte duur, een B kaart voor onbeperkte duur.",
+            "fr": "La carte A vaut pour un séjour de durée limitée, la carte B pour une durée illimitée."
+          },
+          "term": {
+            "nl": "de verblijfskaart",
+            "fr": "la carte de séjour"
+          }
+        },
+        {
+          "text": {
+            "nl": "De Dienst Vreemdelingenzaken is bevoegd voor de verblijfsdocumenten voor een lang verblijf.",
+            "fr": "L'Office des étrangers (Dienst Vreemdelingenzaken) est compétent pour les documents de long séjour."
+          },
+          "term": {
+            "nl": "de Dienst Vreemdelingenzaken",
+            "fr": "l'Office des étrangers"
+          }
+        },
+        {
+          "text": {
+            "nl": "Identiteitskaart verloren of gestolen? Blokkeer ze meteen via DOC STOP: 00800 2123 2123.",
+            "fr": "Carte d'identité perdue ou volée ? Bloquez-la tout de suite via DOC STOP : 00800 2123 2123."
+          },
+          "term": {
+            "nl": "blokkeren",
+            "fr": "bloquer"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Elektronische vreemdelingenkaart",
+          "url": "https://www.vlaanderen.be/elektronische-vreemdelingenkaart"
+        },
+        {
+          "title": "Belgium.be: Verblijfsdocumenten voor België",
+          "url": "https://www.belgium.be/nl/familie/internationaal/buitenlanders/verblijfsdocumenten"
+        },
+        {
+          "title": "Belgium.be: Als buitenlander naar België verhuizen",
+          "url": "https://www.belgium.be/nl/huisvesting/verhuizen/naar_belgie/buitenlanders"
+        },
+        {
+          "title": "Belgium.be: Identiteitskaart (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/identiteitskaart"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-L03",
+      "objective": "VE2",
+      "topics": [
+        "rechten en plichten",
+        "Agentschap Integratie en Inburgering"
+      ],
+      "title": {
+        "nl": "Inburgering",
+        "fr": "Le parcours d'intégration"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Het inburgeringstraject heeft vier onderdelen: Nederlands, maatschappelijke oriëntatie, werk en participatie.",
+            "fr": "Le parcours d'intégration a quatre volets : néerlandais, orientation sociale, emploi et participation."
+          },
+          "term": {
+            "nl": "het inburgeringstraject",
+            "fr": "le parcours d'intégration"
+          }
+        },
+        {
+          "text": {
+            "nl": "Voor sommige nieuwkomers is het traject verplicht. Wie het dan niet volgt, kan een boete krijgen.",
+            "fr": "Pour certains nouveaux arrivants, le parcours est obligatoire. Celui qui ne le suit pas peut alors recevoir une amende."
+          },
+          "term": {
+            "nl": "verplicht",
+            "fr": "obligatoire"
+          }
+        },
+        {
+          "text": {
+            "nl": "Je legt je doelen vast in een inburgeringscontract. Haal je ze, dan krijg je een inburgeringsattest.",
+            "fr": "Vous fixez vos objectifs dans un contrat d'intégration. Si vous les atteignez, vous recevez une attestation d'intégration."
+          },
+          "term": {
+            "nl": "het inburgeringsattest",
+            "fr": "l'attestation d'intégration"
+          }
+        },
+        {
+          "text": {
+            "nl": "In Vlaanderen ga je naar het Agentschap Integratie en Inburgering, in Antwerpen naar Atlas, in Gent naar Amal.",
+            "fr": "En Flandre, adressez-vous à l'Agentschap Integratie en Inburgering, à Anvers à Atlas, à Gand à Amal."
+          },
+          "term": {
+            "nl": "het agentschap",
+            "fr": "l'agence"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Inburgering",
+          "url": "https://www.vlaanderen.be/inburgering"
+        },
+        {
+          "title": "Agentschap Integratie en Inburgering: Inburgering",
+          "url": "https://www.integratie-inburgering.be/nl/inburgering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-L04",
+      "objective": "VE2",
+      "topics": [
+        "stappen naar de Belgische nationaliteit"
+      ],
+      "title": {
+        "nl": "Belg worden",
+        "fr": "Devenir belge"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "De regels over de nationaliteit zijn federaal: ze gelden in heel België.",
+            "fr": "Les règles sur la nationalité sont fédérales : elles valent dans toute la Belgique."
+          },
+          "term": {
+            "nl": "de nationaliteit",
+            "fr": "la nationalité"
+          }
+        },
+        {
+          "text": {
+            "nl": "Je moet je hoofdverblijfplaats in België hebben op basis van een wettelijk verblijf.",
+            "fr": "Vous devez avoir votre résidence principale en Belgique sur la base d'un séjour légal."
+          },
+          "term": {
+            "nl": "het wettelijk verblijf",
+            "fr": "le séjour légal"
+          }
+        },
+        {
+          "text": {
+            "nl": "De gewone weg is de nationaliteitsverklaring. Die dien je in bij je gemeente.",
+            "fr": "La voie normale est la déclaration de nationalité. Vous l'introduisez à votre commune."
+          },
+          "term": {
+            "nl": "de nationaliteitsverklaring",
+            "fr": "la déclaration de nationalité"
+          }
+        },
+        {
+          "text": {
+            "nl": "Naturalisatie is een uitzondering. De Kamer van volksvertegenwoordigers beslist erover.",
+            "fr": "La naturalisation est une exception. La Chambre des représentants en décide."
+          },
+          "term": {
+            "nl": "de naturalisatie",
+            "fr": "la naturalisation"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Verwerving van de Belgische nationaliteit",
+          "url": "https://www.vlaanderen.be/gezin/nationaliteit-en-identiteit/verwerving-van-de-belgische-nationaliteit"
+        },
+        {
+          "title": "Belgium.be: Belg worden",
+          "url": "https://www.belgium.be/nl/familie/internationaal/buitenlanders/belg_worden"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ],
+  "questions": [
+    {
+      "id": "VS-001",
+      "objective": "VE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "migratiemotieven",
+        "invloed op de leefsituatie"
+      ],
+      "prompt": {
+        "nl": "Waarvan hangt af welke verblijfsdocumenten je nodig hebt om naar België te komen?",
+        "fr": "De quoi dépendent les documents de séjour nécessaires pour venir en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen van je leeftijd",
+            "fr": "Seulement de votre âge"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Van je nationaliteit en van de duur en het doel van je verblijf",
+            "fr": "De votre nationalité, de la durée et du but de votre séjour"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Van de gemeente waar je wil wonen",
+            "fr": "De la commune où vous voulez habiter"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Welke documenten je nodig hebt, hangt af van je nationaliteit, van hoelang je blijft en van het doel van je verblijf. Voor EU-burgers volstaat meestal een identiteitskaart of paspoort. Anderen hebben misschien een visum nodig.",
+        "fr": "Les documents nécessaires dépendent de votre nationalité, de la durée de votre séjour et de son but. Pour les citoyens de l'UE, une carte d'identité ou un passeport suffit le plus souvent. Les autres ont peut-être besoin d'un visa."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Verblijfsdocumenten voor België",
+          "url": "https://www.belgium.be/nl/familie/internationaal/buitenlanders/verblijfsdocumenten"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-002",
+      "objective": "VE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "vrij verkeer in de Europese Unie"
+      ],
+      "prompt": {
+        "nl": "Voor wie geldt het vrij verkeer van personen?",
+        "fr": "À qui s'applique la libre circulation des personnes ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor iedereen die een toeristenvisum heeft",
+            "fr": "À toute personne qui a un visa touristique"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen voor Belgen",
+            "fr": "Seulement aux Belges"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor burgers van de Europese Unie",
+            "fr": "Aux citoyens de l'Union européenne"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Binnen de Europese Unie geldt een vrij verkeer van personen. Daardoor zijn de verblijfsregels voor EU-burgers veel soepeler dan voor onderdanen van andere landen. Het geldt ook voor Noorwegen, IJsland en Liechtenstein.",
+        "fr": "Dans l'Union européenne, les personnes circulent librement. Les règles de séjour sont donc beaucoup plus souples pour les citoyens de l'UE que pour les ressortissants d'autres pays. Cela vaut aussi pour la Norvège, l'Islande et le Liechtenstein."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Als buitenlander naar België verhuizen",
+          "url": "https://www.belgium.be/nl/huisvesting/verhuizen/naar_belgie/buitenlanders"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-003",
+      "objective": "VE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "internationale bescherming"
+      ],
+      "prompt": {
+        "nl": "Wie kan in België asiel aanvragen?",
+        "fr": "Qui peut demander l'asile en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Wie in zijn land vervolging of ernstige schade riskeert",
+            "fr": "La personne qui risque des persécutions ou des atteintes graves dans son pays"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Wie in België een beter betaalde job of een goedkopere woning zoekt",
+            "fr": "La personne qui cherche en Belgique un emploi mieux payé ou un logement moins cher"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Wie als toerist langer wil blijven",
+            "fr": "Le touriste qui veut rester plus longtemps"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Vreemdelingen die in hun thuisland vervolging of ernstige schade riskeren en zich buiten hun land bevinden, kunnen asiel vragen. In België gebeurt dat bij de Dienst Vreemdelingenzaken in Brussel of aan de grens.",
+        "fr": "Les étrangers qui risquent des persécutions ou des atteintes graves dans leur pays, et qui se trouvent hors de celui-ci, peuvent demander l'asile. En Belgique, cela se fait à l'Office des étrangers (Dienst Vreemdelingenzaken) à Bruxelles ou à la frontière."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Vluchtelingen",
+          "url": "https://www.belgium.be/nl/familie/internationaal/buitenlanders/vluchtelingen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-004",
+      "objective": "VE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "internationale bescherming"
+      ],
+      "prompt": {
+        "nl": "Welke instantie onderzoekt een asielaanvraag?",
+        "fr": "Quelle instance examine une demande d'asile ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De Vlaamse Dienst voor Arbeidsbemiddeling en Beroepsopleiding (VDAB)",
+            "fr": "Le service flamand de l'emploi et de la formation professionnelle (VDAB)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het Commissariaat-generaal voor de Vluchtelingen en de Staatlozen (CGVS)",
+            "fr": "Le Commissariat général aux réfugiés et aux apatrides (CGVS)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De gemeente waar de asielzoeker verblijft",
+            "fr": "La commune où séjourne le demandeur d'asile"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Het CGVS onderzoekt de asielaanvraag. De procedure leidt tot de beslissing of iemand als vluchteling erkend wordt of subsidiaire bescherming krijgt. Wie niet erkend wordt, krijgt een bevel om het land te verlaten.",
+        "fr": "Le CGVS (CGRA en français) examine la demande d'asile. La procédure aboutit à la décision de reconnaître la personne comme réfugiée ou de lui accorder la protection subsidiaire. Celle qui n'est pas reconnue reçoit un ordre de quitter le pays."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Vluchtelingen",
+          "url": "https://www.belgium.be/nl/familie/internationaal/buitenlanders/vluchtelingen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-005",
+      "objective": "VE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "internationale bescherming"
+      ],
+      "prompt": {
+        "nl": "Wie regelt de opvang van asielzoekers terwijl hun aanvraag onderzocht wordt?",
+        "fr": "Qui organise l'accueil des demandeurs d'asile pendant l'examen de leur demande ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het OCMW van de hoofdstad",
+            "fr": "Le CPAS (OCMW) de la capitale"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De Dienst Vreemdelingenzaken",
+            "fr": "L'Office des étrangers"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Fedasil",
+            "fr": "Fedasil"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Tijdens het onderzoek van de aanvraag krijgt de asielzoeker opvang. Fedasil, het federaal agentschap voor de opvang van asielzoekers, wijst hem toe aan een opvangcentrum.",
+        "fr": "Pendant l'examen de sa demande, le demandeur d'asile est accueilli. Fedasil, l'agence fédérale pour l'accueil des demandeurs d'asile, lui désigne un centre d'accueil."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Vluchtelingen",
+          "url": "https://www.belgium.be/nl/familie/internationaal/buitenlanders/vluchtelingen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-006",
+      "objective": "VE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "gezinshereniging"
+      ],
+      "prompt": {
+        "nl": "Je echtgenote komt uit het buitenland bij jou in België wonen. Hoe heet die procedure?",
+        "fr": "Votre épouse vient de l'étranger pour vivre avec vous en Belgique. Comment s'appelle cette procédure ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Gezinshereniging",
+            "fr": "Le regroupement familial"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Naturalisatie",
+            "fr": "La naturalisation"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Inburgering",
+            "fr": "Le parcours d'intégration"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Een familielid van een EU-burger of van een Belg kan via de procedure gezinshereniging een verblijfskaart krijgen: de F kaart.",
+        "fr": "Un membre de la famille d'un citoyen de l'UE ou d'un Belge peut obtenir une carte de séjour par la procédure de regroupement familial (gezinshereniging) : la carte F."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Elektronische vreemdelingenkaart",
+          "url": "https://www.vlaanderen.be/elektronische-vreemdelingenkaart"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-007",
+      "objective": "VE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "werk"
+      ],
+      "prompt": {
+        "nl": "Wie heeft een werkvergunning nodig om in België als werknemer te werken?",
+        "fr": "Qui a besoin d'un permis de travail pour travailler comme salarié en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Elke buitenlander, ook wie uit een EU-land komt",
+            "fr": "Tout étranger, même celui qui vient d'un pays de l'UE"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Wie niet uit de EU, de EER of Zwitserland komt",
+            "fr": "La personne qui ne vient pas de l'UE, de l'EEE ou de Suisse"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen wie langer dan vijf jaar wil blijven",
+            "fr": "Seulement la personne qui veut rester plus de cinq ans"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Kom je niet uit een land van de Europese Unie, dan heb je een werkvergunning nodig. Je hebt er geen nodig als je uit de Europese Unie, de Europese Economische Ruimte of Zwitserland komt.",
+        "fr": "Si vous ne venez pas d'un pays de l'Union européenne, il vous faut un permis de travail (werkvergunning). Il n'est pas nécessaire si vous venez de l'Union européenne, de l'Espace économique européen ou de Suisse."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Werken in België (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/komen_werken_belgie"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "La source officielle simplifie (des exceptions existent selon le statut de séjour) : à relire."
+    },
+    {
+      "id": "VS-008",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "soorten verblijfsdocumenten"
+      ],
+      "prompt": {
+        "nl": "Waar vraag je een visum voor België aan?",
+        "fr": "Où demande-t-on un visa pour la Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Bij de gemeente, na je aankomst in België",
+            "fr": "À la commune, après l'arrivée en Belgique"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij de politie aan de grens",
+            "fr": "À la police, à la frontière"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij de Belgische ambassade of het consulaat in het land waar je woont",
+            "fr": "À l'ambassade ou au consulat de Belgique dans le pays où l'on habite"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Een visum is een sticker in je paspoort. Het geeft toelating om een bepaalde periode in België te verblijven. Je vraagt het aan bij de Belgische ambassade of het consulaat in het land waar je woont.",
+        "fr": "Un visa est un autocollant apposé dans le passeport. Il autorise à séjourner en Belgique pendant une période donnée. Vous le demandez à l'ambassade ou au consulat de Belgique dans le pays où vous habitez."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Verblijfsdocumenten voor België",
+          "url": "https://www.belgium.be/nl/familie/internationaal/buitenlanders/verblijfsdocumenten"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-009",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "rechten en plichten"
+      ],
+      "prompt": {
+        "nl": "Je wil langer dan drie maanden in België blijven. Wat moet je doen na je aankomst?",
+        "fr": "Vous voulez rester plus de trois mois en Belgique. Que devez-vous faire après votre arrivée ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Je binnen acht dagen melden bij de gemeente waar je verblijft",
+            "fr": "Vous présenter dans les huit jours à la commune où vous séjournez"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je binnen een jaar melden bij de federale politie in de hoofdstad",
+            "fr": "Vous présenter dans l'année à la police fédérale, dans la capitale"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Niets, tot je werk hebt gevonden",
+            "fr": "Rien, tant que vous n'avez pas trouvé de travail"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Wie als buitenlander langer dan drie maanden in België wil verblijven, moet zich binnen acht dagen na aankomst melden bij de gemeente waar hij verblijft en zich laten inschrijven.",
+        "fr": "L'étranger qui veut séjourner plus de trois mois en Belgique doit se présenter, dans les huit jours après son arrivée, à la commune où il séjourne et s'y faire inscrire."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Als buitenlander naar België verhuizen",
+          "url": "https://www.belgium.be/nl/huisvesting/verhuizen/naar_belgie/buitenlanders"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-010",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "soorten verblijfsdocumenten"
+      ],
+      "prompt": {
+        "nl": "Wat is het verschil tussen een A kaart en een B kaart?",
+        "fr": "Quelle est la différence entre une carte A et une carte B ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De A kaart is voor EU-burgers, de B kaart voor alle andere landen",
+            "fr": "La carte A est pour les citoyens de l'UE, la carte B pour tous les autres pays"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De A kaart is voor beperkte duur, de B kaart voor onbeperkte duur",
+            "fr": "La carte A vaut pour une durée limitée, la carte B pour une durée illimitée"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De A kaart is voor kinderen, de B kaart voor volwassenen",
+            "fr": "La carte A est pour les enfants, la carte B pour les adultes"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "De A kaart en de B kaart zijn bewijzen van inschrijving in het vreemdelingenregister voor mensen van buiten de EU. De A kaart geldt voor een verblijf van beperkte duur, de B kaart voor een verblijf van onbeperkte duur.",
+        "fr": "Les cartes A et B prouvent l'inscription au registre des étrangers pour les personnes hors UE. La carte A vaut pour un séjour de durée limitée, la carte B pour un séjour de durée illimitée."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Elektronische vreemdelingenkaart",
+          "url": "https://www.vlaanderen.be/elektronische-vreemdelingenkaart"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-011",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "soorten verblijfsdocumenten"
+      ],
+      "prompt": {
+        "nl": "Vanaf welke leeftijd krijgt een niet-Belg een elektronische vreemdelingenkaart?",
+        "fr": "À partir de quel âge un non-Belge reçoit-il une carte électronique pour étrangers ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Vanaf 6 jaar",
+            "fr": "À partir de 6 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Vanaf 18 jaar",
+            "fr": "À partir de 18 ans"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Vanaf 12 jaar",
+            "fr": "À partir de 12 ans"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De elektronische vreemdelingenkaart geldt vanaf de leeftijd van 12 jaar, voor EU-burgers en voor niet-EU-burgers. Voor jongere kinderen bestaat er een apart identiteitsbewijs.",
+        "fr": "La carte électronique pour étrangers vaut à partir de 12 ans, pour les citoyens de l'UE comme pour les autres. Pour les enfants plus jeunes, il existe un document d'identité distinct."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Elektronische vreemdelingenkaart",
+          "url": "https://www.vlaanderen.be/elektronische-vreemdelingenkaart"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-012",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "Dienst Vreemdelingenzaken"
+      ],
+      "prompt": {
+        "nl": "Welke dienst is bevoegd voor de verblijfsdocumenten van wie lang in België wil blijven?",
+        "fr": "Quel service est compétent pour les documents de séjour des personnes qui veulent rester longtemps en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De Dienst Vreemdelingenzaken",
+            "fr": "L'Office des étrangers (Dienst Vreemdelingenzaken)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De Federale Overheidsdienst Financiën",
+            "fr": "Le Service public fédéral Finances (FOD Financiën)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De Rijksdienst voor Sociale Zekerheid",
+            "fr": "L'Office national de sécurité sociale (RSZ)"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Een visum valt onder de FOD Buitenlandse Zaken. De verblijfsdocumenten voor een lang of permanent verblijf vallen onder de Dienst Vreemdelingenzaken van de FOD Binnenlandse Zaken.",
+        "fr": "Le visa relève du SPF Affaires étrangères. Les documents de séjour pour un séjour long ou permanent relèvent de l'Office des étrangers (Dienst Vreemdelingenzaken) du SPF Intérieur."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Verblijfsdocumenten voor België",
+          "url": "https://www.belgium.be/nl/familie/internationaal/buitenlanders/verblijfsdocumenten"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-013",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "Agentschap Integratie en Inburgering"
+      ],
+      "prompt": {
+        "nl": "Welke organisatie biedt in Vlaanderen het inburgeringstraject aan?",
+        "fr": "Quelle organisation propose le parcours d'intégration (inburgeringstraject) en Flandre ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het Commissariaat-generaal voor de Vluchtelingen en de Staatlozen",
+            "fr": "Le Commissariat général aux réfugiés et aux apatrides"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het Agentschap Integratie en Inburgering",
+            "fr": "L'Agentschap Integratie en Inburgering"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De Rijksdienst voor Arbeidsvoorziening",
+            "fr": "L'Office national de l'emploi (RVA)"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Het Agentschap Integratie en Inburgering (AgII) verzorgt de inburgeringstrajecten in Vlaanderen. In Antwerpen doet Atlas dat, in Gent Amal en in Brussel Bon.",
+        "fr": "L'Agentschap Integratie en Inburgering (AgII) organise les parcours d'intégration en Flandre. À Anvers, c'est Atlas, à Gand Amal et à Bruxelles Bon."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Inburgering",
+          "url": "https://www.vlaanderen.be/inburgering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-014",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "rechten en plichten"
+      ],
+      "prompt": {
+        "nl": "Welk onderdeel hoort bij het inburgeringstraject?",
+        "fr": "Quel volet fait partie du parcours d'intégration (inburgeringstraject) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een rijopleiding voor het rijbewijs B",
+            "fr": "Une formation à la conduite pour le permis B, avec examen"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een cursus Frans",
+            "fr": "Un cours de français"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Maatschappelijke oriëntatie",
+            "fr": "L'orientation sociale (maatschappelijke oriëntatie)"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Het inburgeringstraject bestaat uit vier onderdelen: Nederlands leren, maatschappelijke oriëntatie, inschrijving bij de VDAB (of Actiris in Brussel) en een participatie- en netwerktraject.",
+        "fr": "Le parcours d'intégration comprend quatre volets : apprendre le néerlandais, l'orientation sociale, l'inscription au VDAB (ou chez Actiris à Bruxelles) et un parcours de participation et de réseau."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Inburgering",
+          "url": "https://www.vlaanderen.be/inburgering"
+        },
+        {
+          "title": "Agentschap Integratie en Inburgering: Inburgering",
+          "url": "https://www.integratie-inburgering.be/nl/inburgering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-015",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "rechten en plichten"
+      ],
+      "prompt": {
+        "nl": "Is het inburgeringstraject verplicht?",
+        "fr": "Le parcours d'intégration est-il obligatoire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor sommige nieuwkomers wel: wie het dan niet volgt, kan een boete krijgen",
+            "fr": "Pour certains nouveaux arrivants, oui : sans le suivre, ils risquent une amende"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, het is voor iedereen volledig vrijwillig",
+            "fr": "Non, il est entièrement volontaire pour tout le monde"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, voor alle inwoners van Vlaanderen",
+            "fr": "Oui, pour tous les habitants de Flandre"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Het inburgeringstraject is verplicht voor sommige inburgeraars. Of je verplicht bent, hangt af van je verblijfssituatie. Wie verplicht is en het traject niet volgt, kan een boete krijgen.",
+        "fr": "Le parcours d'intégration est obligatoire pour certaines personnes. L'obligation dépend de votre situation de séjour. Celui qui est obligé et ne suit pas le parcours peut recevoir une amende."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Inburgering",
+          "url": "https://www.vlaanderen.be/inburgering"
+        },
+        {
+          "title": "Agentschap Integratie en Inburgering: Inburgering",
+          "url": "https://www.integratie-inburgering.be/nl/inburgering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-016",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "rechten en plichten"
+      ],
+      "prompt": {
+        "nl": "Wat krijg je als je de doelen van je inburgeringscontract haalt?",
+        "fr": "Que recevez-vous si vous atteignez les objectifs de votre contrat d'intégration ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De Belgische nationaliteit",
+            "fr": "La nationalité belge"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een inburgeringsattest",
+            "fr": "Une attestation d'intégration (inburgeringsattest)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een verblijfskaart van onbeperkte duur",
+            "fr": "Une carte de séjour de durée illimitée"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Bij de start leg je met een medewerker je doelen vast in een inburgeringscontract. Haal je die doelen, dan krijg je een inburgeringsattest: een officieel bewijs van maatschappelijke integratie.",
+        "fr": "Au début, vous fixez vos objectifs avec un collaborateur dans un contrat d'intégration (inburgeringscontract). Si vous les atteignez, vous recevez l'inburgeringsattest : une preuve officielle d'intégration sociale."
+      },
+      "sources": [
+        {
+          "title": "Agentschap Integratie en Inburgering: Inburgering",
+          "url": "https://www.integratie-inburgering.be/nl/inburgering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-017",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "stappen naar de Belgische nationaliteit"
+      ],
+      "prompt": {
+        "nl": "Waar dien je een nationaliteitsverklaring in om Belg te worden?",
+        "fr": "Où introduit-on une déclaration de nationalité pour devenir belge ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Bij de Dienst Vreemdelingenzaken",
+            "fr": "À l'Office des étrangers"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij het Agentschap Integratie en Inburgering",
+            "fr": "À l'Agentschap Integratie en Inburgering"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij de gemeente",
+            "fr": "À la commune"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Vanaf 18 jaar zijn er twee procedures. De nationaliteitsverklaring is de gewone procedure: je dient ze in bij de gemeente. De naturalisatie is een uitzondering.",
+        "fr": "À partir de 18 ans, il existe deux procédures. La déclaration de nationalité est la procédure normale : vous l'introduisez à la commune. La naturalisation est une exception."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Verwerving van de Belgische nationaliteit",
+          "url": "https://www.vlaanderen.be/gezin/nationaliteit-en-identiteit/verwerving-van-de-belgische-nationaliteit"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-018",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "stappen naar de Belgische nationaliteit"
+      ],
+      "prompt": {
+        "nl": "Wie beslist over een aanvraag tot naturalisatie?",
+        "fr": "Qui décide d'une demande de naturalisation ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De Kamer van volksvertegenwoordigers",
+            "fr": "La Chambre des représentants"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De burgemeester van je gemeente",
+            "fr": "Le bourgmestre de votre commune"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De koning, zonder de regering",
+            "fr": "Le Roi, sans le gouvernement"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Elke aanvraag tot naturalisatie gaat naar de Kamer van volksvertegenwoordigers. De Kamer beslist over de toekenning van de Belgische nationaliteit door naturalisatie.",
+        "fr": "Toute demande de naturalisation est transmise à la Chambre des représentants. La Chambre décide d'accorder ou non la nationalité belge par naturalisation."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Belg worden",
+          "url": "https://www.belgium.be/nl/familie/internationaal/buitenlanders/belg_worden"
+        },
+        {
+          "title": "Vlaanderen.be: Verwerving van de Belgische nationaliteit",
+          "url": "https://www.vlaanderen.be/gezin/nationaliteit-en-identiteit/verwerving-van-de-belgische-nationaliteit"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-019",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "stappen naar de Belgische nationaliteit"
+      ],
+      "prompt": {
+        "nl": "Wat is een voorwaarde om de Belgische nationaliteit te kunnen krijgen?",
+        "fr": "Quelle est une condition pour pouvoir obtenir la nationalité belge ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "In België geboren zijn uit twee Belgische ouders",
+            "fr": "Être né en Belgique de deux parents belges"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je hoofdverblijfplaats in België hebben, op basis van een wettelijk verblijf",
+            "fr": "Avoir sa résidence principale en Belgique, sur la base d'un séjour légal"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Minstens tien jaar een eigen huis bezitten",
+            "fr": "Posséder sa propre maison depuis au moins dix ans"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "De Belgische nationaliteit is alleen mogelijk voor personen die hun hoofdverblijfplaats in België hebben op basis van een wettelijk verblijf. De regels staan in het Wetboek van de Belgische nationaliteit: het is een federale bevoegdheid.",
+        "fr": "La nationalité belge n'est possible que pour les personnes qui ont leur résidence principale en Belgique sur la base d'un séjour légal. Les règles figurent dans le Code de la nationalité belge : c'est une compétence fédérale."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Verwerving van de Belgische nationaliteit",
+          "url": "https://www.vlaanderen.be/gezin/nationaliteit-en-identiteit/verwerving-van-de-belgische-nationaliteit"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-020",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "identiteitskaart"
+      ],
+      "prompt": {
+        "nl": "Vanaf welke leeftijd ben je verplicht om je identiteitskaart altijd bij je te hebben?",
+        "fr": "À partir de quel âge êtes-vous obligé d'avoir toujours votre carte d'identité sur vous ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Vanaf 12 jaar",
+            "fr": "À partir de 12 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Vanaf 18 jaar",
+            "fr": "À partir de 18 ans"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Vanaf 15 jaar",
+            "fr": "À partir de 15 ans"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Vanaf 15 jaar ben je verplicht om je identiteitskaart altijd bij je te hebben. Elke Belg krijgt op 12 jaar automatisch een identiteitskaart.",
+        "fr": "À partir de 15 ans, vous êtes obligé d'avoir toujours votre carte d'identité sur vous. Chaque Belge reçoit automatiquement une carte d'identité à 12 ans."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Elektronische identiteitskaart (eID)",
+          "url": "https://www.vlaanderen.be/elektronische-identiteitskaart-eid"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-021",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "identiteitskaart"
+      ],
+      "prompt": {
+        "nl": "Je identiteitskaart is gestolen. Wat doe je eerst?",
+        "fr": "Votre carte d'identité a été volée. Que faites-vous en premier ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De kaart meteen laten blokkeren via DOC STOP",
+            "fr": "Faire bloquer la carte tout de suite via DOC STOP"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Wachten tot de geldigheid van de kaart afloopt",
+            "fr": "Attendre la fin de la validité de la carte"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een nieuwe pasfoto laten maken",
+            "fr": "Faire faire une nouvelle photo d'identité"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Blokkeer je kaart onmiddellijk via DOC STOP, op het gratis nummer 00800 2123 2123. Zo kan niemand ze nog gebruiken. Ga daarna naar de politie als de kaart gestolen is, of naar de gemeente als je ze verloren bent. Vraag dan een nieuwe kaart aan bij de gemeente.",
+        "fr": "Bloquez immédiatement votre carte via DOC STOP, au numéro gratuit 00800 2123 2123. Plus personne ne peut alors l'utiliser. Allez ensuite à la police si la carte a été volée, ou à la commune si vous l'avez perdue. Demandez enfin une nouvelle carte à la commune."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Identiteitskaart (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/identiteitskaart"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-022",
+      "objective": "VE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "invloed op de leefsituatie"
+      ],
+      "prompt": {
+        "nl": "Waarvan hangen je rechten in de sociale zekerheid af als je naar België komt?",
+        "fr": "De quoi dépendent vos droits à la sécurité sociale quand vous venez en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen van het aantal jaren dat je in je land naar school ging",
+            "fr": "Seulement du nombre d'années d'école suivies dans votre pays"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Van je verblijfssituatie, je statuut en de akkoorden met je land",
+            "fr": "De votre situation de séjour, de votre statut et des accords avec votre pays"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Van niets: iedereen krijgt dezelfde rechten",
+            "fr": "De rien : tout le monde reçoit les mêmes droits"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Ook vreemdelingen kunnen recht hebben op uitkeringen en sociale dienstverlening. Je rechten hangen af van de voorwaarden van je verblijf, van akkoorden tussen België en je land van herkomst of van Europese regels, en van je statuut, bijvoorbeeld werknemer of zelfstandige.",
+        "fr": "Les étrangers aussi peuvent avoir droit à des allocations et à des services sociaux. Vos droits dépendent des conditions de votre séjour, d'accords entre la Belgique et votre pays d'origine ou de règles européennes, et de votre statut, par exemple salarié ou indépendant."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Sociale zekerheid in België",
+          "url": "https://www.belgium.be/nl/familie/internationaal/buitenlanders/sociale_zekerheid"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "VS-023",
+      "objective": "VE2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "Agentschap Integratie en Inburgering"
+      ],
+      "prompt": {
+        "nl": "Je wil een cursus Nederlands (NT2) volgen. Waar ga je best eerst naartoe?",
+        "fr": "Vous voulez suivre un cours de néerlandais (NT2). Où allez-vous d'abord ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Naar de dienst bevolking van de gemeente waar je ingeschreven bent",
+            "fr": "Au service de la population de la commune où vous êtes inscrit"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Naar het ziekenfonds",
+            "fr": "À la mutualité"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Naar een contactpunt van het Agentschap Integratie en Inburgering",
+            "fr": "À un point de contact de l'Agentschap Integratie en Inburgering"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Het contactpunt kijkt naar wat je al kent en verwijst je door naar de opleiding die bij je past, bijvoorbeeld in een centrum voor volwassenenonderwijs of een centrum voor basiseducatie. In Antwerpen ga je naar Atlas, in Gent naar Amal, in Brussel naar het Huis van het Nederlands.",
+        "fr": "Le point de contact regarde ce que vous connaissez déjà et vous oriente vers la formation qui vous convient, par exemple dans un centre d'enseignement pour adultes ou un centre d'éducation de base. À Anvers, adressez-vous à Atlas, à Gand à Amal, à Bruxelles au Huis van het Nederlands."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Op zoek naar een geschikte cursus Nederlands als tweede taal",
+          "url": "https://www.vlaanderen.be/gezin/nationaliteit-en-identiteit/integratie-en-inburgering-in-vlaanderen/op-zoek-naar-een-geschikte-cursus-nederlands-als-tweede-taal"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ]
+}

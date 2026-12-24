@@ -3,6 +3,9 @@
 Each objective lists the notions the official course objectives name for it. Each question
 and each lesson says which of those notions it covers. A notion without a shipped question
 is a gap: the report lists the gaps, objective by objective.
+
+A notion whose label starts with "+" is one we added ourselves (a practical point the official
+objective does not name). It may carry questions, but it never counts in the coverage rate.
 """
 
 from __future__ import annotations
@@ -12,6 +15,8 @@ from typing import Any
 
 from .common import is_shipped
 from .validate import ValidationResult
+
+ADDED_PREFIX = "+"
 
 
 @dataclass(frozen=True)
@@ -23,6 +28,7 @@ class ObjectiveCoverage:
     lesson_only: tuple[str, ...]
     missing: tuple[str, ...]
     questions: int
+    added: tuple[str, ...] = ()
 
 
 def theme_coverage(theme: dict[str, Any]) -> list[ObjectiveCoverage]:
@@ -34,7 +40,7 @@ def theme_coverage(theme: dict[str, Any]) -> list[ObjectiveCoverage]:
         lessons = [x for x in theme["lessons"] if x["objective"] == code and is_shipped(x)]
         asked = {topic for question in questions for topic in question["topics"]}
         taught = {topic for lesson in lessons for topic in lesson.get("topics", [])}
-        topics = objective["topics"]
+        topics = [topic for topic in objective["topics"] if not is_added(topic)]
         rows.append(
             ObjectiveCoverage(
                 theme=theme["id"],
@@ -44,9 +50,15 @@ def theme_coverage(theme: dict[str, Any]) -> list[ObjectiveCoverage]:
                 lesson_only=tuple(t for t in topics if t in taught and t not in asked),
                 missing=tuple(t for t in topics if t not in taught and t not in asked),
                 questions=len(questions),
+                added=tuple(topic for topic in objective["topics"] if is_added(topic)),
             )
         )
     return rows
+
+
+def is_added(topic: str) -> bool:
+    """True for a notion we added ourselves: it is not part of the official objective."""
+    return topic.startswith(ADDED_PREFIX)
 
 
 def content_coverage(result: ValidationResult) -> list[ObjectiveCoverage]:
@@ -80,6 +92,9 @@ def render(result: ValidationResult) -> str:
         for row in gaps:
             names = [*row.lesson_only, *row.missing]
             lines.append(f"- {row.theme} {row.objective} : {', '.join(names)}")
+    added = sum(len(row.added) for row in rows)
+    if added:
+        lines += ["", f"Notions ajoutées par nous, hors décompte : {added}."]
     return "\n".join(lines)
 
 
