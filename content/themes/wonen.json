@@ -398,6 +398,190 @@
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
+    },
+    {
+      "id": "WO-L05",
+      "objective": "WO1",
+      "topics": [
+        "sociale huur",
+        "huursubsidie en huurpremie",
+        "Huurdersbond",
+        "een woning kopen",
+        "hypothecair krediet",
+        "nachtlawaai en buren"
+      ],
+      "title": {
+        "nl": "Sociale huur, steun en kopen",
+        "fr": "Logement social, aides et achat"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Een woonmaatschappij verhuurt sociale woningen. Je schrijft je in via het centraal inschrijvingsregister.",
+            "fr": "Une woonmaatschappij loue des logements sociaux. Vous vous inscrivez via le registre central d'inscription."
+          },
+          "term": {
+            "nl": "de sociale woning",
+            "fr": "le logement social"
+          }
+        },
+        {
+          "text": {
+            "nl": "Met een laag inkomen kun je misschien een huurpremie of een huursubsidie krijgen.",
+            "fr": "Avec un faible revenu, vous pouvez peut-être obtenir une huurpremie ou une huursubsidie."
+          },
+          "term": {
+            "nl": "de huurpremie",
+            "fr": "la prime de location"
+          }
+        },
+        {
+          "text": {
+            "nl": "De Huurdersbond geeft zijn leden informatie en een eerste juridisch advies.",
+            "fr": "Le Huurdersbond donne à ses membres des informations et un premier avis juridique."
+          },
+          "term": {
+            "nl": "het advies",
+            "fr": "l'avis"
+          }
+        },
+        {
+          "text": {
+            "nl": "Koop je een woning, dan betaal je ook belasting en notariskosten. Waarschijnlijk heb je een hypothecaire lening nodig.",
+            "fr": "Si vous achetez un logement, vous payez aussi un impôt et des frais de notaire. Vous aurez probablement besoin d'un prêt hypothécaire."
+          },
+          "term": {
+            "nl": "de lening",
+            "fr": "le prêt"
+          }
+        },
+        {
+          "text": {
+            "nl": "Bij een burenruzie kun je bemiddeling proberen. Dat is veel goedkoper dan een rechtszaak.",
+            "fr": "En cas de conflit de voisinage, vous pouvez essayer la médiation. C'est beaucoup moins cher qu'un procès."
+          },
+          "term": {
+            "nl": "de bemiddeling",
+            "fr": "la médiation"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Een sociale woning huren bij een woonmaatschappij",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-sociale-woning-huren-bij-een-woonmaatschappij"
+        },
+        {
+          "title": "Vlaanderen.be: Vlaamse huurpremie voor kandidaat-huurders van een sociale woning",
+          "url": "https://www.vlaanderen.be/huurpremie"
+        },
+        {
+          "title": "Vlaanderen.be: Hulp bij huurgeschillen",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/hulp-bij-huurgeschillen"
+        },
+        {
+          "title": "Vlaanderen.be: Een huis of appartement kopen",
+          "url": "https://www.vlaanderen.be/een-woning-kopen"
+        },
+        {
+          "title": "Vlaanderen.be: Bemiddeling bij geschillen als alternatief voor de rechtbank",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/conflicten-en-misdrijven/een-rechtszaak-vermijden/bemiddeling-bij-geschillen-als-alternatief-voor-de-rechtbank"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-L06",
+      "objective": "WO3",
+      "topics": [
+        "aansluiting van elektriciteit, gas en water",
+        "telefonie en internet",
+        "facturen",
+        "budgetmeter",
+        "sociale maximumprijs",
+        "energie besparen"
+      ],
+      "title": {
+        "nl": "Water, internet en facturen",
+        "fr": "Eau, internet et factures"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Je waterbedrijf hangt af van de gemeente waar je woont. Je kunt het niet zelf kiezen.",
+            "fr": "Votre société des eaux dépend de la commune où vous habitez. Vous ne pouvez pas la choisir."
+          },
+          "term": {
+            "nl": "het waterbedrijf",
+            "fr": "la société des eaux"
+          }
+        },
+        {
+          "text": {
+            "nl": "Met de simulator van het BIPT vergelijk je de tarieven voor internet, telefoon en tv.",
+            "fr": "Avec le simulateur de l'IBPT (BIPT), vous comparez les tarifs d'internet, de téléphone et de télévision."
+          },
+          "term": {
+            "nl": "het tarief",
+            "fr": "le tarif"
+          }
+        },
+        {
+          "text": {
+            "nl": "Kun je je energiefactuur niet betalen? Je wordt niet meteen afgesloten. Een afbetalingsplan is mogelijk.",
+            "fr": "Vous ne pouvez pas payer votre facture d'énergie ? Vous n'êtes pas coupé tout de suite. Un plan de paiement est possible."
+          },
+          "term": {
+            "nl": "het afbetalingsplan",
+            "fr": "le plan de paiement"
+          }
+        },
+        {
+          "text": {
+            "nl": "Het sociaal tarief is een sterk verlaagd energietarief voor wie bepaalde uitkeringen krijgt.",
+            "fr": "Le tarif social est un tarif d'énergie fortement réduit pour qui reçoit certaines allocations."
+          },
+          "term": {
+            "nl": "het sociaal tarief",
+            "fr": "le tarif social"
+          }
+        },
+        {
+          "text": {
+            "nl": "Energie besparen doe je vooral op verwarming en warm water.",
+            "fr": "Vous économisez de l'énergie surtout sur le chauffage et l'eau chaude."
+          },
+          "term": {
+            "nl": "besparen",
+            "fr": "économiser"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Aan- en afsluiten bij een waterbedrijf",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/water/aan-en-afsluiten-bij-een-waterbedrijf"
+        },
+        {
+          "title": "Vlaanderen.be: Tarieven telefoon, gsm, internet en tv",
+          "url": "https://www.vlaanderen.be/cultuur-sport-en-vrije-tijd/media/tarieven-telefoon-gsm-internet-en-tv"
+        },
+        {
+          "title": "Vlaanderen.be: Wat als u uw factuur voor elektriciteit en aardgas niet betaalt?",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/elektriciteit-en-aardgas/factuur-voor-elektriciteit-en-aardgas/wat-als-u-uw-factuur-voor-elektriciteit-en-aardgas-niet-betaalt"
+        },
+        {
+          "title": "Vlaanderen.be: Sociaal tarief voor energie (elektriciteit, aardgas, warmte)",
+          "url": "https://www.vlaanderen.be/sociaal-tarief-voor-energie-elektriciteit-aardgas-warmte"
+        },
+        {
+          "title": "Vlaanderen.be: Energieverbruik en -kosten verminderen",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/energieverbruik-en-kosten-verminderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
     }
   ],
   "questions": [
@@ -1399,6 +1583,753 @@
       "verifiedOn": "2026-12-24",
       "status": "verified",
       "note": "Règle susceptible de changer : à revérifier sur la source à chaque livraison."
+    },
+    {
+      "id": "WO-021",
+      "objective": "WO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "sociale huur"
+      ],
+      "prompt": {
+        "nl": "Je wil een sociale woning huren in Vlaanderen. Hoe schrijf je je in?",
+        "fr": "Vous voulez louer un logement social en Flandre. Comment vous inscrire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Online, via het centraal inschrijvingsregister",
+            "fr": "En ligne, via le registre central d'inscription"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Met een brief aan de burgemeester van je gemeente",
+            "fr": "Par une lettre au bourgmestre de votre commune"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij een notaris in je gemeente",
+            "fr": "Chez un notaire de votre commune"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Een woonmaatschappij verhuurt sociale woningen aan mensen met een bescheiden inkomen. Je schrijft je online in via het centraal inschrijvingsregister. Lukt dat niet, dan kun je terecht bij je woonmaatschappij. Daarna kom je op een wachtlijst.",
+        "fr": "Une société de logement (woonmaatschappij) loue des logements sociaux aux personnes à revenu modeste. Vous vous inscrivez en ligne via le registre central d'inscription (centraal inschrijvingsregister). Si cela ne marche pas, adressez-vous à votre woonmaatschappij. Vous êtes ensuite placé sur une liste d'attente."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Een sociale woning huren bij een woonmaatschappij",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-sociale-woning-huren-bij-een-woonmaatschappij"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-022",
+      "objective": "WO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "sociale huur"
+      ],
+      "prompt": {
+        "nl": "Wie verhuurt sociale woningen in Vlaanderen?",
+        "fr": "Qui loue les logements sociaux en Flandre ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De VDAB, de Vlaamse dienst voor arbeidsbemiddeling",
+            "fr": "Le VDAB, le service flamand de l'emploi et de la formation"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een woonmaatschappij",
+            "fr": "Une société de logement (woonmaatschappij)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het ziekenfonds",
+            "fr": "La mutualité"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Een woonmaatschappij verhuurt sociale en betaalbare woningen in Vlaanderen: studio's, woningen en appartementen voor mensen met een bescheiden inkomen.",
+        "fr": "Une woonmaatschappij loue des logements sociaux et abordables en Flandre : studios, maisons et appartements pour les personnes à revenu modeste."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Een sociale woning huren bij een woonmaatschappij",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-sociale-woning-huren-bij-een-woonmaatschappij"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-023",
+      "objective": "WO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "huursubsidie en huurpremie"
+      ],
+      "prompt": {
+        "nl": "Je huurt op de private markt, hebt een laag inkomen en staat al jaren op de wachtlijst voor een sociale woning. Welke steun kun je misschien krijgen?",
+        "fr": "Vous louez sur le marché privé, avez un faible revenu et êtes depuis des années sur la liste d'attente d'un logement social. Quelle aide pouvez-vous peut-être obtenir ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een opleidingscheque voor werknemers",
+            "fr": "Un chèque-formation pour les travailleurs salariés"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De schooltoeslag",
+            "fr": "L'allocation scolaire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De Vlaamse huurpremie",
+            "fr": "La prime de location flamande (huurpremie)"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Private huurders met een laag inkomen die minstens 4 jaar op de wachtlijst staan voor een sociale huurwoning, kunnen een maandelijkse huurpremie krijgen. De Vlaamse huursubsidie is er voor wie met een bescheiden inkomen verhuist, bijvoorbeeld van een slechte naar een goede huurwoning.",
+        "fr": "Les locataires privés à faible revenu qui sont depuis au moins 4 ans sur la liste d'attente d'un logement social peuvent obtenir une prime de location mensuelle (huurpremie). La huursubsidie flamande s'adresse à ceux qui déménagent avec un revenu modeste, par exemple d'un mauvais logement vers un bon logement loué."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vlaamse huurpremie voor kandidaat-huurders van een sociale woning",
+          "url": "https://www.vlaanderen.be/huurpremie"
+        },
+        {
+          "title": "Vlaanderen.be: Tegemoetkoming in de huurprijs, Vlaamse huursubsidie",
+          "url": "https://www.vlaanderen.be/huursubsidie"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Durée d'attente (4 ans) : à revérifier à chaque livraison."
+    },
+    {
+      "id": "WO-024",
+      "objective": "WO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "Huurdersbond"
+      ],
+      "prompt": {
+        "nl": "Je bent huurder en wil een eerste juridisch advies over je huurcontract. Van welke organisatie kun je lid worden?",
+        "fr": "Vous êtes locataire et voulez un premier avis juridique sur votre bail. De quelle organisation pouvez-vous devenir membre ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De Huurdersbond",
+            "fr": "Le Huurdersbond (syndicat des locataires)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De Verenigde Eigenaars",
+            "fr": "Les Verenigde Eigenaars (propriétaires)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De Vlaamse Nutsregulator",
+            "fr": "Le régulateur flamand de l'énergie"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Als huurder kun je voor informatie en een eerste juridisch advies terecht bij de Huurdersbond. Je moet er wel lid van zijn. Met vragen over huren kun je ook naar het woonloket van je gemeente.",
+        "fr": "Comme locataire, vous pouvez obtenir des informations et un premier avis juridique auprès du Huurdersbond. Il faut en être membre. Pour vos questions sur la location, vous pouvez aussi aller au guichet logement (woonloket) de votre commune."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Hulp bij huurgeschillen",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/hulp-bij-huurgeschillen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-025",
+      "objective": "WO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "een woning kopen"
+      ],
+      "prompt": {
+        "nl": "Je koopt een bestaande woning. Welke belasting betaal je bovenop de aankoopprijs?",
+        "fr": "Vous achetez un logement existant. Quel impôt payez-vous en plus du prix d'achat ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De btw, net zoals bij de aankoop van een nieuwe woning",
+            "fr": "La TVA, comme pour un logement neuf"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het verkooprecht (registratiebelasting)",
+            "fr": "Le droit de vente (verkooprecht)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De verkeersbelasting",
+            "fr": "La taxe de circulation"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Voor een bestaande woning betaal je het verkooprecht (registratiebelasting). Voor een nieuwe woning betaal je btw. Bij het tekenen van de authentieke akte betaal je ook notariskosten.",
+        "fr": "Pour un logement existant, vous payez le droit de vente (verkooprecht, un droit d'enregistrement). Pour un logement neuf, vous payez la TVA. À la signature de l'acte authentique, vous payez aussi des frais de notaire."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Een huis of appartement kopen",
+          "url": "https://www.vlaanderen.be/een-woning-kopen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-026",
+      "objective": "WO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "hypothecair krediet",
+        "een woning kopen"
+      ],
+      "prompt": {
+        "nl": "Welke lening heb je waarschijnlijk nodig om de aankoop van een woning te betalen?",
+        "fr": "De quel prêt avez-vous probablement besoin pour payer l'achat d'un logement ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een huurwaarborglening van het Vlaams Woningfonds",
+            "fr": "Un prêt pour la garantie locative"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een studielening",
+            "fr": "Un prêt d'études"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een hypothecaire lening",
+            "fr": "Un prêt hypothécaire"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Om de koop van een woning te financieren, moet je waarschijnlijk een hypothecaire lening aangaan. Verschillende instanties bieden leningen aan. Vraag ook na of je in aanmerking komt voor een sociale lening.",
+        "fr": "Pour financer l'achat d'un logement, vous devrez probablement contracter un prêt hypothécaire. Plusieurs organismes proposent des prêts. Vérifiez aussi si vous avez droit à un prêt social."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Een huis of appartement kopen",
+          "url": "https://www.vlaanderen.be/een-woning-kopen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-027",
+      "objective": "WO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "nachtlawaai en buren"
+      ],
+      "prompt": {
+        "nl": "Je hebt al lang ruzie met je buren, bijvoorbeeld over lawaai. Wat kun je proberen in plaats van een rechtszaak?",
+        "fr": "Vous êtes depuis longtemps en conflit avec vos voisins, par exemple à cause du bruit. Que pouvez-vous essayer au lieu d'un procès ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Bemiddeling",
+            "fr": "La médiation"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een klacht bij de VDAB",
+            "fr": "Une plainte au VDAB"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je huur niet meer betalen",
+            "fr": "Ne plus payer votre loyer"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Bij bijna alle geschillen kun je een beroep doen op bemiddeling, ook bij burenruzies en conflicten tussen huurders en verhuurders. Het is een snelle en eenvoudige procedure, die veel goedkoper is dan een rechtszaak.",
+        "fr": "Dans presque tous les litiges, vous pouvez recourir à la médiation, aussi pour les conflits de voisinage et entre locataires et propriétaires. C'est une procédure rapide et simple, beaucoup moins chère qu'un procès."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Bemiddeling bij geschillen als alternatief voor de rechtbank",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/conflicten-en-misdrijven/een-rechtszaak-vermijden/bemiddeling-bij-geschillen-als-alternatief-voor-de-rechtbank"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-028",
+      "objective": "WO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "afvalkalender en sorteergids"
+      ],
+      "prompt": {
+        "nl": "Hoe weet je op welke dag het pmd of het papier bij jou wordt opgehaald?",
+        "fr": "Comment savoir quel jour le PMD ou le papier est collecté chez vous ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Dat is in heel Vlaanderen dezelfde dag",
+            "fr": "C'est le même jour dans toute la Flandre"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je kijkt in de ophaalkalender van je gemeente",
+            "fr": "Vous consultez le calendrier des collectes de votre commune"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je belt naar het noodnummer 112",
+            "fr": "Vous appelez le numéro d'urgence 112"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "De gemeente of de intercommunale zorgt voor de inzameling van het huishoudelijk afval. De regels zijn per gemeente anders. In de ophaalkalender van je gemeente zie je wanneer pmd, papier, restafval of gft wordt ingezameld.",
+        "fr": "La commune ou l'intercommunale organise la collecte des déchets ménagers. Les règles diffèrent d'une commune à l'autre. Le calendrier des collectes (ophaalkalender) de votre commune indique quand le PMD, le papier, les déchets résiduels ou les déchets organiques (gft) sont collectés."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Afvalinzameling en sorteren",
+          "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/afval/afvalinzameling-en-sorteren"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-029",
+      "objective": "WO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "kringloopwinkel"
+      ],
+      "prompt": {
+        "nl": "Je hebt een elektrisch toestel dat nog werkt, maar je hebt het niet meer nodig. Wat kun je ermee doen?",
+        "fr": "Vous avez un appareil électrique qui marche encore, mais vous n'en avez plus besoin. Que pouvez-vous en faire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het in de pmd-zak stoppen, samen met de plastic verpakkingen",
+            "fr": "Le mettre dans le sac PMD, avec les emballages en plastique et les canettes"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het bij het restafval zetten",
+            "fr": "Le mettre avec les déchets résiduels"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het aan iemand schenken of naar een kringwinkel brengen",
+            "fr": "Le donner à quelqu'un ou l'apporter dans un kringwinkel (seconde main)"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Een toestel dat nog werkt, kun je aan iemand schenken of naar een kringwinkel brengen. Het wordt dan opnieuw gebruikt.",
+        "fr": "Un appareil qui fonctionne encore peut être donné à quelqu'un ou apporté dans un kringwinkel (magasin de seconde main). Il est alors réutilisé."
+      },
+      "sources": [
+        {
+          "title": "VVSG: sorteerboodschappen voor huishoudelijk afval",
+          "url": "https://www.vvsg.be/Leden/Diversiteit/vluchtelingen/OVAM_afvalsortering_NL.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-030",
+      "objective": "WO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "sorteren",
+        "recyclagepark"
+      ],
+      "prompt": {
+        "nl": "Je koopt een nieuwe koelkast. Wat kun je met de oude doen?",
+        "fr": "Vous achetez un nouveau frigo. Que pouvez-vous faire de l'ancien ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ze gratis inleveren bij de winkel waar je de nieuwe koopt",
+            "fr": "Le remettre gratuitement au magasin où vous achetez le nouveau"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ze op straat zetten naast de zakken met pmd van je buren",
+            "fr": "Le poser dans la rue à côté des sacs PMD de vos voisins, le soir"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ze in een textielcontainer steken",
+            "fr": "Le mettre dans un conteneur à textiles"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Als je een nieuw apparaat koopt, lever je het afgedankte toestel gratis in bij de winkel of de handelaar. Koop je geen nieuw toestel en is het oude stuk, dan kun je het naar het recyclagepark brengen.",
+        "fr": "Quand vous achetez un nouvel appareil, vous remettez gratuitement l'ancien au magasin ou au vendeur. Si vous n'achetez pas de nouvel appareil et que l'ancien est cassé, vous pouvez l'apporter au recyclagepark."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Afvalinzameling en sorteren",
+          "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/afval/afvalinzameling-en-sorteren"
+        },
+        {
+          "title": "VVSG: sorteerboodschappen voor huishoudelijk afval",
+          "url": "https://www.vvsg.be/Leden/Diversiteit/vluchtelingen/OVAM_afvalsortering_NL.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-031",
+      "objective": "WO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "telefonie en internet"
+      ],
+      "prompt": {
+        "nl": "Je wil de prijzen voor internet, gsm en tv vergelijken. Welke tool helpt je daarbij?",
+        "fr": "Vous voulez comparer les prix d'internet, du GSM et de la télévision. Quel outil vous aide ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De V-test van de Vlaamse Nutsregulator (vroeger VREG)",
+            "fr": "Le V-test du régulateur flamand de l'énergie"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De simulator van het BIPT (bestetarief.be)",
+            "fr": "Le simulateur de l'IBPT (bestetarief.be)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De Sportdatabank Vlaanderen",
+            "fr": "La Sportdatabank Vlaanderen"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Met de simulator van het Belgisch Instituut voor Postdiensten en Telecommunicatie (BIPT) vergelijk je de aanbiedingen voor internet, mobiele en vaste telefonie en combinatiepakketten. Wie in aanmerking komt, kan een sociaal internetaanbod krijgen: een verlaagd tarief.",
+        "fr": "Le simulateur de l'Institut belge des services postaux et des télécommunications (IBPT, BIPT en néerlandais) compare les offres d'internet, de téléphonie mobile et fixe et les packs. Les personnes qui y ont droit peuvent obtenir une offre internet sociale : un tarif réduit."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Tarieven telefoon, gsm, internet en tv",
+          "url": "https://www.vlaanderen.be/cultuur-sport-en-vrije-tijd/media/tarieven-telefoon-gsm-internet-en-tv"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-032",
+      "objective": "WO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "aansluiting van elektriciteit, gas en water"
+      ],
+      "prompt": {
+        "nl": "Kun je in Vlaanderen zelf je waterbedrijf kiezen?",
+        "fr": "En Flandre, pouvez-vous choisir vous-même votre société des eaux ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, net zoals je energieleverancier voor gas en elektriciteit",
+            "fr": "Oui, comme votre fournisseur de gaz et d'électricité"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, maar alleen als je eigenaar bent",
+            "fr": "Oui, mais seulement si vous êtes propriétaire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Nee, dat hangt af van de gemeente waar je woont",
+            "fr": "Non, elle dépend de la commune où vous habitez"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Welk waterbedrijf je hebt, hangt af van de gemeente waar je woont. Je kunt het niet zelf kiezen. Op AquaFlanders.be zoek je je waterbedrijf op. Bij een verhuis kunnen de oude en de nieuwe bewoners samen een formulier tekenen voor de overname van het waterabonnement.",
+        "fr": "Votre société des eaux dépend de la commune où vous habitez. Vous ne pouvez pas la choisir. Vous la trouvez sur AquaFlanders.be. Lors d'un déménagement, les anciens et les nouveaux occupants peuvent signer ensemble un formulaire de reprise de l'abonnement d'eau."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Aan- en afsluiten bij een waterbedrijf",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/water/aan-en-afsluiten-bij-een-waterbedrijf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-033",
+      "objective": "WO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "facturen",
+        "budgetmeter"
+      ],
+      "prompt": {
+        "nl": "Je kunt je factuur voor elektriciteit of aardgas niet op tijd betalen. Wat gebeurt er?",
+        "fr": "Vous ne pouvez pas payer à temps votre facture d'électricité ou de gaz. Que se passe-t-il ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Je wordt niet meteen afgesloten en krijgt kansen om een oplossing te vinden",
+            "fr": "Vous n'êtes pas coupé tout de suite et avez plusieurs chances de trouver une solution"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je elektriciteit wordt de volgende dag afgesloten",
+            "fr": "Votre électricité est coupée dès le lendemain"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De gemeente betaalt automatisch je factuur",
+            "fr": "La commune paie automatiquement votre facture"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Er is een vaste procedure. Je elektriciteit en gas worden niet onmiddellijk afgesloten. Je krijgt verschillende kansen om je betalingsproblemen op te lossen, bijvoorbeeld met een afbetalingsplan of via Prepaid (budgetmeter). Betaal na een herinnering zo snel mogelijk of laat je leverancier weten hoe je de schuld zult afbetalen.",
+        "fr": "Une procédure fixe s'applique. L'électricité et le gaz ne sont pas coupés immédiatement. Vous avez plusieurs occasions de régler vos problèmes de paiement, par exemple avec un plan de paiement ou via Prepaid (compteur à budget). Après un rappel, payez au plus vite ou dites à votre fournisseur comment vous rembourserez la dette."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wat als u uw factuur voor elektriciteit en aardgas niet betaalt?",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/elektriciteit-en-aardgas/factuur-voor-elektriciteit-en-aardgas/wat-als-u-uw-factuur-voor-elektriciteit-en-aardgas-niet-betaalt"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-034",
+      "objective": "WO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "sociale maximumprijs"
+      ],
+      "prompt": {
+        "nl": "Wat is het sociaal tarief voor energie?",
+        "fr": "Qu'est-ce que le tarif social pour l'énergie ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een korting voor iedereen die van energieleverancier verandert",
+            "fr": "Une réduction pour tous ceux qui changent de fournisseur d'énergie"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een sterk verlaagd tarief voor wie bepaalde uitkeringen krijgt",
+            "fr": "Un tarif fortement réduit pour qui reçoit certaines allocations"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een belasting op een hoog energieverbruik",
+            "fr": "Une taxe sur une consommation d'énergie élevée"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Het sociaal tarief voor energie (de 'sociale maximumprijs') is een sterk verlaagd tarief voor elektriciteit, aardgas en warmte. Het wordt alleen toegekend aan personen of gezinnen die bepaalde uitkeringen of tegemoetkomingen krijgen, zoals een leefloon van het OCMW.",
+        "fr": "Le tarif social pour l'énergie (« sociale maximumprijs ») est un tarif fortement réduit pour l'électricité, le gaz naturel et la chaleur. Il est accordé seulement aux personnes ou aux ménages qui reçoivent certaines allocations ou interventions, comme le revenu d'intégration du CPAS (OCMW)."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Sociaal tarief voor energie (elektriciteit, aardgas, warmte)",
+          "url": "https://www.vlaanderen.be/sociaal-tarief-voor-energie-elektriciteit-aardgas-warmte"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WO-035",
+      "objective": "WO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "energie besparen"
+      ],
+      "prompt": {
+        "nl": "Waarop let je vooral als je thuis minder energie wil verbruiken?",
+        "fr": "À quoi faire surtout attention pour consommer moins d'énergie chez vous ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Op de televisie en de radio",
+            "fr": "À la télévision et à la radio"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Op het opladen van je gsm",
+            "fr": "À la recharge de votre GSM"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Op verwarming en warm water",
+            "fr": "Au chauffage et à l'eau chaude"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Je verbruikt minder energie door energiebesparende maatregelen te nemen, vooral voor verwarming en warm water. Met een energiescan krijg je een beter beeld van het energieverbruik van je woning. Voor bepaalde doelgroepen is die scan gratis.",
+        "fr": "Vous consommez moins d'énergie en prenant des mesures d'économie, surtout pour le chauffage et l'eau chaude. Un scan énergétique (energiescan) donne une meilleure image de la consommation de votre logement. Il est gratuit pour certains publics."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Energieverbruik en -kosten verminderen",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/energieverbruik-en-kosten-verminderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
     }
   ]
 }

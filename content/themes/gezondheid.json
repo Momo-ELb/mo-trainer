@@ -445,6 +445,82 @@
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
+    },
+    {
+      "id": "GH-L06",
+      "objective": "GH1",
+      "topics": [
+        "maximumfactuur",
+        "geconventioneerde zorgverleners",
+        "generische geneesmiddelen",
+        "hospitalisatieverzekering"
+      ],
+      "title": {
+        "nl": "Minder betalen voor zorg",
+        "fr": "Payer moins pour les soins"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "De maximumfactuur beperkt wat je gezin per jaar zelf betaalt voor noodzakelijke zorg.",
+            "fr": "Le maximum à facturer limite ce que votre ménage paie lui-même par an pour les soins nécessaires."
+          },
+          "term": {
+            "nl": "de maximumfactuur",
+            "fr": "le maximum à facturer"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een geconventioneerde arts houdt zich aan de afgesproken tarieven.",
+            "fr": "Un médecin conventionné respecte les tarifs convenus."
+          },
+          "term": {
+            "nl": "geconventioneerd",
+            "fr": "conventionné"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een generisch geneesmiddel is een kopie van een origineel en is vaak minder duur.",
+            "fr": "Un médicament générique est une copie d'un original et coûte souvent moins cher."
+          },
+          "term": {
+            "nl": "het geneesmiddel",
+            "fr": "le médicament"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een aanvullende verzekering komt bovenop de verplichte verzekering. Je betaalt er extra voor.",
+            "fr": "Une assurance complémentaire s'ajoute à l'assurance obligatoire. Vous payez un supplément."
+          },
+          "term": {
+            "nl": "aanvullend",
+            "fr": "complémentaire"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Belgium.be: De maximumfactuur",
+          "url": "https://www.belgium.be/nl/gezondheid/medische_kosten/maximumfactuur"
+        },
+        {
+          "title": "Belgium.be: Artsenhonoraria",
+          "url": "https://www.belgium.be/nl/gezondheid/medische_kosten/medische_honoraria"
+        },
+        {
+          "title": "Belgium.be: Generische geneesmiddelen",
+          "url": "https://www.belgium.be/nl/gezondheid/geneesmiddelen/generische_geneesmiddelen"
+        },
+        {
+          "title": "Belgium.be: Privéverzekeringen",
+          "url": "https://www.belgium.be/nl/gezondheid/medische_kosten/priveverzekering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
     }
   ],
   "questions": [
@@ -1469,6 +1545,400 @@
         {
           "title": "Hulplijn 1712: folder",
           "url": "https://www.1712.be/sites/default/files/2022-06/1712folderfinal.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-021",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "maximumfactuur"
+      ],
+      "prompt": {
+        "nl": "Wat doet de maximumfactuur in de gezondheidszorg?",
+        "fr": "Que fait le maximum à facturer (maximumfactuur) dans les soins de santé ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ze beperkt wat je gezin per jaar zelf betaalt voor noodzakelijke zorg",
+            "fr": "Il limite ce que votre ménage paie lui-même par an pour les soins nécessaires"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ze maakt elk bezoek aan de huisarts gratis voor het hele gezin, het hele jaar",
+            "fr": "Il rend gratuite chaque visite chez le médecin généraliste, pour tout le ménage"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ze bepaalt het hoogste loon van een arts",
+            "fr": "Il fixe le salaire le plus élevé d'un médecin"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De maximumfactuur zorgt ervoor dat je gezin per jaar voor verzekerde en noodzakelijke gezondheidskosten niet meer moet uitgeven dan een bepaald maximumbedrag. Dat helpt bijvoorbeeld bij een ernstige of langdurige ziekte.",
+        "fr": "Grâce au maximum à facturer, votre ménage ne dépense pas plus qu'un montant maximum par an pour les frais de santé assurés et nécessaires. C'est utile par exemple en cas de maladie grave ou de longue durée."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: De maximumfactuur",
+          "url": "https://www.belgium.be/nl/gezondheid/medische_kosten/maximumfactuur"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-022",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "geconventioneerde zorgverleners"
+      ],
+      "prompt": {
+        "nl": "Wat betekent het dat een arts geconventioneerd is?",
+        "fr": "Que signifie « médecin conventionné » ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Hij werkt alleen in een ziekenhuis",
+            "fr": "Il travaille seulement dans un hôpital"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Hij houdt zich aan de afgesproken tarieven en vraagt geen supplement",
+            "fr": "Il respecte les tarifs convenus et ne demande pas de supplément"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Hij mag zijn prijzen helemaal vrij kiezen en vraagt altijd een supplement",
+            "fr": "Il peut fixer ses prix tout à fait librement et demande toujours un supplément"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Een geconventioneerde arts heeft de akkoorden tussen artsen en ziekenfondsen ondertekend. Hij houdt zich aan het afgesproken tarief en rekent geen extra honoraria aan. Het bedrag dat de ziekteverzekering terugbetaalt, is bij alle artsen hetzelfde.",
+        "fr": "Un médecin conventionné a signé les accords entre médecins et mutualités. Il respecte le tarif convenu et ne compte pas d'honoraires supplémentaires. Le montant remboursé par l'assurance maladie est le même chez tous les médecins."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Artsenhonoraria",
+          "url": "https://www.belgium.be/nl/gezondheid/medische_kosten/medische_honoraria"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-023",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "generische geneesmiddelen"
+      ],
+      "prompt": {
+        "nl": "Wat is een generisch geneesmiddel?",
+        "fr": "Qu'est-ce qu'un médicament générique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een geneesmiddel dat je alleen in het ziekenhuis kunt krijgen, na een opname",
+            "fr": "Un médicament que l'on reçoit seulement à l'hôpital, après une hospitalisation"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een geneesmiddel op basis van planten, zonder controle",
+            "fr": "Un médicament à base de plantes, sans contrôle"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een kopie van een origineel geneesmiddel, met dezelfde werkzame stoffen",
+            "fr": "Une copie d'un médicament original, avec les mêmes substances actives"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Een generisch geneesmiddel is een kopie van een origineel geneesmiddel. Het bevat dezelfde actieve bestanddelen, heeft dezelfde effecten en ondergaat dezelfde kwaliteitscontroles. Het is vaak minder duur dan het origineel.",
+        "fr": "Un médicament générique est une copie d'un médicament original. Il contient les mêmes substances actives, a les mêmes effets et subit les mêmes contrôles de qualité. Il est souvent moins cher que l'original."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Generische geneesmiddelen",
+          "url": "https://www.belgium.be/nl/gezondheid/geneesmiddelen/generische_geneesmiddelen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-024",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "ziekenhuis",
+        "spoeddienst en wachtdienst"
+      ],
+      "prompt": {
+        "nl": "Wanneer ga je naar de spoeddienst van een ziekenhuis?",
+        "fr": "Quand allez-vous aux urgences d'un hôpital ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Als je plots ernstig ziek bent of een ernstig letsel hebt",
+            "fr": "Si vous êtes soudain gravement malade ou gravement blessé"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Voor een nieuw voorschrift van een geneesmiddel dat je al jaren neemt",
+            "fr": "Pour renouveler l'ordonnance d'un médicament pris depuis des années"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor elke verkoudheid, ook overdag",
+            "fr": "Pour chaque rhume, aussi en journée"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De spoedgevallendienst behandelt dag en nacht dringende of ernstige medische problemen. Je gaat ernaartoe als je plots ernstig ziek bent geworden of een ernstig letsel hebt, of als je huisarts je doorverwijst. Voor een ziekenwagen bel je gratis 112.",
+        "fr": "Le service des urgences traite jour et nuit les problèmes médicaux urgents ou graves. Vous y allez si vous êtes soudain gravement malade ou gravement blessé, ou si votre médecin généraliste vous y envoie. Pour une ambulance, appelez gratuitement le 112."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Spoedgevallen",
+          "url": "https://www.belgium.be/nl/gezondheid/gezondheidszorg/spoedgevallen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-025",
+      "objective": "GH3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "functies van het ziekenfonds",
+        "voordelen en tegemoetkomingen"
+      ],
+      "prompt": {
+        "nl": "Je bent aangesloten bij een ziekenfonds. Waarop heb je onder meer recht via de verplichte verzekering?",
+        "fr": "Vous êtes affilié à une mutualité. À quoi avez-vous droit, entre autres, par l'assurance obligatoire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alle zorg is helemaal gratis, ook brillen, lenzen en elke behandeling bij de tandarts",
+            "fr": "À tous les soins entièrement gratuits, lunettes, lentilles et soins dentaires compris"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een deel van de kosten van een consultatie bij de arts wordt terugbetaald",
+            "fr": "Au remboursement d'une partie des frais d'une consultation chez le médecin"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een gratis abonnement op het openbaar vervoer",
+            "fr": "À un abonnement gratuit aux transports en commun"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Via de verplichte verzekering heb je onder meer recht op een vergoeding van een deel van de kosten voor een consultatie bij de arts, een tegemoetkoming bij ziekenhuisopname en een uitkering bij arbeidsongeschiktheid of moederschap.",
+        "fr": "Par l'assurance obligatoire, vous avez droit entre autres au remboursement d'une partie des frais d'une consultation chez le médecin, à une intervention en cas d'hospitalisation et à une indemnité en cas d'incapacité de travail ou de maternité."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Verplichte verzekering voor geneeskundige verzorging en uitkeringen",
+          "url": "https://www.belgium.be/nl/gezondheid/medische_kosten/verplichte_verzekering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-026",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "hospitalisatieverzekering"
+      ],
+      "prompt": {
+        "nl": "Wat is een aanvullende verzekering bij het ziekenfonds?",
+        "fr": "Qu'est-ce qu'une assurance complémentaire à la mutualité ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een andere naam voor de verplichte ziekteverzekering die iedereen heeft",
+            "fr": "Un autre nom pour l'assurance maladie obligatoire que tout le monde possède déjà"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een verzekering die de verplichte verzekering vervangt",
+            "fr": "Une assurance qui remplace l'assurance obligatoire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een extra verzekering bovenop de verplichte, waarvoor je bijbetaalt",
+            "fr": "Une assurance en plus de l'obligatoire, pour laquelle vous payez un supplément"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Naast de verplichte verzekering bieden ziekenfondsen meestal voor een bijkomend bedrag aanvullende verzekeringen aan. Je kunt er ook een afsluiten bij een privémaatschappij. Ze dekken bijvoorbeeld niet-dringende ziekenhuisopnamen, brillen en lenzen of sommige vormen van tandzorg.",
+        "fr": "En plus de l'assurance obligatoire, les mutualités proposent le plus souvent des assurances complémentaires contre un supplément. Vous pouvez aussi en conclure une auprès d'une société privée. Elles couvrent par exemple les hospitalisations non urgentes, les lunettes et lentilles ou certains soins dentaires."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Privéverzekeringen",
+          "url": "https://www.belgium.be/nl/gezondheid/medische_kosten/priveverzekering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-027",
+      "objective": "GH2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "gezonde voeding en beweging"
+      ],
+      "prompt": {
+        "nl": "Je beweegt te weinig en wil hulp om actiever te leven. Wat is 'Bewegen Op Verwijzing'?",
+        "fr": "Vous bougez trop peu et voulez de l'aide pour être plus actif. Qu'est-ce que « Bewegen Op Verwijzing » ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Coaching en een beweegplan op maat, na een verwijsbrief van een arts",
+            "fr": "Un coaching et un plan d'activité sur mesure, sur renvoi d'un médecin"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een verplichte sportles voor alle werkzoekenden",
+            "fr": "Un cours de sport obligatoire pour tous les demandeurs d'emploi"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een gratis abonnement bij elke fitnessclub",
+            "fr": "Un abonnement gratuit dans chaque club de fitness"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Bewegen Op Verwijzing helpt mensen die te weinig bewegen op weg naar een actiever en gezonder leven. Je krijgt professionele, terugbetaalde coaching en een beweegplan op maat. Je hebt een verwijsbrief van een arts of zorgverlener nodig en woont in Vlaanderen of Brussel.",
+        "fr": "Bewegen Op Verwijzing aide les personnes qui bougent trop peu à vivre de façon plus active et plus saine. Vous recevez un coaching professionnel remboursé et un plan d'activité sur mesure. Il faut une lettre de renvoi d'un médecin ou d'un prestataire de soins et habiter en Flandre ou à Bruxelles."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Bewegen Op Verwijzing",
+          "url": "https://www.vlaanderen.be/bewegen-op-verwijzing"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-028",
+      "objective": "GH4",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "seksuele gezondheid"
+      ],
+      "prompt": {
+        "nl": "Welke organisatie geeft in Vlaanderen duidelijke informatie over seksuele gezondheid?",
+        "fr": "Quelle organisation donne en Flandre des informations claires sur la santé sexuelle ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Syntra",
+            "fr": "Syntra"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Sensoa",
+            "fr": "Sensoa"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Fedasil",
+            "fr": "Fedasil"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Sensoa is het Vlaams Expertisecentrum voor Seksuele Gezondheid. Op de website vind je duidelijke informatie over seksuele gezondheid.",
+        "fr": "Sensoa est le centre d'expertise flamand pour la santé sexuelle. Son site donne des informations claires sur la santé sexuelle."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Seksuele gezondheid",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/preventie/seksuele-gezondheid"
         }
       ],
       "verifiedOn": "2026-12-24",
