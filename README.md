@@ -8,7 +8,7 @@ MO Trainer est une app indépendante. Elle n'a aucun lien avec le gouvernement f
 
 | Étape | Période | Contenu | État |
 | --- | --- | --- | --- |
-| Cadrage | 28/12/2026 au 3/1/2027 | Dépôt, CI, format du contenu, deux thèmes pilotes, maquettes du lot 1 | Livré le 24/12/2026, relecture à faire |
+| Cadrage | 28/12/2026 au 3/1/2027 | Dépôt, CI, format du contenu, deux thèmes pilotes, maquettes du lot 1 | Livré le 24/12/2026. Reste : relecture de Mohamed, premier run du CI |
 | Lot 1 | 4/1 au 10/1/2027 | Quiz par thème | À faire |
 | Lot 2 | 11/1 au 24/1/2027 | Simulation d'examen | À faire |
 | Lot 3 | 25/1 au 7/2/2027 | Achat unique et arabe | À faire |
@@ -16,6 +16,8 @@ MO Trainer est une app indépendante. Elle n'a aucun lien avec le gouvernement f
 | Sortie | 15/2/2027 | Mise en production | À faire |
 
 Le détail de chaque lot est dans le plan (lien en bas de page).
+
+Au 24/12/2026, lint, tests, validation et build passent en local. Sur GitHub, les jobs Actions ne démarrent pas : le compte signale un paiement échoué ou un plafond de dépenses atteint. Tant que ce n'est pas réglé, le CI et le contrôle des liens ne tournent pas.
 
 ## Ce que contient le dépôt
 
