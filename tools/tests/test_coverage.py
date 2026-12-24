@@ -1,0 +1,49 @@
+"""Tests of the coverage report: which official notions still lack a question."""
+
+from __future__ import annotations
+
+import pytest
+from conftest import TODAY, ContentTree
+
+from mo_content import coverage
+from mo_content.__main__ import main
+from mo_content.validate import validate_content
+
+
+def rows(tree: ContentTree) -> list[coverage.ObjectiveCoverage]:
+    return coverage.content_coverage(validate_content(tree.write(), today=TODAY))
+
+
+def test_notions_are_split_in_three_groups(tree: ContentTree) -> None:
+    (row,) = rows(tree)
+    assert (row.theme, row.objective, row.questions) == ("WO", "WO1", 2)
+    assert row.asked == ("huurwaarborg",)
+    assert row.lesson_only == ("huurovereenkomst",)
+    assert row.missing == ("opzegtermijn",)
+
+
+def test_a_draft_question_covers_nothing(tree: ContentTree) -> None:
+    tree.catalog["questionsPerTheme"] = 1
+    tree.theme["questions"][1]["topics"] = ["opzegtermijn"]
+    tree.theme["questions"][1]["status"] = "draft"
+    (row,) = rows(tree)
+    assert row.asked == ("huurwaarborg",)
+    assert row.missing == ("opzegtermijn",)
+
+
+def test_totals(tree: ContentTree) -> None:
+    tree.theme["questions"][1]["topics"] = ["opzegtermijn", "huurovereenkomst"]
+    assert coverage.totals(rows(tree)) == (3, 3)
+
+
+def test_report_lists_the_gaps(tree: ContentTree, capsys: pytest.CaptureFixture[str]) -> None:
+    assert main(["--content", str(tree.write()), "coverage"]) == 0
+    output = capsys.readouterr().out
+    assert "1 notions sur 3 ont au moins une question (33 %), dans 1 thèmes." in output
+    assert "| WO WO1 | 2 | 1/3 | 1 | 1 |" in output
+    assert "- WO WO1 : huurovereenkomst, opzegtermijn" in output
+
+
+def test_stats_show_the_coverage(tree: ContentTree, capsys: pytest.CaptureFixture[str]) -> None:
+    assert main(["--content", str(tree.write()), "stats"]) == 0
+    assert "| WO Wonen | ready | 1 | 2 | 0 | 2 | 0 | 0 | 1/3 |" in capsys.readouterr().out

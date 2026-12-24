@@ -58,7 +58,7 @@ def test_build_refuses_invalid_content(
 def test_stats_prints_a_table(tree: ContentTree, capsys: pytest.CaptureFixture[str]) -> None:
     assert main(["--content", str(tree.write()), "stats"]) == 0
     output = capsys.readouterr().out
-    assert "| WO Wonen | ready | 1 | 2 | 0 | 2 | 0 | 0 |" in output
+    assert "| WO Wonen | ready | 1 | 2 | 0 | 2 | 0 | 0 | 1/3 |" in output
     assert "| GH Gezondheid | planned |" in output
 
 

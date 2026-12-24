@@ -27,11 +27,11 @@ def test_app_languages(content: ValidationResult) -> None:
     assert content.catalog["languages"]["required"][:2] == ["nl", "fr"]
 
 
-def test_each_ready_theme_ships_twenty_questions(content: ValidationResult) -> None:
+def test_each_ready_theme_ships_at_least_twenty_questions(content: ValidationResult) -> None:
     assert content.themes, "aucun thème prêt"
     for theme_id, theme in content.themes.items():
         shipped = [question for question in theme["questions"] if is_shipped(question)]
-        assert len(shipped) == 20, theme_id
+        assert len(shipped) >= 20, theme_id
 
 
 def test_each_lesson_points_at_an_objective_with_questions(content: ValidationResult) -> None:

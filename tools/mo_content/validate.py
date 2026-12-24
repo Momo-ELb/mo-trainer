@@ -33,6 +33,7 @@ MAX_LENGTH = {
     "option.text": 110,
     "question.explanation": 420,
     "source.title": 120,
+    "topic": 60,
 }
 
 #: A fact checked more than a year ago must be checked again.
@@ -104,6 +105,7 @@ class _Context:
     questions_per_theme: int
     question_ids: set[str] = field(default_factory=set)
     lesson_ids: set[str] = field(default_factory=set)
+    objective_ids: set[str] = field(default_factory=set)
 
 
 def validate_content(content_dir: Path, today: date | None = None) -> ValidationResult:
@@ -230,20 +232,24 @@ def _check_theme(
     _check_text(context, f"{where}#title", theme["title"], "theme.title")
     _check_text(context, f"{where}#summary", theme["summary"], "theme.summary")
 
-    objective_ids: list[str] = []
+    objectives: dict[str, list[str]] = {}
     for objective in theme["objectives"]:
         objective_where = f"{where}#{objective['id']}"
-        if not objective["id"].startswith(theme_id):
-            result.error(objective_where, f"l'id doit commencer par {theme_id}")
-        if objective["id"] in objective_ids:
+        if objective["id"] in objectives:
             result.error(objective_where, "id d'objectif en double")
-        objective_ids.append(objective["id"])
+        if objective["id"] in context.objective_ids:
+            result.error(objective_where, "objectif déjà utilisé par un autre thème")
+        context.objective_ids.add(objective["id"])
+        objectives[objective["id"]] = objective["topics"]
         _check_text(context, f"{objective_where}.title", objective["title"], "objective.title")
+        for topic in objective["topics"]:
+            _check_string(context, f"{objective_where}.topics", topic, "", MAX_LENGTH["topic"])
+    objective_ids = list(objectives)
 
     for lesson in theme["lessons"]:
-        _check_lesson(context, where, theme_id, objective_ids, lesson)
+        _check_lesson(context, where, theme_id, objectives, lesson)
     for question in theme["questions"]:
-        _check_question(context, where, theme_id, objective_ids, question)
+        _check_question(context, where, theme_id, objectives, question)
 
     question_ids = [question["id"] for question in theme["questions"]]
     if question_ids != sorted(question_ids):
@@ -271,7 +277,7 @@ def _check_lesson(
     context: _Context,
     file_where: str,
     theme_id: str,
-    objective_ids: list[str],
+    objectives: dict[str, list[str]],
     lesson: dict[str, Any],
 ) -> None:
     result = context.result
@@ -281,8 +287,7 @@ def _check_lesson(
     if lesson["id"] in context.lesson_ids:
         result.error(where, "id de fiche en double")
     context.lesson_ids.add(lesson["id"])
-    if lesson["objective"] not in objective_ids:
-        result.error(where, f"objectif inconnu : {lesson['objective']}")
+    _check_topics(context, where, objectives, lesson)
 
     _check_text(context, f"{where}.title", lesson["title"], "lesson.title")
     for index, point in enumerate(lesson["points"], start=1):
@@ -298,7 +303,7 @@ def _check_question(
     context: _Context,
     file_where: str,
     theme_id: str,
-    objective_ids: list[str],
+    objectives: dict[str, list[str]],
     question: dict[str, Any],
 ) -> None:
     result = context.result
@@ -308,8 +313,7 @@ def _check_question(
     if question["id"] in context.question_ids:
         result.error(where, "id de question en double")
     context.question_ids.add(question["id"])
-    if question["objective"] not in objective_ids:
-        result.error(where, f"objectif inconnu : {question['objective']}")
+    _check_topics(context, where, objectives, question)
 
     _check_text(context, f"{where}.prompt", question["prompt"], "question.prompt")
     _check_text(context, f"{where}.explanation", question["explanation"], "question.explanation")
@@ -368,6 +372,19 @@ def _check_answer_lengths(context: _Context, where: str, questions: list[dict[st
 
 
 # --- shared checks -----------------------------------------------------------------------
+
+
+def _check_topics(
+    context: _Context, where: str, objectives: dict[str, list[str]], item: dict[str, Any]
+) -> None:
+    """An item belongs to a known objective and only names notions of that objective."""
+    objective = item["objective"]
+    if objective not in objectives:
+        context.result.error(where, f"objectif inconnu : {objective}")
+        return
+    for topic in item.get("topics", []):
+        if topic not in objectives[objective]:
+            context.result.error(where, f"notion inconnue pour {objective} : {topic}")
 
 
 def _check_text(

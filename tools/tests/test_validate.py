@@ -223,8 +223,37 @@ def test_unknown_objective(tree: ContentTree) -> None:
 
 
 def test_objective_without_question(tree: ContentTree) -> None:
-    tree.theme["objectives"].append({"id": "WO2", "title": {"nl": "Afval", "fr": "Déchets"}})
+    tree.theme["objectives"].append(
+        {"id": "WO2", "title": {"nl": "Afval", "fr": "Déchets"}, "topics": ["sorteren"]}
+    )
     assert_error(tree, "WO2 : aucune question livrable pour cet objectif")
+
+
+def test_official_codes_may_differ_from_the_theme_id(tree: ContentTree) -> None:
+    tree.theme["objectives"][0]["id"] = "VO1"
+    for item in [*tree.theme["lessons"], *tree.theme["questions"]]:
+        item["objective"] = "VO1"
+    assert check(tree).ok
+
+
+def test_question_topic_must_belong_to_its_objective(tree: ContentTree) -> None:
+    tree.question["topics"] = ["pmd"]
+    assert_error(tree, "WO-001 : notion inconnue pour WO1 : pmd")
+
+
+def test_lesson_topic_must_belong_to_its_objective(tree: ContentTree) -> None:
+    tree.theme["lessons"][0]["topics"] = ["gft"]
+    assert_error(tree, "WO-L01 : notion inconnue pour WO1 : gft")
+
+
+def test_question_needs_a_topic(tree: ContentTree) -> None:
+    del tree.question["topics"]
+    assert_error(tree, "'topics' is a required property")
+
+
+def test_objective_needs_topics(tree: ContentTree) -> None:
+    tree.theme["objectives"][0]["topics"] = []
+    assert_error(tree, "objectives/0/topics")
 
 
 def test_drafts_do_not_count(tree: ContentTree) -> None:

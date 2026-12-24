@@ -5,137 +5,323 @@
   "description": "Un fichier par thème, toutes les langues côte à côte. Les règles éditoriales (langues requises, longueurs, sources officielles) sont contrôlées par tools/mo_content.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schemaVersion", "id", "slug", "title", "summary", "objectives", "lessons", "questions"],
+  "required": [
+    "schemaVersion",
+    "id",
+    "slug",
+    "title",
+    "summary",
+    "objectives",
+    "lessons",
+    "questions"
+  ],
   "properties": {
-    "$schema": {"type": "string"},
-    "schemaVersion": {"const": 1},
-    "id": {"$ref": "#/$defs/themeId"},
-    "slug": {"$ref": "#/$defs/slug"},
-    "title": {"$ref": "#/$defs/localized"},
-    "summary": {"$ref": "#/$defs/localized"},
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "$ref": "#/$defs/themeId"
+    },
+    "slug": {
+      "$ref": "#/$defs/slug"
+    },
+    "title": {
+      "$ref": "#/$defs/localized"
+    },
+    "summary": {
+      "$ref": "#/$defs/localized"
+    },
     "objectives": {
       "type": "array",
       "minItems": 1,
-      "items": {"$ref": "#/$defs/objective"}
+      "items": {
+        "$ref": "#/$defs/objective"
+      }
     },
     "lessons": {
       "type": "array",
-      "items": {"$ref": "#/$defs/lesson"}
+      "items": {
+        "$ref": "#/$defs/lesson"
+      }
     },
     "questions": {
       "type": "array",
-      "items": {"$ref": "#/$defs/question"}
+      "items": {
+        "$ref": "#/$defs/question"
+      }
     }
   },
   "$defs": {
-    "themeId": {"type": "string", "pattern": "^[A-Z]{2}$"},
-    "slug": {"type": "string", "pattern": "^[a-z]+(-[a-z]+)*$"},
-    "objectiveId": {"type": "string", "pattern": "^[A-Z]{2}[0-9]{1,2}$"},
-    "optionId": {"enum": ["a", "b", "c", "d"]},
+    "themeId": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z]+(-[a-z]+)*$"
+    },
+    "objectiveId": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}[0-9]{1,2}$"
+    },
+    "optionId": {
+      "enum": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
     "localized": {
       "description": "Texte par langue. Clé = code de langue, valeur = texte sans retour à la ligne.",
       "type": "object",
       "minProperties": 1,
-      "propertyNames": {"enum": ["nl", "fr", "en", "ar", "tr"]},
-      "additionalProperties": {"type": "string", "minLength": 1}
+      "propertyNames": {
+        "enum": [
+          "nl",
+          "fr",
+          "en",
+          "ar",
+          "tr"
+        ]
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
     },
     "source": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["title", "url"],
+      "required": [
+        "title",
+        "url"
+      ],
       "properties": {
-        "title": {"type": "string", "minLength": 3},
-        "url": {"type": "string", "pattern": "^https://"}
+        "title": {
+          "type": "string",
+          "minLength": 3
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        }
       }
     },
     "sources": {
       "type": "array",
       "minItems": 1,
-      "items": {"$ref": "#/$defs/source"}
+      "items": {
+        "$ref": "#/$defs/source"
+      }
     },
     "status": {
       "description": "draft : rédigé, source non contrôlée. verified : fait contrôlé sur la source citée à la date verifiedOn. reviewed : relu en plus par un relecteur humain.",
-      "enum": ["draft", "verified", "reviewed"]
+      "enum": [
+        "draft",
+        "verified",
+        "reviewed"
+      ]
     },
     "objective": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "title"],
+      "required": [
+        "id",
+        "title",
+        "topics"
+      ],
       "properties": {
-        "id": {"$ref": "#/$defs/objectiveId"},
-        "title": {"$ref": "#/$defs/localized"}
+        "id": {
+          "$ref": "#/$defs/objectiveId"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "topics": {
+          "$ref": "#/$defs/topics"
+        }
       }
     },
     "point": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["text"],
+      "required": [
+        "text"
+      ],
       "properties": {
-        "text": {"$ref": "#/$defs/localized"},
+        "text": {
+          "$ref": "#/$defs/localized"
+        },
         "term": {
           "description": "Mot-clé néerlandais du point (clé nl obligatoire) et sa traduction dans les autres langues.",
-          "allOf": [{"$ref": "#/$defs/localized"}, {"required": ["nl"]}]
+          "allOf": [
+            {
+              "$ref": "#/$defs/localized"
+            },
+            {
+              "required": [
+                "nl"
+              ]
+            }
+          ]
         }
       }
     },
     "lesson": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "objective", "title", "points", "sources", "verifiedOn", "status"],
+      "required": [
+        "id",
+        "objective",
+        "title",
+        "points",
+        "sources",
+        "verifiedOn",
+        "status"
+      ],
       "properties": {
-        "id": {"type": "string", "pattern": "^[A-Z]{2}-L[0-9]{2}$"},
-        "objective": {"$ref": "#/$defs/objectiveId"},
-        "title": {"$ref": "#/$defs/localized"},
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}-L[0-9]{2}$"
+        },
+        "objective": {
+          "$ref": "#/$defs/objectiveId"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
         "points": {
           "type": "array",
           "minItems": 2,
           "maxItems": 6,
-          "items": {"$ref": "#/$defs/point"}
+          "items": {
+            "$ref": "#/$defs/point"
+          }
         },
-        "sources": {"$ref": "#/$defs/sources"},
-        "verifiedOn": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
-        "status": {"$ref": "#/$defs/status"},
-        "note": {"description": "Note interne pour les relecteurs, jamais livrée dans l'app.", "type": "string"}
+        "sources": {
+          "$ref": "#/$defs/sources"
+        },
+        "verifiedOn": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "note": {
+          "description": "Note interne pour les relecteurs, jamais livrée dans l'app.",
+          "type": "string"
+        },
+        "topics": {
+          "$ref": "#/$defs/topics"
+        }
       }
     },
     "option": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "text"],
+      "required": [
+        "id",
+        "text"
+      ],
       "properties": {
-        "id": {"$ref": "#/$defs/optionId"},
-        "text": {"$ref": "#/$defs/localized"}
+        "id": {
+          "$ref": "#/$defs/optionId"
+        },
+        "text": {
+          "$ref": "#/$defs/localized"
+        }
       }
     },
     "question": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "objective", "kind", "scope", "prompt", "options", "answer", "explanation", "sources", "verifiedOn", "status"],
+      "required": [
+        "id",
+        "objective",
+        "kind",
+        "scope",
+        "topics",
+        "prompt",
+        "options",
+        "answer",
+        "explanation",
+        "sources",
+        "verifiedOn",
+        "status"
+      ],
       "properties": {
-        "id": {"type": "string", "pattern": "^[A-Z]{2}-[0-9]{3}$"},
-        "objective": {"$ref": "#/$defs/objectiveId"},
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}-[0-9]{3}$"
+        },
+        "objective": {
+          "$ref": "#/$defs/objectiveId"
+        },
         "kind": {
           "description": "practical : connaissance pratique. values : question sur les valeurs fondamentales (11 des 41 questions du test).",
-          "enum": ["practical", "values"]
+          "enum": [
+            "practical",
+            "values"
+          ]
         },
         "scope": {
           "description": "BE : règle valable dans toute la Belgique. VL : règle flamande. BRU : règle propre à Bruxelles.",
-          "enum": ["BE", "VL", "BRU"]
+          "enum": [
+            "BE",
+            "VL",
+            "BRU"
+          ]
         },
-        "prompt": {"$ref": "#/$defs/localized"},
+        "prompt": {
+          "$ref": "#/$defs/localized"
+        },
         "options": {
           "description": "3 ou 4 options, ids a, b, c (, d) dans l'ordre. L'app mélange l'ordre à l'affichage.",
           "type": "array",
           "minItems": 3,
           "maxItems": 4,
-          "items": {"$ref": "#/$defs/option"}
+          "items": {
+            "$ref": "#/$defs/option"
+          }
         },
-        "answer": {"$ref": "#/$defs/optionId"},
-        "explanation": {"$ref": "#/$defs/localized"},
-        "sources": {"$ref": "#/$defs/sources"},
-        "verifiedOn": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
-        "status": {"$ref": "#/$defs/status"},
-        "note": {"description": "Note interne pour les relecteurs, jamais livrée dans l'app.", "type": "string"}
+        "answer": {
+          "$ref": "#/$defs/optionId"
+        },
+        "explanation": {
+          "$ref": "#/$defs/localized"
+        },
+        "sources": {
+          "$ref": "#/$defs/sources"
+        },
+        "verifiedOn": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "note": {
+          "description": "Note interne pour les relecteurs, jamais livrée dans l'app.",
+          "type": "string"
+        },
+        "topics": {
+          "$ref": "#/$defs/topics"
+        }
+      }
+    },
+    "topics": {
+      "description": "Notions des objectifs officiels du cours MO, en néerlandais. Sur un objectif : les notions à couvrir. Sur une question ou une fiche : celles qu'elle couvre.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 2
       }
     }
   }

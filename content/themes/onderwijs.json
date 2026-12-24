@@ -1,0 +1,1569 @@
+{
+  "$schema": "../schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "ON",
+  "slug": "onderwijs",
+  "title": {
+    "nl": "Onderwijs",
+    "fr": "Enseignement"
+  },
+  "summary": {
+    "nl": "Leerplicht, de school van je kind en leren als volwassene.",
+    "fr": "Obligation scolaire, école de votre enfant et formation des adultes."
+  },
+  "objectives": [
+    {
+      "id": "VO1",
+      "title": {
+        "nl": "Het belang van onderwijs",
+        "fr": "L'importance de l'enseignement"
+      },
+      "topics": [
+        "recht op onderwijs",
+        "vrijheid van onderwijs",
+        "Nederlands leren",
+        "belang van kleuteronderwijs",
+        "levenslang leren"
+      ]
+    },
+    {
+      "id": "VO2",
+      "title": {
+        "nl": "Het Vlaamse onderwijssysteem",
+        "fr": "Le système d'enseignement flamand"
+      },
+      "topics": [
+        "leerplicht",
+        "rechten en plichten in het onderwijs",
+        "vrije schoolkeuze",
+        "inschrijven",
+        "Nederlands op school",
+        "CLB",
+        "voor- en naschoolse opvang",
+        "kleuteronderwijs",
+        "lager onderwijs",
+        "secundair onderwijs",
+        "buitengewoon onderwijs",
+        "onthaalonderwijs voor anderstalige nieuwkomers",
+        "hoger onderwijs",
+        "volwassenenonderwijs",
+        "rol van de ouders"
+      ]
+    },
+    {
+      "id": "VO3",
+      "title": {
+        "nl": "Leren als volwassene",
+        "fr": "Se former à l'âge adulte"
+      },
+      "topics": [
+        "soorten opleidingen",
+        "centra voor volwassenenonderwijs (CVO)",
+        "basiseducatie (Ligo)",
+        "Syntra",
+        "opleidingen bij VDAB",
+        "toelatingsvoorwaarden en kosten",
+        "opleidingscheques",
+        "leervormen",
+        "Nederlands als tweede taal (NT2)",
+        "oefenkansen Nederlands",
+        "gelijkwaardigheid van buitenlandse diploma's",
+        "ondersteunende instanties"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ON-L01",
+      "objective": "VO1",
+      "topics": [
+        "recht op onderwijs",
+        "vrijheid van onderwijs",
+        "belang van kleuteronderwijs",
+        "Nederlands leren"
+      ],
+      "title": {
+        "nl": "Recht op onderwijs",
+        "fr": "Le droit à l'enseignement"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Alle kinderen en jongeren in België hebben recht op onderwijs, ook zonder officiële verblijfsdocumenten.",
+            "fr": "Tous les enfants et les jeunes en Belgique ont droit à l'enseignement, même sans documents de séjour officiels."
+          },
+          "term": {
+            "nl": "het recht op onderwijs",
+            "fr": "le droit à l'enseignement"
+          }
+        },
+        {
+          "text": {
+            "nl": "Ouders kiezen zelf de school van hun kind. De grondwet garandeert die vrije schoolkeuze.",
+            "fr": "Les parents choisissent eux-mêmes l'école de leur enfant. La Constitution garantit ce libre choix."
+          },
+          "term": {
+            "nl": "de vrije schoolkeuze",
+            "fr": "le libre choix de l'école"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een kind kan vanaf 2,5 jaar naar de kleuterklas. Dat is niet verplicht, maar wel een aanrader.",
+            "fr": "Un enfant peut aller en maternelle dès 2 ans et demi. Ce n'est pas obligatoire, mais c'est conseillé."
+          },
+          "term": {
+            "nl": "de kleuterklas",
+            "fr": "la classe maternelle"
+          }
+        },
+        {
+          "text": {
+            "nl": "In het jaar dat het 5 wordt, krijgt een kind een taaltest Nederlands, de KOALA-test.",
+            "fr": "L'année de ses 5 ans, l'enfant passe un test de néerlandais, le test KOALA."
+          },
+          "term": {
+            "nl": "de taalscreening",
+            "fr": "le test de langue"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Basisrechten en -plichten voor jongeren, ouders en scholen",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/basisrechten-en-plichten-voor-jongeren-ouders-en-scholen"
+        },
+        {
+          "title": "Vlaanderen.be: Vrije schoolkeuze",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/basisrechten-en-plichten-voor-jongeren-ouders-en-scholen/vrije-schoolkeuze"
+        },
+        {
+          "title": "Vlaanderen.be: Wegwijs in het gewoon kleuteronderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-gewoon-kleuteronderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-L02",
+      "objective": "VO2",
+      "topics": [
+        "leerplicht"
+      ],
+      "title": {
+        "nl": "De leerplicht",
+        "fr": "L'obligation scolaire"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "In België is er leerplicht voor alle kinderen van 5 tot 18 jaar.",
+            "fr": "En Belgique, l'obligation scolaire vaut pour tous les enfants de 5 à 18 ans."
+          },
+          "term": {
+            "nl": "de leerplicht",
+            "fr": "l'obligation scolaire"
+          }
+        },
+        {
+          "text": {
+            "nl": "De leerplicht begint op 1 september van het kalenderjaar waarin het kind 5 wordt.",
+            "fr": "L'obligation commence le 1er septembre de l'année civile des 5 ans de l'enfant."
+          },
+          "term": {
+            "nl": "leerplichtig",
+            "fr": "soumis à l'obligation scolaire"
+          }
+        },
+        {
+          "text": {
+            "nl": "Leerplicht is geen schoolplicht. Huisonderwijs mag, maar de ouders moeten het melden.",
+            "fr": "L'obligation porte sur l'apprentissage, pas sur l'école. L'enseignement à domicile est permis, mais les parents doivent le déclarer."
+          },
+          "term": {
+            "nl": "het huisonderwijs",
+            "fr": "l'enseignement à domicile"
+          }
+        },
+        {
+          "text": {
+            "nl": "Vanaf 16 jaar, soms 15 jaar, mag een jongere deeltijds leren en deeltijds werken.",
+            "fr": "À partir de 16 ans, parfois 15 ans, un jeune peut apprendre et travailler à temps partiel."
+          },
+          "term": {
+            "nl": "de deeltijdse leerplicht",
+            "fr": "l'obligation scolaire à temps partiel"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Leerplicht van 5 tot 18 jaar",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/leerplicht/leerplicht-van-5-tot-18-jaar"
+        },
+        {
+          "title": "Vlaanderen.be: Controle van de leerplicht",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/leerplicht/controle-van-de-leerplicht"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-L03",
+      "objective": "VO2",
+      "topics": [
+        "kleuteronderwijs",
+        "lager onderwijs",
+        "secundair onderwijs",
+        "rechten en plichten in het onderwijs",
+        "CLB",
+        "onthaalonderwijs voor anderstalige nieuwkomers"
+      ],
+      "title": {
+        "nl": "De school van je kind",
+        "fr": "L'école de votre enfant"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Kleuteronderwijs en lager onderwijs vormen samen het basisonderwijs.",
+            "fr": "L'enseignement maternel et l'enseignement primaire forment ensemble l'enseignement fondamental."
+          },
+          "term": {
+            "nl": "het basisonderwijs",
+            "fr": "l'enseignement fondamental"
+          }
+        },
+        {
+          "text": {
+            "nl": "Het lager onderwijs telt 6 leerjaren. Daarna volgt het secundair onderwijs, met 3 graden.",
+            "fr": "L'enseignement primaire compte 6 années. Vient ensuite le secondaire, en 3 degrés."
+          },
+          "term": {
+            "nl": "het secundair onderwijs",
+            "fr": "l'enseignement secondaire"
+          }
+        },
+        {
+          "text": {
+            "nl": "Inschrijven in het basisonderwijs is gratis. Voor andere kosten geldt een maximumfactuur.",
+            "fr": "L'inscription dans l'enseignement fondamental est gratuite. Les autres frais sont plafonnés par la maximumfactuur."
+          },
+          "term": {
+            "nl": "de maximumfactuur",
+            "fr": "le plafond de frais scolaires"
+          }
+        },
+        {
+          "text": {
+            "nl": "Het CLB helpt gratis en in vertrouwen leerlingen, ouders en scholen.",
+            "fr": "Le CLB aide gratuitement et en confiance les élèves, les parents et les écoles."
+          },
+          "term": {
+            "nl": "het CLB",
+            "fr": "le centre d'encadrement des élèves"
+          }
+        },
+        {
+          "text": {
+            "nl": "Anderstalige nieuwkomers krijgen in het secundair onderwijs onthaalonderwijs (OKAN).",
+            "fr": "Dans le secondaire, les primo-arrivants allophones suivent un enseignement d'accueil (OKAN)."
+          },
+          "term": {
+            "nl": "het onthaalonderwijs",
+            "fr": "l'enseignement d'accueil"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wegwijs in het gewoon lager onderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-gewoon-lager-onderwijs"
+        },
+        {
+          "title": "Vlaanderen.be: Wegwijs in het gewoon secundair onderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-gewoon-secundair-onderwijs"
+        },
+        {
+          "title": "Vlaanderen.be: Schoolkosten basisonderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/school-en-studiekosten/schoolkosten-basisonderwijs"
+        },
+        {
+          "title": "Vlaanderen.be: Centrum voor leerlingenbegeleiding (CLB)",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/ondersteuning-en-begeleiding-voor-leerlingen-cursisten-en-studenten/basis-en-secundair-onderwijs/centrum-voor-leerlingenbegeleiding"
+        },
+        {
+          "title": "Vlaanderen.be: Onderwijs voor anderstalige nieuwkomers",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/nederlands-op-school/onderwijs-voor-anderstalige-nieuwkomers"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-L04",
+      "objective": "VO3",
+      "topics": [
+        "basiseducatie (Ligo)",
+        "centra voor volwassenenonderwijs (CVO)",
+        "Nederlands als tweede taal (NT2)",
+        "gelijkwaardigheid van buitenlandse diploma's"
+      ],
+      "title": {
+        "nl": "Leren als volwassene",
+        "fr": "Se former à l'âge adulte"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "In een centrum voor basiseducatie (Ligo) leren volwassenen lezen, schrijven, rekenen en Nederlands.",
+            "fr": "Dans un centre d'éducation de base (Ligo), les adultes apprennent à lire, écrire, calculer et le néerlandais."
+          },
+          "term": {
+            "nl": "de basiseducatie",
+            "fr": "l'éducation de base"
+          }
+        },
+        {
+          "text": {
+            "nl": "In een centrum voor volwassenenonderwijs (CVO) kun je je diploma secundair onderwijs behalen.",
+            "fr": "Dans un centre d'enseignement pour adultes (CVO), vous pouvez obtenir votre diplôme du secondaire."
+          },
+          "term": {
+            "nl": "het volwassenenonderwijs",
+            "fr": "l'enseignement pour adultes"
+          }
+        },
+        {
+          "text": {
+            "nl": "Voor een cursus Nederlands (NT2) betaal je inschrijvingsgeld, maar er zijn vrijstellingen.",
+            "fr": "Pour un cours de néerlandais (NT2), vous payez un droit d'inscription, mais des exemptions existent."
+          },
+          "term": {
+            "nl": "het inschrijvingsgeld",
+            "fr": "le droit d'inscription"
+          }
+        },
+        {
+          "text": {
+            "nl": "NARIC-Vlaanderen erkent buitenlandse diploma's.",
+            "fr": "NARIC-Vlaanderen reconnaît les diplômes étrangers."
+          },
+          "term": {
+            "nl": "de gelijkwaardigheid",
+            "fr": "l'équivalence"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wegwijs in het volwassenenonderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-volwassenenonderwijs"
+        },
+        {
+          "title": "Vlaanderen.be: Hoeveel kost een opleiding Nederlands als tweede taal (NT2)?",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/school-en-studiekosten/hoeveel-kost-een-opleiding-nederlands-als-tweede-taal-nt2"
+        },
+        {
+          "title": "Vlaanderen.be: Met een buitenlands diploma werken in Vlaanderen",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/diplomas-getuigschriften-certificaten-kwalificaties/met-een-buitenlands-diploma-werken-in-vlaanderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ON-001",
+      "objective": "VO1",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "recht op onderwijs"
+      ],
+      "prompt": {
+        "nl": "Heeft een kind zonder officiële verblijfsdocumenten het recht om naar school te gaan?",
+        "fr": "Un enfant sans documents de séjour officiels a-t-il le droit d'aller à l'école ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, het kind moet eerst een geldige verblijfskaart hebben",
+            "fr": "Non, l'enfant doit d'abord avoir une carte de séjour valable"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, elk kind in België heeft recht op onderwijs",
+            "fr": "Oui, chaque enfant en Belgique a droit à l'enseignement"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Nee, tenzij de ouders in België werken",
+            "fr": "Non, sauf si ses parents travaillent en Belgique"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Alle kinderen en jongeren in België hebben recht op onderwijs. Ook kinderen zonder officiële verblijfsdocumenten mogen zich in een school inschrijven.",
+        "fr": "Tous les enfants et les jeunes en Belgique ont droit à l'enseignement. Les enfants sans documents de séjour officiels peuvent aussi s'inscrire dans une école."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Basisrechten en -plichten voor jongeren, ouders en scholen",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/basisrechten-en-plichten-voor-jongeren-ouders-en-scholen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "ON-002",
+      "objective": "VO1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "vrijheid van onderwijs"
+      ],
+      "prompt": {
+        "nl": "Wie kiest de school van een kind?",
+        "fr": "Qui choisit l'école d'un enfant ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De gemeente waar het kind woont",
+            "fr": "La commune où habite l'enfant"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het CLB",
+            "fr": "Le CLB"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De ouders",
+            "fr": "Les parents"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Ouders hebben het recht om zelf een school te kiezen. De Belgische grondwet garandeert die vrije schoolkeuze.",
+        "fr": "Les parents ont le droit de choisir eux-mêmes une école. La Constitution belge garantit ce libre choix de l'école."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Basisrechten en -plichten voor jongeren, ouders en scholen",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/basisrechten-en-plichten-voor-jongeren-ouders-en-scholen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-003",
+      "objective": "VO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "belang van kleuteronderwijs"
+      ],
+      "prompt": {
+        "nl": "Vanaf welke leeftijd kan een kind naar de kleuterklas?",
+        "fr": "À partir de quel âge un enfant peut-il aller en classe maternelle (kleuterklas) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Vanaf 2,5 jaar",
+            "fr": "À partir de 2 ans et demi"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Vanaf 3,5 jaar",
+            "fr": "À partir de 3 ans et demi"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Pas vanaf 5 jaar",
+            "fr": "Seulement à partir de 5 ans"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Een kind kan vanaf 2,5 jaar naar de kleuterklas. Dat is niet verplicht voor 3- en 4-jarigen, maar wel een aanrader. Kinderen die regelmatig naar de kleuterschool gaan, hebben later meer kans op slagen.",
+        "fr": "Un enfant peut aller en maternelle dès 2 ans et demi. Ce n'est pas obligatoire à 3 et 4 ans, mais c'est conseillé. Les enfants qui fréquentent régulièrement la maternelle ont plus de chances de réussir ensuite."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wegwijs in het gewoon kleuteronderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-gewoon-kleuteronderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-004",
+      "objective": "VO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "Nederlands leren"
+      ],
+      "prompt": {
+        "nl": "Welke test krijgt je kind in het jaar dat het 5 wordt?",
+        "fr": "Quel test votre enfant passe-t-il l'année de ses 5 ans ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een test wiskunde",
+            "fr": "Un test de mathématiques"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een taaltest Nederlands",
+            "fr": "Un test de néerlandais"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een toelatingsexamen voor de lagere school",
+            "fr": "Un examen d'entrée à l'école primaire"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "In het jaar dat je kind 5 wordt, start de leerplicht. Je kind krijgt dan een taalvaardigheidstest Nederlands, de KOALA-test.",
+        "fr": "L'obligation scolaire (leerplicht) commence l'année où l'enfant a 5 ans. Il passe alors un test de néerlandais, le test KOALA."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wegwijs in het gewoon kleuteronderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-gewoon-kleuteronderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-005",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "leerplicht"
+      ],
+      "prompt": {
+        "nl": "Voor welke leeftijd geldt de leerplicht in België?",
+        "fr": "À quel âge l'obligation scolaire (leerplicht) s'applique-t-elle en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Van 3 tot 16 jaar",
+            "fr": "De 3 à 16 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Van 6 tot 21 jaar",
+            "fr": "De 6 à 21 ans"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Van 5 tot 18 jaar",
+            "fr": "De 5 à 18 ans"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "In België is er leerplicht voor alle kinderen van 5 tot 18 jaar. Wie een diploma secundair onderwijs heeft, is niet langer leerplichtig.",
+        "fr": "En Belgique, l'obligation scolaire vaut pour tous les enfants de 5 à 18 ans. Un jeune qui a son diplôme de l'enseignement secondaire n'y est plus soumis."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Leerplicht van 5 tot 18 jaar",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/leerplicht/leerplicht-van-5-tot-18-jaar"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-006",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "leerplicht"
+      ],
+      "prompt": {
+        "nl": "Wanneer begint de leerplicht voor een kind?",
+        "fr": "Quand l'obligation scolaire commence-t-elle pour un enfant ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Op 1 september van het jaar waarin het 5 wordt",
+            "fr": "Le 1er septembre de l'année de ses 5 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Op 1 september van het jaar waarin het 6 wordt",
+            "fr": "Le 1er septembre de l'année de ses 6 ans"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Op de eerste schooldag na zijn vierde verjaardag",
+            "fr": "Le premier jour d'école après ses 4 ans"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Een kind wordt leerplichtig op 1 september van het kalenderjaar waarin het 5 jaar wordt. Een 5-jarige is 290 halve lesdagen leerplichtig.",
+        "fr": "Un enfant est soumis à l'obligation scolaire à partir du 1er septembre de l'année civile de ses 5 ans. À 5 ans, l'obligation porte sur 290 demi-jours de classe."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Leerplicht van 5 tot 18 jaar",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/leerplicht/leerplicht-van-5-tot-18-jaar"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-007",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "leerplicht"
+      ],
+      "prompt": {
+        "nl": "Moet een leerplichtig kind altijd naar een school gaan?",
+        "fr": "Un enfant soumis à l'obligation scolaire doit-il toujours aller dans une école ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, het kind moet altijd naar een erkende school gaan",
+            "fr": "Oui, l'enfant doit toujours aller dans une école reconnue par l'État"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, huisonderwijs mag ook, als de ouders dat melden",
+            "fr": "Non, l'enseignement à domicile est permis, s'il est déclaré"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Nee, vanaf 12 jaar is leren een volledig vrije keuze",
+            "fr": "Non, à partir de 12 ans, apprendre est un choix entièrement libre"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Leerplicht betekent dat een kind moet leren, niet dat het naar school moet. Ouders mogen kiezen voor huisonderwijs. Ze melden dat aan het Agentschap voor Onderwijsdiensten (AGODI).",
+        "fr": "L'obligation porte sur le fait d'apprendre, pas sur le fait d'aller à l'école. Les parents peuvent choisir l'enseignement à domicile (huisonderwijs). Ils le déclarent à l'agence AGODI."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Controle van de leerplicht",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/leerplicht/controle-van-de-leerplicht"
+        },
+        {
+          "title": "Vlaanderen.be: Basisrechten en -plichten voor jongeren, ouders en scholen",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/basisrechten-en-plichten-voor-jongeren-ouders-en-scholen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-008",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "leerplicht",
+        "secundair onderwijs"
+      ],
+      "prompt": {
+        "nl": "Vanaf welke leeftijd kan een jongere deeltijds leren en deeltijds werken?",
+        "fr": "À partir de quel âge un jeune peut-il apprendre à temps partiel et travailler à temps partiel ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Vanaf 12 jaar, na de lagere school",
+            "fr": "À partir de 12 ans, après l'école primaire"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Pas vanaf 18 jaar, na het einde van de leerplicht",
+            "fr": "Seulement à 18 ans, après la fin de l'obligation scolaire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Vanaf 16 jaar, soms al vanaf 15 jaar",
+            "fr": "À partir de 16 ans, parfois dès 15 ans"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Een jongere wordt deeltijds leerplichtig op 16 jaar, of op 15 jaar als hij de eerste twee leerjaren van het secundair onderwijs heeft beëindigd. Vanaf dan kan hij kiezen voor deeltijds leren en deeltijds werken.",
+        "fr": "L'obligation scolaire devient à temps partiel à 16 ans, ou à 15 ans si le jeune a terminé les deux premières années du secondaire. Il peut alors combiner apprentissage à temps partiel et travail à temps partiel."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Leerplicht van 5 tot 18 jaar",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/leerplicht/leerplicht-van-5-tot-18-jaar"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-009",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "inschrijven",
+        "rol van de ouders"
+      ],
+      "prompt": {
+        "nl": "Je schrijft je kind in een school in. Waarmee moet je akkoord gaan?",
+        "fr": "Vous inscrivez votre enfant dans une école. Avec quoi devez-vous être d'accord ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Met het pedagogisch project en het schoolreglement",
+            "fr": "Avec le projet pédagogique et le règlement de l'école"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Met een verplicht lidmaatschap van de ouderraad",
+            "fr": "Avec une adhésion obligatoire au conseil des parents"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Met een vaste maandelijkse bijdrage voor de leraren",
+            "fr": "Avec une contribution mensuelle fixe pour les enseignants"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Als je een school kiest, moet je akkoord gaan met het pedagogisch project en met het schoolreglement. In het schoolreglement staan de afspraken tussen de school, de leerlingen en hun ouders.",
+        "fr": "Quand vous choisissez une école, vous devez accepter son projet pédagogique et son règlement (schoolreglement). Le règlement contient les accords entre l'école, les élèves et leurs parents."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vrije schoolkeuze",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/basisrechten-en-plichten-voor-jongeren-ouders-en-scholen/vrije-schoolkeuze"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-010",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "rechten en plichten in het onderwijs"
+      ],
+      "prompt": {
+        "nl": "Mag een basisschool inschrijvingsgeld vragen?",
+        "fr": "Une école fondamentale (basisschool) peut-elle demander un droit d'inscription ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, maar alleen voor de kleuterschool",
+            "fr": "Oui, mais seulement pour l'école maternelle"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, inschrijven in het basisonderwijs is gratis",
+            "fr": "Non, l'inscription dans le fondamental est gratuite"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, het bedrag hangt af van het inkomen van de ouders",
+            "fr": "Oui, le montant demandé dépend des revenus des parents"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Inschrijven in het basisonderwijs is gratis, in de kleuterschool en in de lagere school. Ook het materiaal dat nodig is om de onderwijsdoelen te halen, is gratis.",
+        "fr": "L'inscription dans l'enseignement fondamental est gratuite, en maternelle comme en primaire. Le matériel nécessaire pour atteindre les objectifs d'enseignement est gratuit aussi."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Schoolkosten basisonderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/school-en-studiekosten/schoolkosten-basisonderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-011",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "rechten en plichten in het onderwijs"
+      ],
+      "prompt": {
+        "nl": "Wat is de maximumfactuur in het basisonderwijs?",
+        "fr": "Qu'est-ce que la « maximumfactuur » dans l'enseignement fondamental ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De prijs van een volledig schooljaar in een privéschool",
+            "fr": "Le prix d'une année complète dans une école privée"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een boete voor ouders die te laat betalen",
+            "fr": "Une amende pour les parents qui paient la facture en retard"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het hoogste bedrag dat de school aan ouders mag vragen",
+            "fr": "Le montant maximum que l'école peut demander aux parents"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Voor sommige kosten, zoals uitstappen, mag de school een bijdrage vragen. Ze moet zich houden aan een maximumbedrag per schooljaar, de scherpe maximumfactuur. Voor meerdaagse uitstappen in de lagere school geldt de minder scherpe maximumfactuur.",
+        "fr": "Pour certains frais, comme les sorties, l'école peut demander une contribution. Elle doit respecter un montant maximum par année scolaire, la « scherpe maximumfactuur ». Pour les voyages de plusieurs jours à l'école primaire, c'est la « minder scherpe maximumfactuur » qui s'applique."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Schoolkosten basisonderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/school-en-studiekosten/schoolkosten-basisonderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-012",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "rechten en plichten in het onderwijs"
+      ],
+      "prompt": {
+        "nl": "Hoe krijg je de schooltoeslag voor je kind in het kleuter- of lager onderwijs?",
+        "fr": "Comment recevez-vous l'allocation scolaire (schooltoeslag) pour votre enfant en maternelle ou en primaire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Automatisch, via het Groeipakket",
+            "fr": "Automatiquement, par le Groeipakket"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Met een aanvraag bij de directeur",
+            "fr": "Par une demande auprès du directeur"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Met een aanvraag bij het OCMW",
+            "fr": "Par une demande au CPAS (OCMW)"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De schoolbonus en de schooltoeslag zitten in het Vlaamse Groeipakket. De schoolbonus krijg je automatisch. De schooltoeslag wordt automatisch berekend en uitbetaald.",
+        "fr": "Le schoolbonus et la schooltoeslag font partie du Groeipakket flamand. Vous recevez le schoolbonus automatiquement. La schooltoeslag est calculée et payée automatiquement."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Schoolkosten basisonderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/school-en-studiekosten/schoolkosten-basisonderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-013",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "CLB"
+      ],
+      "prompt": {
+        "nl": "Waarvoor kun je terecht bij het CLB?",
+        "fr": "Pour quoi pouvez-vous vous adresser au CLB ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor de inschrijving van je kind in een school naar keuze",
+            "fr": "Pour inscrire votre enfant dans l'école de votre choix"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Voor gratis hulp bij leren, studiekeuze en gezondheid",
+            "fr": "Pour une aide gratuite sur les études et la santé"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor de betaling van de schoolfactuur",
+            "fr": "Pour payer la facture scolaire"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Het centrum voor leerlingenbegeleiding (CLB) helpt gratis, onafhankelijk en in vertrouwen leerlingen, ouders en scholen. Het helpt bij leren en studeren, de schoolloopbaan, gezondheid en psychisch en sociaal functioneren.",
+        "fr": "Le centre d'encadrement des élèves (CLB) aide gratuitement, en toute indépendance et en confiance, les élèves, les parents et les écoles. Il intervient pour l'apprentissage, le parcours scolaire, la santé et le bien-être psychique et social."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Centrum voor leerlingenbegeleiding (CLB)",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/ondersteuning-en-begeleiding-voor-leerlingen-cursisten-en-studenten/basis-en-secundair-onderwijs/centrum-voor-leerlingenbegeleiding"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-014",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "lager onderwijs"
+      ],
+      "prompt": {
+        "nl": "Welk studiebewijs krijgt een kind op het einde van het lager onderwijs?",
+        "fr": "Quel certificat un enfant reçoit-il à la fin de l'enseignement primaire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het diploma van het secundair onderwijs",
+            "fr": "Le diplôme de l'enseignement secondaire"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het bachelordiploma",
+            "fr": "Le diplôme de bachelier"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het getuigschrift basisonderwijs",
+            "fr": "Le getuigschrift basisonderwijs"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Het lager onderwijs telt 6 leerjaren. Wie de doelen beheerst, krijgt het getuigschrift basisonderwijs en gaat naar het 1ste leerjaar A van het secundair onderwijs. Zonder getuigschrift volgt een kind het 1ste leerjaar B.",
+        "fr": "L'enseignement primaire compte 6 années. L'élève qui maîtrise les objectifs reçoit le getuigschrift basisonderwijs et entre en 1re année A du secondaire. Sans ce certificat, il suit la 1re année B."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wegwijs in het gewoon lager onderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-gewoon-lager-onderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-015",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "secundair onderwijs"
+      ],
+      "prompt": {
+        "nl": "Wat is duaal leren in het secundair onderwijs?",
+        "fr": "Qu'est-ce que le « duaal leren » dans l'enseignement secondaire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Leren op school combineren met leren op de werkvloer",
+            "fr": "Combiner l'apprentissage à l'école et en entreprise"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Twee vreemde talen tegelijk leren op school",
+            "fr": "Apprendre deux langues étrangères en même temps"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Les volgen in twee verschillende scholen tegelijkertijd",
+            "fr": "Suivre les cours dans deux écoles différentes à la fois"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Bij duaal leren combineer je leren op school met leren op de werkvloer. Duaal leren geldt als een vorm van voltijds leren.",
+        "fr": "Dans le duaal leren (formation en alternance), l'élève combine l'apprentissage à l'école et l'apprentissage sur le lieu de travail. C'est considéré comme une forme d'enseignement à temps plein."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wegwijs in het gewoon secundair onderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-gewoon-secundair-onderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-016",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "onthaalonderwijs voor anderstalige nieuwkomers",
+        "Nederlands op school"
+      ],
+      "prompt": {
+        "nl": "Je kind van 13 jaar woont nog niet lang in België en kent te weinig Nederlands. Welk onderwijs helpt het op weg?",
+        "fr": "Votre enfant de 13 ans vit depuis peu en Belgique et connaît trop peu le néerlandais. Quel enseignement l'aide à démarrer ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het deeltijds kunstonderwijs in de academie",
+            "fr": "L'enseignement artistique à temps partiel à l'académie"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het onthaalonderwijs (OKAN)",
+            "fr": "L'enseignement d'accueil (OKAN)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het hoger onderwijs aan de hogeschool",
+            "fr": "L'enseignement supérieur à la haute école"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "In het secundair onderwijs is er onthaalonderwijs voor anderstalige nieuwkomers (OKAN). Leerlingen krijgen er ondersteuning om Nederlands te leren en deel te nemen aan het onderwijs. In het basisonderwijs bestaan er taalheldklassen.",
+        "fr": "Dans le secondaire, il existe un enseignement d'accueil pour les primo-arrivants allophones (OKAN). Les élèves y reçoivent un soutien pour apprendre le néerlandais et participer à l'enseignement. Dans l'enseignement fondamental, il existe des « taalheldklassen »."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Onderwijs voor anderstalige nieuwkomers",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/nederlands-op-school/onderwijs-voor-anderstalige-nieuwkomers"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-017",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "vrije schoolkeuze"
+      ],
+      "prompt": {
+        "nl": "Welke scholen worden door de overheid georganiseerd?",
+        "fr": "Quelles écoles sont organisées par les pouvoirs publics ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De scholen van het vrij onderwijs",
+            "fr": "Les écoles de l'enseignement libre"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alle scholen in Vlaanderen, zonder uitzondering",
+            "fr": "Toutes les écoles de Flandre, sans exception"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De scholen van het officieel onderwijs",
+            "fr": "Les écoles de l'enseignement officiel"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Scholen van het officieel onderwijs zijn georganiseerd door of in opdracht van de overheid. Dat kan de Vlaamse overheid zijn, een provincie, een stad of een gemeente. Ze zijn neutraal. Scholen die niet door een overheid zijn opgericht, behoren tot het vrij onderwijs.",
+        "fr": "Les écoles de l'enseignement officiel sont organisées par les pouvoirs publics ou pour leur compte. Il peut s'agir des autorités flamandes, d'une province, d'une ville ou d'une commune. Elles sont neutres. Les écoles qui n'ont pas été créées par une autorité publique relèvent de l'enseignement libre."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Officieel en vrij onderwijs, onderwijsnetten en koepels",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/organisatie-van-het-onderwijs/officieel-en-vrij-onderwijs-onderwijsnetten-en-koepels"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-018",
+      "objective": "VO2",
+      "kind": "values",
+      "scope": "VL",
+      "topics": [
+        "vrije schoolkeuze"
+      ],
+      "prompt": {
+        "nl": "Welke keuze moet een officiële school aan de ouders aanbieden?",
+        "fr": "Quel choix une école officielle doit-elle proposer aux parents ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Lessen godsdienst of niet-confessionele zedenleer",
+            "fr": "Des cours de religion ou de morale non confessionnelle"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Lessen in het Nederlands of in de taal van het gezin",
+            "fr": "Des cours en néerlandais ou dans la langue de la famille"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een schooluniform of vrije kledij",
+            "fr": "Un uniforme scolaire ou une tenue libre"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Een officiële school moet tot het einde van de leerplicht de keuze aanbieden tussen lessen in een van de aangeboden godsdiensten en niet-confessionele zedenleer. De ouders delen hun keuze schriftelijk mee.",
+        "fr": "Une école officielle doit proposer, jusqu'à la fin de l'obligation scolaire, le choix entre des cours d'une des religions proposées et la morale non confessionnelle. Les parents communiquent leur choix par écrit."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Officieel en vrij onderwijs, onderwijsnetten en koepels",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/organisatie-van-het-onderwijs/officieel-en-vrij-onderwijs-onderwijsnetten-en-koepels"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "ON-019",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "buitengewoon onderwijs",
+        "CLB"
+      ],
+      "prompt": {
+        "nl": "Wat heb je nodig om je kind in te schrijven in het buitengewoon onderwijs?",
+        "fr": "De quoi avez-vous besoin pour inscrire votre enfant dans l'enseignement spécialisé (buitengewoon onderwijs) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een brief van de burgemeester",
+            "fr": "D'une lettre du bourgmestre"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een verslag van het CLB",
+            "fr": "D'un rapport du CLB"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een attest van het ziekenfonds",
+            "fr": "D'une attestation de la mutualité"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Het buitengewoon onderwijs is er voor leerlingen met een fysieke of verstandelijke beperking en voor leerlingen met ernstige gedrags- en leerstoornissen. Om toegang te krijgen, heb je een verslag van het CLB nodig.",
+        "fr": "L'enseignement spécialisé s'adresse aux élèves qui ont un handicap physique ou mental et aux élèves qui ont de graves troubles du comportement ou de l'apprentissage. Pour y accéder, il faut un rapport (verslag) du CLB."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Ondersteuning en begeleiding in het buitengewoon onderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/ondersteuning-en-begeleiding-voor-leerlingen-cursisten-en-studenten/basis-en-secundair-onderwijs/buitengewoon-onderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-020",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "hoger onderwijs"
+      ],
+      "prompt": {
+        "nl": "Waar volg je een professionele bacheloropleiding?",
+        "fr": "Où suit-on une formation de bachelier professionnalisant (professionele bachelor) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "In een centrum voor basiseducatie",
+            "fr": "Dans un centre d'éducation de base"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "In een lagere school",
+            "fr": "Dans une école primaire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Aan een hogeschool",
+            "fr": "Dans une haute école (hogeschool)"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Na het secundair onderwijs kun je verder studeren in het hoger onderwijs. Een professionele bachelor volg je aan een hogeschool. Een academische bachelor en een master volg je meestal aan een universiteit.",
+        "fr": "Après le secondaire, vous pouvez poursuivre des études dans l'enseignement supérieur. Le bachelier professionnalisant se suit dans une haute école. Le bachelier académique et le master se suivent le plus souvent à l'université."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wegwijs in het hoger onderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-hoger-onderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-021",
+      "objective": "VO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "basiseducatie (Ligo)"
+      ],
+      "prompt": {
+        "nl": "Je bent volwassen en hebt problemen met lezen, schrijven of rekenen. Waar kun je les volgen?",
+        "fr": "Vous êtes adulte et vous avez des difficultés pour lire, écrire ou calculer. Où pouvez-vous suivre des cours ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "In een centrum voor basiseducatie (Ligo)",
+            "fr": "Dans un centre d'éducation de base (Ligo)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Aan een universiteit of hogeschool",
+            "fr": "Dans une université ou dans une haute école"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij het centrum voor leerlingenbegeleiding",
+            "fr": "Au centre d'encadrement des élèves"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De centra voor basiseducatie (Ligo) zijn er voor volwassenen van 18 jaar of ouder die weinig schoolopleiding hadden. Je leert er basisvaardigheden zoals Nederlands, rekenen en werken met de computer.",
+        "fr": "Les centres d'éducation de base (Ligo) s'adressent aux adultes de 18 ans et plus qui ont été peu scolarisés. Vous y apprenez des compétences de base comme le néerlandais, le calcul et l'usage de l'ordinateur."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wegwijs in het volwassenenonderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-volwassenenonderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-022",
+      "objective": "VO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "centra voor volwassenenonderwijs (CVO)",
+        "toelatingsvoorwaarden en kosten"
+      ],
+      "prompt": {
+        "nl": "Je bent volwassen en hebt geen diploma secundair onderwijs. Waar kun je dat nog behalen?",
+        "fr": "Vous êtes adulte et vous n'avez pas de diplôme de l'enseignement secondaire. Où pouvez-vous encore l'obtenir ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "In een lagere school in je gemeente",
+            "fr": "Dans une école primaire de votre commune"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "In een centrum voor volwassenenonderwijs (CVO)",
+            "fr": "Dans un centre d'enseignement pour adultes (CVO)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij de dienst burgerzaken van je stad of gemeente",
+            "fr": "Au service de la population de votre ville ou commune"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "In een centrum voor volwassenenonderwijs (CVO) kun je als volwassene je diploma secundair onderwijs behalen of een beroepsopleiding volgen. Het volwassenenonderwijs is niet gratis, maar er bestaan vrijstellingen en verminderingen.",
+        "fr": "Dans un centre d'enseignement pour adultes (CVO), vous pouvez obtenir votre diplôme du secondaire ou suivre une formation professionnelle. L'enseignement pour adultes n'est pas gratuit, mais il existe des exemptions et des réductions."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wegwijs in het volwassenenonderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-volwassenenonderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-023",
+      "objective": "VO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "gelijkwaardigheid van buitenlandse diploma's",
+        "ondersteunende instanties"
+      ],
+      "prompt": {
+        "nl": "Je hebt een diploma uit het buitenland en wil ermee werken in Vlaanderen. Welke dienst kan het erkennen?",
+        "fr": "Vous avez un diplôme étranger et vous voulez travailler avec ce diplôme en Flandre. Quel service peut le reconnaître ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De dienst burgerzaken van de gemeente",
+            "fr": "Le service de la population de la commune"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het OCMW",
+            "fr": "Le CPAS (OCMW)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "NARIC-Vlaanderen",
+            "fr": "NARIC-Vlaanderen"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Een buitenlands diploma is niet altijd automatisch erkend. Je kunt het laten erkennen door NARIC-Vlaanderen. Je doet je aanvraag in het e-loket van NARIC-Vlaanderen.",
+        "fr": "Un diplôme étranger n'est pas toujours reconnu automatiquement. Vous pouvez le faire reconnaître par NARIC-Vlaanderen. Vous introduisez votre demande dans le guichet en ligne (e-loket) de NARIC-Vlaanderen."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Met een buitenlands diploma werken in Vlaanderen",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/diplomas-getuigschriften-certificaten-kwalificaties/met-een-buitenlands-diploma-werken-in-vlaanderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-024",
+      "objective": "VO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "Nederlands als tweede taal (NT2)",
+        "toelatingsvoorwaarden en kosten"
+      ],
+      "prompt": {
+        "nl": "Is een cursus Nederlands als tweede taal (NT2) altijd gratis?",
+        "fr": "Un cours de néerlandais langue seconde (NT2) est-il toujours gratuit ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, maar er bestaan vrijstellingen",
+            "fr": "Non, mais des exemptions existent"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, de cursus is gratis voor iedereen",
+            "fr": "Oui, le cours est gratuit pour tout le monde"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Nee, en er bestaat geen enkele korting",
+            "fr": "Non, et il n'existe aucune réduction"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Voor een NT2-opleiding betaal je inschrijvingsgeld. Hoeveel je betaalt, hangt af van de richtgraad. Misschien heb je recht op een vrijstelling of een verlaagd tarief. Het centrum kan vaak nakijken of je daarvoor in aanmerking komt.",
+        "fr": "Pour une formation NT2, vous payez un droit d'inscription. Le montant dépend du niveau (richtgraad). Vous avez peut-être droit à une exemption ou à un tarif réduit. Le centre peut souvent vérifier si vous y avez droit."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Hoeveel kost een opleiding Nederlands als tweede taal (NT2)?",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/school-en-studiekosten/hoeveel-kost-een-opleiding-nederlands-als-tweede-taal-nt2"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ]
+}

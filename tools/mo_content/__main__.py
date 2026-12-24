@@ -1,4 +1,4 @@
-"""Command line: python -m mo_content validate | build | stats | links (run from tools/)."""
+"""Command line: python -m mo_content validate | build | stats | coverage | links (from tools/)."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ import argparse
 import sys
 from pathlib import Path
 
-from . import links
+from . import coverage, links
 from .build import BuildError, build_packs
 from .common import DEFAULT_CONTENT_DIR, DEFAULT_OUT_DIR, Issue
 from .stats import render
@@ -34,6 +34,7 @@ def main(argv: list[str] | None = None) -> int:
 
     commands.add_parser("stats", help="affiche les compteurs par thème (tableau Markdown)")
     commands.add_parser("links", help="contrôle que les sources répondent encore (réseau requis)")
+    commands.add_parser("coverage", help="notions officielles couvertes par les questions")
 
     arguments = parser.parse_args(argv)
     if arguments.command == "validate":
@@ -42,6 +43,8 @@ def main(argv: list[str] | None = None) -> int:
         return _build(arguments.content, arguments.out)
     if arguments.command == "links":
         return _links(arguments.content)
+    if arguments.command == "coverage":
+        return _coverage(arguments.content)
     return _stats(arguments.content)
 
 
@@ -73,6 +76,12 @@ def _build(content_dir: Path, out_dir: Path) -> int:
 def _stats(content_dir: Path) -> int:
     result = validate_content(content_dir)
     print(render(result))
+    return 0 if result.ok else 1
+
+
+def _coverage(content_dir: Path) -> int:
+    result = validate_content(content_dir)
+    print(coverage.render(result))
     return 0 if result.ok else 1
 
 

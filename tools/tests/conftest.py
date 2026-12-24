@@ -24,6 +24,7 @@ def make_question(number: int) -> dict[str, Any]:
         "objective": "WO1",
         "kind": "practical",
         "scope": "VL",
+        "topics": ["huurwaarborg"],
         "prompt": {
             "nl": f"Hoeveel is {number} plus één?",
             "fr": f"Combien font {number} plus un ?",
@@ -48,11 +49,18 @@ def make_theme() -> dict[str, Any]:
         "slug": "wonen",
         "title": {"nl": "Wonen", "fr": "Logement"},
         "summary": {"nl": "Een woning huren.", "fr": "Louer un logement."},
-        "objectives": [{"id": "WO1", "title": {"nl": "Huren", "fr": "Louer"}}],
+        "objectives": [
+            {
+                "id": "WO1",
+                "title": {"nl": "Huren", "fr": "Louer"},
+                "topics": ["huurovereenkomst", "huurwaarborg", "opzegtermijn"],
+            }
+        ],
         "lessons": [
             {
                 "id": "WO-L01",
                 "objective": "WO1",
+                "topics": ["huurovereenkomst"],
                 "title": {"nl": "Het huurcontract", "fr": "Le bail"},
                 "points": [
                     {

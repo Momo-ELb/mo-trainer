@@ -3,62 +3,162 @@
   "schemaVersion": 1,
   "id": "WO",
   "slug": "wonen",
-  "title": {"nl": "Wonen", "fr": "Logement"},
+  "title": {
+    "nl": "Wonen",
+    "fr": "Logement"
+  },
   "summary": {
     "nl": "Een woning huren, afval sorteren en je energie regelen.",
     "fr": "Louer un logement, trier ses déchets et gérer son énergie."
   },
   "objectives": [
-    {"id": "WO1", "title": {"nl": "Een woning zoeken, huren of kopen", "fr": "Chercher, louer ou acheter un logement"}},
-    {"id": "WO2", "title": {"nl": "Afval", "fr": "Déchets"}},
-    {"id": "WO3", "title": {"nl": "Nutsvoorzieningen", "fr": "Énergie, eau et télécoms"}}
+    {
+      "id": "WO1",
+      "title": {
+        "nl": "Een woning zoeken, huren of kopen",
+        "fr": "Chercher, louer ou acheter un logement"
+      },
+      "topics": [
+        "woningtypes",
+        "woning zoeken",
+        "een woning kopen",
+        "hypothecair krediet",
+        "sociale huur",
+        "huurovereenkomst",
+        "huurwaarborg",
+        "huurprijs en indexatie",
+        "huursubsidie en huurpremie",
+        "opzegtermijn",
+        "plaatsbeschrijving",
+        "onderhoud en herstellingen",
+        "Huurdersbond",
+        "discriminatie",
+        "woningkwaliteit en veiligheid",
+        "brandverzekering",
+        "nachtlawaai en buren"
+      ]
+    },
+    {
+      "id": "WO2",
+      "title": {
+        "nl": "Afval",
+        "fr": "Déchets"
+      },
+      "topics": [
+        "sorteren",
+        "pmd",
+        "papier en karton",
+        "gft",
+        "glas",
+        "restafval",
+        "klein gevaarlijk afval",
+        "afvalkalender en sorteergids",
+        "recyclagepark",
+        "kringloopwinkel",
+        "sluikstorten en sancties",
+        "afval beperken"
+      ]
+    },
+    {
+      "id": "WO3",
+      "title": {
+        "nl": "Nutsvoorzieningen",
+        "fr": "Énergie, eau et télécoms"
+      },
+      "topics": [
+        "telefonie en internet",
+        "aansluiting van elektriciteit, gas en water",
+        "energiecontract",
+        "facturen",
+        "meterstanden",
+        "leverancier wijzigen",
+        "verhuizen en energieovername",
+        "budgetmeter",
+        "sociale maximumprijs",
+        "energie besparen",
+        "VREG"
+      ]
+    }
   ],
   "lessons": [
     {
       "id": "WO-L01",
       "objective": "WO1",
-      "title": {"nl": "Het huurcontract", "fr": "Le bail"},
+      "topics": [
+        "huurovereenkomst",
+        "plaatsbeschrijving",
+        "huurwaarborg",
+        "brandverzekering"
+      ],
+      "title": {
+        "nl": "Het huurcontract",
+        "fr": "Le bail"
+      },
       "points": [
         {
           "text": {
             "nl": "Een huurcontract voor een woning moet altijd schriftelijk zijn.",
             "fr": "Un bail d'habitation doit toujours être écrit."
           },
-          "term": {"nl": "het huurcontract", "fr": "le bail"}
+          "term": {
+            "nl": "het huurcontract",
+            "fr": "le bail"
+          }
         },
         {
           "text": {
             "nl": "De verhuurder laat het contract registreren binnen 2 maanden na de ondertekening. Dat is gratis.",
             "fr": "Le propriétaire fait enregistrer le bail dans les 2 mois après la signature. C'est gratuit."
           },
-          "term": {"nl": "de registratie", "fr": "l'enregistrement"}
+          "term": {
+            "nl": "de registratie",
+            "fr": "l'enregistrement"
+          }
         },
         {
           "text": {
             "nl": "Huurder en verhuurder maken samen een plaatsbeschrijving, ten laatste tijdens de eerste maand.",
             "fr": "Le locataire et le propriétaire font ensemble un état des lieux, au plus tard pendant le premier mois."
           },
-          "term": {"nl": "de plaatsbeschrijving", "fr": "l'état des lieux"}
+          "term": {
+            "nl": "de plaatsbeschrijving",
+            "fr": "l'état des lieux"
+          }
         },
         {
           "text": {
             "nl": "De huurwaarborg is maximaal 3 maanden huur en staat op een geblokkeerde rekening op naam van de huurder.",
             "fr": "La garantie locative est de 3 mois de loyer au maximum, sur un compte bloqué au nom du locataire."
           },
-          "term": {"nl": "de huurwaarborg", "fr": "la garantie locative"}
+          "term": {
+            "nl": "de huurwaarborg",
+            "fr": "la garantie locative"
+          }
         },
         {
           "text": {
             "nl": "Huurder en verhuurder moeten allebei een brandverzekering hebben.",
             "fr": "Le locataire et le propriétaire doivent tous les deux avoir une assurance incendie."
           },
-          "term": {"nl": "de brandverzekering", "fr": "l'assurance incendie"}
+          "term": {
+            "nl": "de brandverzekering",
+            "fr": "l'assurance incendie"
+          }
         }
       ],
       "sources": [
-        {"title": "Vlaanderen.be: Woninghuurovereenkomst sluiten", "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"},
-        {"title": "Vlaanderen.be: Huurwaarborg", "url": "https://www.vlaanderen.be/huurwaarborg"},
-        {"title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet", "url": "https://publicaties.vlaanderen.be/view-file/74813"}
+        {
+          "title": "Vlaanderen.be: Woninghuurovereenkomst sluiten",
+          "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"
+        },
+        {
+          "title": "Vlaanderen.be: Huurwaarborg",
+          "url": "https://www.vlaanderen.be/huurwaarborg"
+        },
+        {
+          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
+          "url": "https://publicaties.vlaanderen.be/view-file/74813"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -66,48 +166,82 @@
     {
       "id": "WO-L02",
       "objective": "WO1",
-      "title": {"nl": "Tijdens de huur", "fr": "Pendant la location"},
+      "topics": [
+        "huurprijs en indexatie",
+        "onderhoud en herstellingen",
+        "woningkwaliteit en veiligheid",
+        "opzegtermijn",
+        "discriminatie"
+      ],
+      "title": {
+        "nl": "Tijdens de huur",
+        "fr": "Pendant la location"
+      },
       "points": [
         {
           "text": {
             "nl": "De huurprijs mag één keer per jaar geïndexeerd worden. De verhuurder moet dat schriftelijk vragen.",
             "fr": "Le loyer peut être indexé une fois par an. Le propriétaire doit le demander par écrit."
           },
-          "term": {"nl": "de indexatie", "fr": "l'indexation"}
+          "term": {
+            "nl": "de indexatie",
+            "fr": "l'indexation"
+          }
         },
         {
           "text": {
             "nl": "De huurder betaalt de kleine herstellingen en het onderhoud. Herstellingen door ouderdom of overmacht zijn voor de verhuurder.",
             "fr": "Le locataire paie les petites réparations et l'entretien. Les réparations dues à la vétusté ou à la force majeure sont pour le propriétaire."
           },
-          "term": {"nl": "de herstellingen", "fr": "les réparations"}
+          "term": {
+            "nl": "de herstellingen",
+            "fr": "les réparations"
+          }
         },
         {
           "text": {
             "nl": "De verhuurder plaatst rookmelders in de woning.",
             "fr": "Le propriétaire installe des détecteurs de fumée dans le logement."
           },
-          "term": {"nl": "de rookmelder", "fr": "le détecteur de fumée"}
+          "term": {
+            "nl": "de rookmelder",
+            "fr": "le détecteur de fumée"
+          }
         },
         {
           "text": {
             "nl": "De huurder mag altijd opzeggen met een opzegtermijn van 3 maanden.",
             "fr": "Le locataire peut toujours résilier le bail avec un préavis de 3 mois."
           },
-          "term": {"nl": "de opzegtermijn", "fr": "le préavis"}
+          "term": {
+            "nl": "de opzegtermijn",
+            "fr": "le préavis"
+          }
         },
         {
           "text": {
             "nl": "Een verhuurder mag zijn huurder kiezen, maar discriminatie is verboden.",
             "fr": "Le propriétaire peut choisir son locataire, mais la discrimination est interdite."
           },
-          "term": {"nl": "de discriminatie", "fr": "la discrimination"}
+          "term": {
+            "nl": "de discriminatie",
+            "fr": "la discrimination"
+          }
         }
       ],
       "sources": [
-        {"title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet", "url": "https://publicaties.vlaanderen.be/view-file/74813"},
-        {"title": "Vlaanderen.be: Einde en opzegging van het huurcontract", "url": "https://www.vlaanderen.be/einde-en-opzegging-van-het-huurcontract"},
-        {"title": "Vlaanderen.be: Een huis of appartement verhuren op de privémarkt", "url": "https://www.vlaanderen.be/een-huis-of-appartement-verhuren"}
+        {
+          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
+          "url": "https://publicaties.vlaanderen.be/view-file/74813"
+        },
+        {
+          "title": "Vlaanderen.be: Einde en opzegging van het huurcontract",
+          "url": "https://www.vlaanderen.be/einde-en-opzegging-van-het-huurcontract"
+        },
+        {
+          "title": "Vlaanderen.be: Een huis of appartement verhuren op de privémarkt",
+          "url": "https://www.vlaanderen.be/een-huis-of-appartement-verhuren"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -115,47 +249,79 @@
     {
       "id": "WO-L03",
       "objective": "WO2",
-      "title": {"nl": "Afval sorteren", "fr": "Trier ses déchets"},
+      "topics": [
+        "sorteren",
+        "pmd",
+        "gft",
+        "klein gevaarlijk afval",
+        "recyclagepark",
+        "sluikstorten en sancties"
+      ],
+      "title": {
+        "nl": "Afval sorteren",
+        "fr": "Trier ses déchets"
+      },
       "points": [
         {
           "text": {
             "nl": "In Vlaanderen ben je verplicht om huishoudelijk afval te sorteren. De regels kunnen per gemeente verschillen.",
             "fr": "En Flandre, le tri des déchets ménagers est obligatoire. Les règles peuvent varier d'une commune à l'autre."
           },
-          "term": {"nl": "afval sorteren", "fr": "trier les déchets"}
+          "term": {
+            "nl": "afval sorteren",
+            "fr": "trier les déchets"
+          }
         },
         {
           "text": {
             "nl": "Pmd is plastic verpakkingen, metalen verpakkingen en drankkartons.",
             "fr": "Le PMD regroupe les emballages en plastique, les emballages métalliques et les cartons à boissons."
           },
-          "term": {"nl": "pmd", "fr": "les PMC"}
+          "term": {
+            "nl": "pmd",
+            "fr": "les PMC"
+          }
         },
         {
           "text": {
             "nl": "Gft is groente-, fruit- en tuinafval.",
             "fr": "Le gft regroupe les déchets de légumes, de fruits et de jardin."
           },
-          "term": {"nl": "gft", "fr": "les déchets organiques"}
+          "term": {
+            "nl": "gft",
+            "fr": "les déchets organiques"
+          }
         },
         {
           "text": {
             "nl": "Klein gevaarlijk afval (kga), zoals batterijen of javel, breng je naar het recyclagepark.",
             "fr": "Les petits déchets dangereux (kga), comme les piles ou l'eau de Javel, vont au parc à conteneurs."
           },
-          "term": {"nl": "het recyclagepark", "fr": "le parc à conteneurs"}
+          "term": {
+            "nl": "het recyclagepark",
+            "fr": "le parc à conteneurs"
+          }
         },
         {
           "text": {
             "nl": "Sluikstorten is verboden en je kunt er een boete voor krijgen.",
             "fr": "Le dépôt clandestin de déchets est interdit et vous risquez une amende."
           },
-          "term": {"nl": "sluikstorten", "fr": "le dépôt clandestin"}
+          "term": {
+            "nl": "sluikstorten",
+            "fr": "le dépôt clandestin"
+          }
         }
       ],
       "sources": [
-        {"title": "Vlaanderen.be: Afvalinzameling en sorteren", "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/afval/afvalinzameling-en-sorteren"},
-        {"title": "VVSG: sorteerboodschappen voor huishoudelijk afval", "url": "https://www.vvsg.be/Leden/Diversiteit/vluchtelingen/OVAM_afvalsortering_NL.pdf"}
+        {
+          "title": "Vlaanderen.be: Afvalinzameling en sorteren",
+          "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/afval/afvalinzameling-en-sorteren"
+        },
+        {
+          "title": "VVSG: sorteerboodschappen voor huishoudelijk afval",
+          "url": "https://www.vvsg.be/Leden/Diversiteit/vluchtelingen/OVAM_afvalsortering_NL.pdf"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -163,41 +329,72 @@
     {
       "id": "WO-L04",
       "objective": "WO3",
-      "title": {"nl": "Elektriciteit en aardgas", "fr": "Électricité et gaz naturel"},
+      "topics": [
+        "energiecontract",
+        "verhuizen en energieovername",
+        "meterstanden",
+        "leverancier wijzigen",
+        "VREG"
+      ],
+      "title": {
+        "nl": "Elektriciteit en aardgas",
+        "fr": "Électricité et gaz naturel"
+      },
       "points": [
         {
           "text": {
             "nl": "Je mag geen energie verbruiken zonder contract met een energieleverancier.",
             "fr": "Vous ne pouvez pas consommer d'énergie sans contrat avec un fournisseur."
           },
-          "term": {"nl": "de energieleverancier", "fr": "le fournisseur d'énergie"}
+          "term": {
+            "nl": "de energieleverancier",
+            "fr": "le fournisseur d'énergie"
+          }
         },
         {
           "text": {
             "nl": "Bij een verhuis noteer je de meterstanden op het energieovernamedocument.",
             "fr": "Lors d'un déménagement, vous notez les relevés des compteurs sur le document de reprise des énergies."
           },
-          "term": {"nl": "het energieovernamedocument", "fr": "le document de reprise des énergies"}
+          "term": {
+            "nl": "het energieovernamedocument",
+            "fr": "le document de reprise des énergies"
+          }
         },
         {
           "text": {
             "nl": "Met de V-test van de Vlaamse Nutsregulator vergelijk je energiecontracten.",
             "fr": "Avec le V-test du régulateur flamand (Vlaamse Nutsregulator), vous comparez les contrats d'énergie."
           },
-          "term": {"nl": "de V-test", "fr": "le V-test"}
+          "term": {
+            "nl": "de V-test",
+            "fr": "le V-test"
+          }
         },
         {
           "text": {
             "nl": "Van leverancier veranderen kan altijd en is gratis.",
             "fr": "Changer de fournisseur est toujours possible et gratuit."
           },
-          "term": {"nl": "van leverancier veranderen", "fr": "changer de fournisseur"}
+          "term": {
+            "nl": "van leverancier veranderen",
+            "fr": "changer de fournisseur"
+          }
         }
       ],
       "sources": [
-        {"title": "Vlaanderen.be: Een energiecontract aangaan", "url": "https://www.vlaanderen.be/een-energiecontract-aangaan"},
-        {"title": "Vlaanderen.be: Energiecontracten en verhuis", "url": "https://www.vlaanderen.be/energiecontracten-en-verhuis"},
-        {"title": "Vlaanderen.be: V-test vergelijkt energiecontracten en -leveranciers", "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/elektriciteit-en-aardgas/energieleveranciers-en-energiecontracten/v-testr-vergelijkt-de-verschillende-energiecontracten-en-leveranciers"}
+        {
+          "title": "Vlaanderen.be: Een energiecontract aangaan",
+          "url": "https://www.vlaanderen.be/een-energiecontract-aangaan"
+        },
+        {
+          "title": "Vlaanderen.be: Energiecontracten en verhuis",
+          "url": "https://www.vlaanderen.be/energiecontracten-en-verhuis"
+        },
+        {
+          "title": "Vlaanderen.be: V-test vergelijkt energiecontracten en -leveranciers",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/elektriciteit-en-aardgas/energieleveranciers-en-energiecontracten/v-testr-vergelijkt-de-verschillende-energiecontracten-en-leveranciers"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -209,14 +406,35 @@
       "objective": "WO1",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "huurovereenkomst"
+      ],
       "prompt": {
         "nl": "Wie moet het huurcontract laten registreren?",
         "fr": "Qui doit faire enregistrer le bail ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "De huurder", "fr": "Le locataire"}},
-        {"id": "b", "text": {"nl": "De verhuurder", "fr": "Le propriétaire"}},
-        {"id": "c", "text": {"nl": "De gemeente", "fr": "La commune"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "De huurder",
+            "fr": "Le locataire"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De verhuurder",
+            "fr": "Le propriétaire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De gemeente",
+            "fr": "La commune"
+          }
+        }
       ],
       "answer": "b",
       "explanation": {
@@ -224,7 +442,10 @@
         "fr": "C'est le propriétaire qui doit faire enregistrer le bail. L'enregistrement est gratuit."
       },
       "sources": [
-        {"title": "Vlaanderen.be: Woninghuurovereenkomst sluiten", "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"}
+        {
+          "title": "Vlaanderen.be: Woninghuurovereenkomst sluiten",
+          "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -234,14 +455,35 @@
       "objective": "WO1",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "huurovereenkomst"
+      ],
       "prompt": {
         "nl": "Binnen welke termijn moet het huurcontract geregistreerd zijn?",
         "fr": "Dans quel délai le bail doit-il être enregistré ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "Binnen 2 maanden na de ondertekening", "fr": "Dans les 2 mois après la signature"}},
-        {"id": "b", "text": {"nl": "Binnen 6 maanden na de ondertekening", "fr": "Dans les 6 mois après la signature"}},
-        {"id": "c", "text": {"nl": "Binnen 1 jaar na de ondertekening", "fr": "Dans l'année qui suit la signature"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "Binnen 2 maanden na de ondertekening",
+            "fr": "Dans les 2 mois après la signature"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Binnen 6 maanden na de ondertekening",
+            "fr": "Dans les 6 mois après la signature"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Binnen 1 jaar na de ondertekening",
+            "fr": "Dans l'année qui suit la signature"
+          }
+        }
       ],
       "answer": "a",
       "explanation": {
@@ -249,8 +491,14 @@
         "fr": "Le propriétaire a 2 mois après la signature. Si le bail n'est toujours pas enregistré après ce délai, le locataire peut partir sans préavis et sans indemnité."
       },
       "sources": [
-        {"title": "Vlaanderen.be: Woninghuurovereenkomst sluiten", "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"},
-        {"title": "Vlaanderen.be: Einde en opzegging van het huurcontract", "url": "https://www.vlaanderen.be/einde-en-opzegging-van-het-huurcontract"}
+        {
+          "title": "Vlaanderen.be: Woninghuurovereenkomst sluiten",
+          "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"
+        },
+        {
+          "title": "Vlaanderen.be: Einde en opzegging van het huurcontract",
+          "url": "https://www.vlaanderen.be/einde-en-opzegging-van-het-huurcontract"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -260,14 +508,35 @@
       "objective": "WO1",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "huurovereenkomst"
+      ],
       "prompt": {
         "nl": "Je huurt een woning om er te wonen. Welke vorm moet het huurcontract hebben?",
         "fr": "Vous louez un logement pour y habiter. Quelle forme doit avoir le bail ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "Het moet altijd schriftelijk zijn", "fr": "Il doit toujours être écrit"}},
-        {"id": "b", "text": {"nl": "Een mondelinge afspraak is genoeg", "fr": "Un accord oral suffit"}},
-        {"id": "c", "text": {"nl": "Het moet bij de notaris gebeuren", "fr": "Il doit être signé chez le notaire"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het moet altijd schriftelijk zijn",
+            "fr": "Il doit toujours être écrit"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een mondelinge afspraak is genoeg",
+            "fr": "Un accord oral suffit"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het moet bij de notaris gebeuren",
+            "fr": "Il doit être signé chez le notaire"
+          }
+        }
       ],
       "answer": "a",
       "explanation": {
@@ -275,7 +544,10 @@
         "fr": "Un bail d'habitation doit toujours être écrit. S'il n'y a pas de contrat écrit, vous pouvez l'exiger du propriétaire."
       },
       "sources": [
-        {"title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet", "url": "https://publicaties.vlaanderen.be/view-file/74813"}
+        {
+          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
+          "url": "https://publicaties.vlaanderen.be/view-file/74813"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -285,14 +557,35 @@
       "objective": "WO1",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "plaatsbeschrijving"
+      ],
       "prompt": {
         "nl": "Wanneer moet de plaatsbeschrijving ten laatste klaar zijn?",
         "fr": "Quand l'état des lieux doit-il être prêt au plus tard ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "Tijdens het eerste jaar van de huur", "fr": "Pendant la première année de la location"}},
-        {"id": "b", "text": {"nl": "Tijdens de eerste maand van de huur", "fr": "Pendant le premier mois de la location"}},
-        {"id": "c", "text": {"nl": "Op de laatste dag van de huur", "fr": "Le dernier jour de la location"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "Tijdens het eerste jaar van de huur",
+            "fr": "Pendant la première année de la location"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Tijdens de eerste maand van de huur",
+            "fr": "Pendant le premier mois de la location"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Op de laatste dag van de huur",
+            "fr": "Le dernier jour de la location"
+          }
+        }
       ],
       "answer": "b",
       "explanation": {
@@ -300,7 +593,10 @@
         "fr": "Le locataire et le propriétaire font l'état des lieux (plaatsbeschrijving) ensemble, au plus tard pendant le premier mois. Sans état des lieux, c'est au propriétaire de prouver que le locataire a causé des dégâts."
       },
       "sources": [
-        {"title": "Vlaanderen.be: Woninghuurovereenkomst sluiten", "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"}
+        {
+          "title": "Vlaanderen.be: Woninghuurovereenkomst sluiten",
+          "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -310,14 +606,35 @@
       "objective": "WO1",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "brandverzekering"
+      ],
       "prompt": {
         "nl": "Wie moet een brandverzekering hebben voor een huurwoning?",
         "fr": "Qui doit avoir une assurance incendie pour un logement loué ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "Alleen de huurder", "fr": "Seulement le locataire"}},
-        {"id": "b", "text": {"nl": "Alleen de verhuurder", "fr": "Seulement le propriétaire"}},
-        {"id": "c", "text": {"nl": "De huurder en de verhuurder", "fr": "Le locataire et le propriétaire"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen de huurder",
+            "fr": "Seulement le locataire"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen de verhuurder",
+            "fr": "Seulement le propriétaire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De huurder en de verhuurder",
+            "fr": "Le locataire et le propriétaire"
+          }
+        }
       ],
       "answer": "c",
       "explanation": {
@@ -325,7 +642,10 @@
         "fr": "Pour les baux conclus depuis le 1er janvier 2019, le locataire et le propriétaire doivent tous les deux avoir une assurance incendie (brandverzekering). Le locataire est responsable des dégâts d'incendie et d'eau, sauf s'il prouve qu'il n'y pouvait rien."
       },
       "sources": [
-        {"title": "Vlaanderen.be: Woninghuurovereenkomst sluiten", "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"}
+        {
+          "title": "Vlaanderen.be: Woninghuurovereenkomst sluiten",
+          "url": "https://www.vlaanderen.be/woninghuurovereenkomst-sluiten"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -335,14 +655,35 @@
       "objective": "WO1",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "huurwaarborg"
+      ],
       "prompt": {
         "nl": "Hoeveel huurwaarborg mag een verhuurder maximaal vragen?",
         "fr": "Quel montant maximum le propriétaire peut-il demander comme garantie locative ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "1 maand huur", "fr": "1 mois de loyer"}},
-        {"id": "b", "text": {"nl": "3 maanden huur", "fr": "3 mois de loyer"}},
-        {"id": "c", "text": {"nl": "6 maanden huur", "fr": "6 mois de loyer"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "1 maand huur",
+            "fr": "1 mois de loyer"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "3 maanden huur",
+            "fr": "3 mois de loyer"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "6 maanden huur",
+            "fr": "6 mois de loyer"
+          }
+        }
       ],
       "answer": "b",
       "explanation": {
@@ -350,7 +691,10 @@
         "fr": "Le propriétaire peut demander au maximum 3 mois de loyer comme garantie (huurwaarborg). Difficile à payer ? Demandez de l'aide au CPAS (OCMW) ou un prêt sans intérêt au Vlaams Woningfonds."
       },
       "sources": [
-        {"title": "Vlaanderen.be: Huurwaarborg", "url": "https://www.vlaanderen.be/huurwaarborg"}
+        {
+          "title": "Vlaanderen.be: Huurwaarborg",
+          "url": "https://www.vlaanderen.be/huurwaarborg"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -360,14 +704,35 @@
       "objective": "WO1",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "huurwaarborg"
+      ],
       "prompt": {
         "nl": "Je betaalt de huurwaarborg met geld. Op welke rekening komt dat geld?",
         "fr": "Vous payez la garantie locative en argent. Sur quel compte cet argent est-il placé ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "Op een geblokkeerde rekening op naam van de huurder", "fr": "Sur un compte bloqué au nom du locataire"}},
-        {"id": "b", "text": {"nl": "Op de persoonlijke rekening van de verhuurder", "fr": "Sur le compte personnel du propriétaire"}},
-        {"id": "c", "text": {"nl": "Op een rekening van het gemeentebestuur", "fr": "Sur un compte de l'administration communale"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "Op een geblokkeerde rekening op naam van de huurder",
+            "fr": "Sur un compte bloqué au nom du locataire"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Op de persoonlijke rekening van de verhuurder",
+            "fr": "Sur le compte personnel du propriétaire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Op een rekening van het gemeentebestuur",
+            "fr": "Sur un compte de l'administration communale"
+          }
+        }
       ],
       "answer": "a",
       "explanation": {
@@ -375,7 +740,10 @@
         "fr": "Le locataire verse la garantie sur un compte bancaire bloqué à son propre nom. La garantie peut aussi être constituée par l'intermédiaire du CPAS (OCMW)."
       },
       "sources": [
-        {"title": "Vlaanderen.be: Huurwaarborg", "url": "https://www.vlaanderen.be/huurwaarborg"}
+        {
+          "title": "Vlaanderen.be: Huurwaarborg",
+          "url": "https://www.vlaanderen.be/huurwaarborg"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -385,14 +753,35 @@
       "objective": "WO1",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "opzegtermijn"
+      ],
       "prompt": {
         "nl": "Je wil je huurcontract stopzetten. Hoe lang is de opzegtermijn voor de huurder?",
         "fr": "Vous voulez mettre fin à votre bail. Quelle est la durée du préavis pour le locataire ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "1 maand", "fr": "1 mois"}},
-        {"id": "b", "text": {"nl": "3 maanden", "fr": "3 mois"}},
-        {"id": "c", "text": {"nl": "6 maanden", "fr": "6 mois"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "1 maand",
+            "fr": "1 mois"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "3 maanden",
+            "fr": "3 mois"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "6 maanden",
+            "fr": "6 mois"
+          }
+        }
       ],
       "answer": "b",
       "explanation": {
@@ -400,7 +789,10 @@
         "fr": "Pour les baux conclus depuis 2019, le locataire peut toujours résilier, sans motif, avec un préavis (opzegtermijn) de 3 mois. Le délai commence le premier jour du mois qui suit la résiliation. Si le bail prend fin pendant les trois premières années, une indemnité est le plus souvent due aussi."
       },
       "sources": [
-        {"title": "Vlaanderen.be: Einde en opzegging van het huurcontract", "url": "https://www.vlaanderen.be/einde-en-opzegging-van-het-huurcontract"}
+        {
+          "title": "Vlaanderen.be: Einde en opzegging van het huurcontract",
+          "url": "https://www.vlaanderen.be/einde-en-opzegging-van-het-huurcontract"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -410,14 +802,35 @@
       "objective": "WO1",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "huurprijs en indexatie"
+      ],
       "prompt": {
         "nl": "Hoe vaak mag de huurprijs geïndexeerd worden?",
         "fr": "Combien de fois le loyer peut-il être indexé ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "Elke maand", "fr": "Chaque mois"}},
-        {"id": "b", "text": {"nl": "Eén keer per jaar", "fr": "Une fois par an"}},
-        {"id": "c", "text": {"nl": "Alleen bij een nieuw contract", "fr": "Seulement lors d'un nouveau bail"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "Elke maand",
+            "fr": "Chaque mois"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Eén keer per jaar",
+            "fr": "Une fois par an"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen bij een nieuw contract",
+            "fr": "Seulement lors d'un nouveau bail"
+          }
+        }
       ],
       "answer": "b",
       "explanation": {
@@ -425,7 +838,10 @@
         "fr": "Le loyer peut être adapté une fois par an à l'indice santé (gezondheidsindex), à la date anniversaire du début du bail. Ce n'est pas automatique, car le propriétaire doit le demander par écrit."
       },
       "sources": [
-        {"title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet", "url": "https://publicaties.vlaanderen.be/view-file/74813"}
+        {
+          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
+          "url": "https://publicaties.vlaanderen.be/view-file/74813"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -435,14 +851,35 @@
       "objective": "WO1",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "onderhoud en herstellingen"
+      ],
       "prompt": {
         "nl": "De verwarmingsketel van je huurwoning is door ouderdom stuk. Wie betaalt de herstelling?",
         "fr": "La chaudière de votre logement loué tombe en panne à cause de son âge. Qui paie la réparation ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "De huurder", "fr": "Le locataire"}},
-        {"id": "b", "text": {"nl": "De verhuurder", "fr": "Le propriétaire"}},
-        {"id": "c", "text": {"nl": "Elk de helft", "fr": "Chacun la moitié"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "De huurder",
+            "fr": "Le locataire"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De verhuurder",
+            "fr": "Le propriétaire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Elk de helft",
+            "fr": "Chacun la moitié"
+          }
+        }
       ],
       "answer": "b",
       "explanation": {
@@ -450,7 +887,10 @@
         "fr": "Les réparations dues à la vétusté ou à la force majeure sont à charge du propriétaire. Le locataire paie les petites réparations et l'entretien courant."
       },
       "sources": [
-        {"title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet", "url": "https://publicaties.vlaanderen.be/view-file/74813"}
+        {
+          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
+          "url": "https://publicaties.vlaanderen.be/view-file/74813"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -460,14 +900,35 @@
       "objective": "WO1",
       "kind": "values",
       "scope": "VL",
+      "topics": [
+        "discriminatie"
+      ],
       "prompt": {
         "nl": "Een verhuurder weigert je als huurder omdat je een buitenlandse afkomst hebt. Mag dat?",
         "fr": "Un propriétaire refuse de vous louer son logement à cause de votre origine étrangère. En a-t-il le droit ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "Ja, de verhuurder kiest volledig vrij", "fr": "Oui, le propriétaire choisit en toute liberté"}},
-        {"id": "b", "text": {"nl": "Nee, dat is verboden discriminatie", "fr": "Non, c'est une discrimination interdite"}},
-        {"id": "c", "text": {"nl": "Ja, als het in de advertentie staat", "fr": "Oui, si c'est écrit dans l'annonce"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, de verhuurder kiest volledig vrij",
+            "fr": "Oui, le propriétaire choisit en toute liberté"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, dat is verboden discriminatie",
+            "fr": "Non, c'est une discrimination interdite"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, als het in de advertentie staat",
+            "fr": "Oui, si c'est écrit dans l'annonce"
+          }
+        }
       ],
       "answer": "b",
       "explanation": {
@@ -475,8 +936,14 @@
         "fr": "Le propriétaire peut choisir son locataire, mais il ne peut pas discriminer. Une distinction fondée sur l'origine est interdite. Vous pouvez introduire une plainte auprès du Vlaams Mensenrechteninstituut (institut flamand des droits humains)."
       },
       "sources": [
-        {"title": "Vlaams Mensenrechteninstituut: oordeel over discriminatie op de huurmarkt", "url": "https://www.vlaamsmensenrechteninstituut.be/geschillenkamer/oordelen/verhuurder-discrimineerde-door-een-huurwoning-niet-te-willen-verhuren-aan"},
-        {"title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet", "url": "https://publicaties.vlaanderen.be/view-file/74813"}
+        {
+          "title": "Vlaams Mensenrechteninstituut: oordeel over discriminatie op de huurmarkt",
+          "url": "https://www.vlaamsmensenrechteninstituut.be/geschillenkamer/oordelen/verhuurder-discrimineerde-door-een-huurwoning-niet-te-willen-verhuren-aan"
+        },
+        {
+          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
+          "url": "https://publicaties.vlaanderen.be/view-file/74813"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified",
@@ -487,14 +954,35 @@
       "objective": "WO1",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "discriminatie"
+      ],
       "prompt": {
         "nl": "Welke informatie mag een verhuurder aan een kandidaat-huurder vragen?",
         "fr": "Quelle information un propriétaire peut-il demander à un candidat locataire ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "Welke ziektes je hebt", "fr": "Vos problèmes de santé"}},
-        {"id": "b", "text": {"nl": "Of je ooit veroordeeld bent", "fr": "Votre passé judiciaire"}},
-        {"id": "c", "text": {"nl": "Hoeveel inkomen je hebt", "fr": "Le montant de vos revenus"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "Welke ziektes je hebt",
+            "fr": "Vos problèmes de santé"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Of je ooit veroordeeld bent",
+            "fr": "Votre passé judiciaire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Hoeveel inkomen je hebt",
+            "fr": "Le montant de vos revenus"
+          }
+        }
       ],
       "answer": "c",
       "explanation": {
@@ -502,7 +990,10 @@
         "fr": "Le propriétaire peut demander votre identité, votre lieu de résidence et le montant de vos revenus. Les questions sur votre santé ou votre passé judiciaire sont interdites."
       },
       "sources": [
-        {"title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet", "url": "https://publicaties.vlaanderen.be/view-file/74813"}
+        {
+          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
+          "url": "https://publicaties.vlaanderen.be/view-file/74813"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -512,14 +1003,35 @@
       "objective": "WO1",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "woningkwaliteit en veiligheid"
+      ],
       "prompt": {
         "nl": "Wie moet rookmelders plaatsen in een huurwoning?",
         "fr": "Qui doit installer les détecteurs de fumée dans un logement loué ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "De huurder", "fr": "Le locataire"}},
-        {"id": "b", "text": {"nl": "De verhuurder", "fr": "Le propriétaire"}},
-        {"id": "c", "text": {"nl": "De brandweer", "fr": "Les pompiers"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "De huurder",
+            "fr": "Le locataire"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De verhuurder",
+            "fr": "Le propriétaire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De brandweer",
+            "fr": "Les pompiers"
+          }
+        }
       ],
       "answer": "b",
       "explanation": {
@@ -527,7 +1039,10 @@
         "fr": "Le propriétaire est obligé d'installer suffisamment de détecteurs de fumée (rookmelders) dans le logement loué. La commune peut confirmer dans une attestation de conformité (conformiteitsattest) que le logement respecte les normes."
       },
       "sources": [
-        {"title": "Vlaanderen.be: Een huis of appartement verhuren op de privémarkt", "url": "https://www.vlaanderen.be/een-huis-of-appartement-verhuren"}
+        {
+          "title": "Vlaanderen.be: Een huis of appartement verhuren op de privémarkt",
+          "url": "https://www.vlaanderen.be/een-huis-of-appartement-verhuren"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -537,14 +1052,35 @@
       "objective": "WO2",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "sorteren"
+      ],
       "prompt": {
         "nl": "Moet je in Vlaanderen je huishoudelijk afval sorteren?",
         "fr": "En Flandre, devez-vous trier vos déchets ménagers ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "Ja, sorteren is verplicht", "fr": "Oui, le tri est obligatoire"}},
-        {"id": "b", "text": {"nl": "Nee, sorteren is een vrije keuze", "fr": "Non, le tri est un libre choix"}},
-        {"id": "c", "text": {"nl": "Alleen als je in een stad woont", "fr": "Seulement si vous habitez en ville"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, sorteren is verplicht",
+            "fr": "Oui, le tri est obligatoire"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, sorteren is een vrije keuze",
+            "fr": "Non, le tri est un libre choix"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen als je in een stad woont",
+            "fr": "Seulement si vous habitez en ville"
+          }
+        }
       ],
       "answer": "a",
       "explanation": {
@@ -552,8 +1088,14 @@
         "fr": "En Flandre, le tri des déchets ménagers est obligatoire. Les règles précises peuvent varier d'une commune à l'autre."
       },
       "sources": [
-        {"title": "VVSG: sorteerboodschappen voor huishoudelijk afval", "url": "https://www.vvsg.be/Leden/Diversiteit/vluchtelingen/OVAM_afvalsortering_NL.pdf"},
-        {"title": "Vlaanderen.be: Afvalinzameling en sorteren", "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/afval/afvalinzameling-en-sorteren"}
+        {
+          "title": "VVSG: sorteerboodschappen voor huishoudelijk afval",
+          "url": "https://www.vvsg.be/Leden/Diversiteit/vluchtelingen/OVAM_afvalsortering_NL.pdf"
+        },
+        {
+          "title": "Vlaanderen.be: Afvalinzameling en sorteren",
+          "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/afval/afvalinzameling-en-sorteren"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -563,14 +1105,36 @@
       "objective": "WO2",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "pmd",
+        "gft"
+      ],
       "prompt": {
         "nl": "Wat hoort in de pmd-zak?",
         "fr": "Que met-on dans le sac PMD ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "Papier, karton en glazen flessen", "fr": "Le papier, le carton et les bouteilles en verre"}},
-        {"id": "b", "text": {"nl": "Groente-, fruit- en tuinafval", "fr": "Les déchets de légumes, de fruits et de jardin"}},
-        {"id": "c", "text": {"nl": "Plastic en metalen verpakkingen en drankkartons", "fr": "Les emballages en plastique et en métal et les cartons à boissons"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "Papier, karton en glazen flessen",
+            "fr": "Le papier, le carton et les bouteilles en verre"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Groente-, fruit- en tuinafval",
+            "fr": "Les déchets de légumes, de fruits et de jardin"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Plastic en metalen verpakkingen en drankkartons",
+            "fr": "Les emballages en plastique et en métal et les cartons à boissons"
+          }
+        }
       ],
       "answer": "c",
       "explanation": {
@@ -578,7 +1142,10 @@
         "fr": "PMD signifie plastic verpakkingen, metalen verpakkingen en drankkartons, c'est-à-dire emballages en plastique, emballages métalliques et cartons à boissons. Les déchets de légumes, de fruits et de jardin forment le gft."
       },
       "sources": [
-        {"title": "Vlaanderen.be: Afvalinzameling en sorteren", "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/afval/afvalinzameling-en-sorteren"}
+        {
+          "title": "Vlaanderen.be: Afvalinzameling en sorteren",
+          "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/afval/afvalinzameling-en-sorteren"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -588,14 +1155,36 @@
       "objective": "WO2",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "klein gevaarlijk afval",
+        "recyclagepark"
+      ],
       "prompt": {
         "nl": "Waar breng je klein gevaarlijk afval (kga), zoals motorolie of javel, naartoe?",
         "fr": "Où apportez-vous les petits déchets dangereux (kga), comme l'huile de moteur ou l'eau de Javel ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "In de restafvalzak", "fr": "Dans le sac des déchets résiduels"}},
-        {"id": "b", "text": {"nl": "In de pmd-zak", "fr": "Dans le sac PMD"}},
-        {"id": "c", "text": {"nl": "Naar het recyclagepark", "fr": "Au parc à conteneurs"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "In de restafvalzak",
+            "fr": "Dans le sac des déchets résiduels"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "In de pmd-zak",
+            "fr": "Dans le sac PMD"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Naar het recyclagepark",
+            "fr": "Au parc à conteneurs"
+          }
+        }
       ],
       "answer": "c",
       "explanation": {
@@ -603,7 +1192,10 @@
         "fr": "Les kga sont des déchets dangereux pour l'homme et l'environnement, comme les piles, l'huile de moteur ou l'eau de Javel. Vous les apportez au parc à conteneurs (recyclagepark). Les piles peuvent aussi être déposées gratuitement dans certains magasins."
       },
       "sources": [
-        {"title": "VVSG: sorteerboodschappen voor huishoudelijk afval", "url": "https://www.vvsg.be/Leden/Diversiteit/vluchtelingen/OVAM_afvalsortering_NL.pdf"}
+        {
+          "title": "VVSG: sorteerboodschappen voor huishoudelijk afval",
+          "url": "https://www.vvsg.be/Leden/Diversiteit/vluchtelingen/OVAM_afvalsortering_NL.pdf"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -613,14 +1205,35 @@
       "objective": "WO2",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "sluikstorten en sancties"
+      ],
       "prompt": {
         "nl": "Wat is sluikstorten?",
         "fr": "Que signifie « sluikstorten » ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "Afval achterlaten op een plaats waar dat niet mag", "fr": "Abandonner des déchets à un endroit où c'est interdit"}},
-        {"id": "b", "text": {"nl": "Afval naar het recyclagepark brengen", "fr": "Apporter des déchets au parc à conteneurs"}},
-        {"id": "c", "text": {"nl": "Keukenafval thuis composteren", "fr": "Composter ses déchets de cuisine à la maison"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "Afval achterlaten op een plaats waar dat niet mag",
+            "fr": "Abandonner des déchets à un endroit où c'est interdit"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Afval naar het recyclagepark brengen",
+            "fr": "Apporter des déchets au parc à conteneurs"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Keukenafval thuis composteren",
+            "fr": "Composter ses déchets de cuisine à la maison"
+          }
+        }
       ],
       "answer": "a",
       "explanation": {
@@ -628,7 +1241,10 @@
         "fr": "Le sluikstorten (dépôt clandestin), c'est abandonner des déchets là où c'est interdit. C'est défendu et vous risquez une amende."
       },
       "sources": [
-        {"title": "VVSG: sorteerboodschappen voor huishoudelijk afval", "url": "https://www.vvsg.be/Leden/Diversiteit/vluchtelingen/OVAM_afvalsortering_NL.pdf"}
+        {
+          "title": "VVSG: sorteerboodschappen voor huishoudelijk afval",
+          "url": "https://www.vvsg.be/Leden/Diversiteit/vluchtelingen/OVAM_afvalsortering_NL.pdf"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -638,14 +1254,36 @@
       "objective": "WO3",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "verhuizen en energieovername",
+        "meterstanden"
+      ],
       "prompt": {
         "nl": "Je verhuist. Welk document vul je in met de meterstanden van elektriciteit en aardgas?",
         "fr": "Vous déménagez. Quel document remplissez-vous avec les relevés des compteurs d'électricité et de gaz ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "De plaatsbeschrijving", "fr": "L'état des lieux (plaatsbeschrijving)"}},
-        {"id": "b", "text": {"nl": "Het energieovernamedocument", "fr": "Le document de reprise des énergies (energieovernamedocument)"}},
-        {"id": "c", "text": {"nl": "Het conformiteitsattest", "fr": "L'attestation de conformité (conformiteitsattest)"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "De plaatsbeschrijving",
+            "fr": "L'état des lieux (plaatsbeschrijving)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het energieovernamedocument",
+            "fr": "Le document de reprise des énergies (energieovernamedocument)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het conformiteitsattest",
+            "fr": "L'attestation de conformité (conformiteitsattest)"
+          }
+        }
       ],
       "answer": "b",
       "explanation": {
@@ -653,7 +1291,10 @@
         "fr": "Sur l'energieovernamedocument, vous notez les relevés des compteurs. Les deux parties le signent. Vous envoyez une copie à votre fournisseur d'énergie. Votre contrat d'énergie vous suit à votre nouvelle adresse."
       },
       "sources": [
-        {"title": "Vlaanderen.be: Energiecontracten en verhuis", "url": "https://www.vlaanderen.be/energiecontracten-en-verhuis"}
+        {
+          "title": "Vlaanderen.be: Energiecontracten en verhuis",
+          "url": "https://www.vlaanderen.be/energiecontracten-en-verhuis"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -663,14 +1304,36 @@
       "objective": "WO3",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "energiecontract",
+        "VREG"
+      ],
       "prompt": {
         "nl": "Met welke tool van de Vlaamse Nutsregulator vergelijk je energiecontracten?",
         "fr": "Avec quel outil du régulateur flamand (Vlaamse Nutsregulator) comparez-vous les contrats d'énergie ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "De Woningpas", "fr": "Le Woningpas"}},
-        {"id": "b", "text": {"nl": "MyMinfin", "fr": "MyMinfin"}},
-        {"id": "c", "text": {"nl": "De V-test", "fr": "Le V-test"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "De Woningpas",
+            "fr": "Le Woningpas"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "MyMinfin",
+            "fr": "MyMinfin"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De V-test",
+            "fr": "Le V-test"
+          }
+        }
       ],
       "answer": "c",
       "explanation": {
@@ -678,7 +1341,10 @@
         "fr": "Le V-test compare les contrats d'électricité et de gaz naturel. C'est le seul comparateur de prix non commercial en Flandre."
       },
       "sources": [
-        {"title": "Vlaanderen.be: V-test vergelijkt energiecontracten en -leveranciers", "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/elektriciteit-en-aardgas/energieleveranciers-en-energiecontracten/v-testr-vergelijkt-de-verschillende-energiecontracten-en-leveranciers"}
+        {
+          "title": "Vlaanderen.be: V-test vergelijkt energiecontracten en -leveranciers",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/elektriciteit-en-aardgas/energieleveranciers-en-energiecontracten/v-testr-vergelijkt-de-verschillende-energiecontracten-en-leveranciers"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
@@ -688,14 +1354,36 @@
       "objective": "WO3",
       "kind": "practical",
       "scope": "VL",
+      "topics": [
+        "leverancier wijzigen",
+        "energiecontract"
+      ],
       "prompt": {
         "nl": "Mag je van energieleverancier veranderen?",
         "fr": "Pouvez-vous changer de fournisseur d'énergie ?"
       },
       "options": [
-        {"id": "a", "text": {"nl": "Ja, dat kan altijd en het is gratis", "fr": "Oui, c'est toujours possible et c'est gratuit"}},
-        {"id": "b", "text": {"nl": "Ja, maar alleen één keer per jaar", "fr": "Oui, mais une seule fois par an"}},
-        {"id": "c", "text": {"nl": "Nee, je houdt de leverancier van de vorige bewoner", "fr": "Non, vous gardez le fournisseur de l'ancien occupant"}}
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, dat kan altijd en het is gratis",
+            "fr": "Oui, c'est toujours possible et c'est gratuit"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, maar alleen één keer per jaar",
+            "fr": "Oui, mais une seule fois par an"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Nee, je houdt de leverancier van de vorige bewoner",
+            "fr": "Non, vous gardez le fournisseur de l'ancien occupant"
+          }
+        }
       ],
       "answer": "a",
       "explanation": {
@@ -703,7 +1391,10 @@
         "fr": "Changer de fournisseur est toujours possible et gratuit. Attention, il est interdit de consommer de l'énergie sans contrat."
       },
       "sources": [
-        {"title": "Vlaanderen.be: Een energiecontract aangaan", "url": "https://www.vlaanderen.be/een-energiecontract-aangaan"}
+        {
+          "title": "Vlaanderen.be: Een energiecontract aangaan",
+          "url": "https://www.vlaanderen.be/een-energiecontract-aangaan"
+        }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified",

@@ -5,7 +5,20 @@ from __future__ import annotations
 from collections import Counter
 from typing import Any
 
+from .coverage import theme_coverage, totals
 from .validate import ValidationResult
+
+_HEADERS = [
+    "Thème",
+    "Statut",
+    "Fiches",
+    "Questions",
+    "Valeurs",
+    "Vérifiées",
+    "Relues",
+    "Brouillons",
+    "Notions",
+]
 
 
 def theme_stats(theme: dict[str, Any]) -> dict[str, Any]:
@@ -21,38 +34,39 @@ def theme_stats(theme: dict[str, Any]) -> dict[str, Any]:
 
 
 def render(result: ValidationResult) -> str:
-    """Markdown summary of the catalog: one row per theme."""
+    """Markdown summary, one row per theme. Notions = official notions that have a question."""
     if result.catalog is None:
         return "Catalogue illisible."
-    lines = [
-        "| Thème | Statut | Fiches | Questions | Valeurs | Vérifiées | Relues | Brouillons |",
-        "| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |",
-    ]
-    totals: Counter[str] = Counter()
+    lines = [_row(_HEADERS), _row(["---", "---", *["---:"] * 7])]
+    sums: Counter[str] = Counter()
     for entry in sorted(result.catalog["themes"], key=lambda item: item["order"]):
+        name = f"{entry['id']} {entry['title']['nl']}"
         theme = result.themes.get(entry["id"])
         if theme is None:
-            lines.append(
-                f"| {entry['id']} {entry['title']['nl']} | {entry['status']} | | | | | | |"
-            )
+            lines.append(_row([name, entry["status"], *[""] * 7]))
             continue
         stats = theme_stats(theme)
-        row = {
+        asked, known = totals(theme_coverage(theme))
+        counts = {
             "lessons": stats["lessons"],
             "questions": stats["questions"],
             "values": stats["values"],
             "verified": stats["status"]["verified"],
             "reviewed": stats["status"]["reviewed"],
             "draft": stats["status"]["draft"],
+            "asked": asked,
+            "known": known,
         }
-        totals.update(row)
-        lines.append(
-            f"| {entry['id']} {entry['title']['nl']} | {entry['status']} | {row['lessons']} "
-            f"| {row['questions']} | {row['values']} | {row['verified']} | {row['reviewed']} "
-            f"| {row['draft']} |"
-        )
-    lines.append(
-        f"| **Total** | | {totals['lessons']} | {totals['questions']} | {totals['values']} "
-        f"| {totals['verified']} | {totals['reviewed']} | {totals['draft']} |"
-    )
+        sums.update(counts)
+        lines.append(_row([name, entry["status"], *_cells(counts)]))
+    lines.append(_row(["**Total**", "", *_cells(sums)]))
     return "\n".join(lines)
+
+
+def _cells(counts: dict[str, int] | Counter[str]) -> list[str]:
+    keys = ["lessons", "questions", "values", "verified", "reviewed", "draft"]
+    return [*[str(counts[key]) for key in keys], f"{counts['asked']}/{counts['known']}"]
+
+
+def _row(cells: list[str]) -> str:
+    return ("| " + " | ".join(cells) + " |").replace("|  |", "| |").replace("|  |", "| |")
