@@ -57,7 +57,6 @@
         "fr": "Se former à l'âge adulte"
       },
       "topics": [
-        "soorten opleidingen",
         "centra voor volwassenenonderwijs (CVO)",
         "basiseducatie (Ligo)",
         "Syntra",
@@ -373,6 +372,89 @@
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
+    },
+    {
+      "id": "ON-L05",
+      "objective": "VO3",
+      "topics": [
+        "Syntra",
+        "opleidingen bij VDAB",
+        "opleidingscheques",
+        "leervormen",
+        "ondersteunende instanties"
+      ],
+      "title": {
+        "nl": "Blijven leren",
+        "fr": "Continuer à apprendre"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Syntra biedt praktijkgerichte opleidingen aan volwassenen.",
+            "fr": "Syntra propose aux adultes des formations axées sur la pratique."
+          },
+          "term": {
+            "nl": "de opleiding",
+            "fr": "la formation"
+          }
+        },
+        {
+          "text": {
+            "nl": "Bij de VDAB kun je je bijscholen als werkende of werkzoekende, ook met gratis online opleidingen.",
+            "fr": "Au VDAB, vous pouvez vous perfectionner comme travailleur ou demandeur d'emploi, aussi avec des formations en ligne gratuites."
+          },
+          "term": {
+            "nl": "bijscholen",
+            "fr": "se perfectionner"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een opleidingscheque betaalt een deel van je opleiding. Hij is er alleen voor werknemers.",
+            "fr": "Un chèque-formation paie une partie de votre formation. Il est réservé aux travailleurs salariés."
+          },
+          "term": {
+            "nl": "de werknemer",
+            "fr": "le travailleur salarié"
+          }
+        },
+        {
+          "text": {
+            "nl": "Met Vlaams opleidingsverlof mag je afwezig zijn op het werk voor een opleiding en behoud je je loon.",
+            "fr": "Avec le congé de formation flamand, vous pouvez vous absenter du travail pour une formation et vous gardez votre salaire."
+          },
+          "term": {
+            "nl": "het loon",
+            "fr": "le salaire"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een Leerwinkel helpt je gratis bij het kiezen van een opleiding.",
+            "fr": "Un Leerwinkel vous aide gratuitement à choisir une formation."
+          },
+          "term": {
+            "nl": "kiezen",
+            "fr": "choisir"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Levenslang leren, aan de slag als burger",
+          "url": "https://www.vlaanderen.be/levenslang-leren/ga-aan-de-slag-met-levenslang-leren/aan-de-slag-als-burger"
+        },
+        {
+          "title": "Vlaanderen.be: Opleidingscheques voor werknemers",
+          "url": "https://www.vlaanderen.be/opleidingscheques-voor-werknemers"
+        },
+        {
+          "title": "Vlaanderen.be: Vlaams opleidingsverlof",
+          "url": "https://www.vlaanderen.be/vlaams-opleidingsverlof"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
     }
   ],
   "questions": [
@@ -477,11 +559,11 @@
     },
     {
       "id": "ON-003",
-      "objective": "VO1",
+      "objective": "VO2",
       "kind": "practical",
       "scope": "VL",
       "topics": [
-        "belang van kleuteronderwijs"
+        "kleuteronderwijs"
       ],
       "prompt": {
         "nl": "Vanaf welke leeftijd kan een kind naar de kleuterklas?",
@@ -687,8 +769,8 @@
         {
           "id": "a",
           "text": {
-            "nl": "Ja, het kind moet altijd naar een erkende school gaan",
-            "fr": "Oui, l'enfant doit toujours aller dans une école reconnue par l'État"
+            "nl": "Ja, het kind moet altijd naar een erkende school",
+            "fr": "Oui, l'enfant doit toujours aller dans une école reconnue"
           }
         },
         {
@@ -701,8 +783,8 @@
         {
           "id": "c",
           "text": {
-            "nl": "Nee, vanaf 12 jaar is leren een volledig vrije keuze",
-            "fr": "Non, à partir de 12 ans, apprendre est un choix entièrement libre"
+            "nl": "Nee, vanaf 12 jaar is leren een vrije keuze",
+            "fr": "Non, à partir de 12 ans, apprendre est un choix libre"
           }
         }
       ],
@@ -805,8 +887,8 @@
         {
           "id": "c",
           "text": {
-            "nl": "Met een vaste maandelijkse bijdrage voor de leraren",
-            "fr": "Avec une contribution mensuelle fixe pour les enseignants"
+            "nl": "Met een maandelijkse bijdrage voor de leraren",
+            "fr": "Avec une contribution mensuelle pour les enseignants"
           }
         }
       ],
@@ -889,7 +971,7 @@
         {
           "id": "a",
           "text": {
-            "nl": "De prijs van een volledig schooljaar in een privéschool",
+            "nl": "De prijs van een schooljaar in een privéschool",
             "fr": "Le prix d'une année complète dans une école privée"
           }
         },
@@ -897,7 +979,7 @@
           "id": "b",
           "text": {
             "nl": "Een boete voor ouders die te laat betalen",
-            "fr": "Une amende pour les parents qui paient la facture en retard"
+            "fr": "Une amende pour les parents qui paient en retard"
           }
         },
         {
@@ -945,8 +1027,8 @@
         {
           "id": "b",
           "text": {
-            "nl": "Met een aanvraag bij de directeur",
-            "fr": "Par une demande auprès du directeur"
+            "nl": "Met een aanvraag bij de school",
+            "fr": "Par une demande à l'école"
           }
         },
         {
@@ -1099,8 +1181,8 @@
         {
           "id": "c",
           "text": {
-            "nl": "Les volgen in twee verschillende scholen tegelijkertijd",
-            "fr": "Suivre les cours dans deux écoles différentes à la fois"
+            "nl": "Les volgen in twee scholen tegelijk",
+            "fr": "Suivre les cours dans deux écoles à la fois"
           }
         }
       ],
@@ -1390,14 +1472,14 @@
           "id": "b",
           "text": {
             "nl": "Aan een universiteit of hogeschool",
-            "fr": "Dans une université ou dans une haute école"
+            "fr": "Dans une université ou une haute école"
           }
         },
         {
           "id": "c",
           "text": {
-            "nl": "Bij het centrum voor leerlingenbegeleiding",
-            "fr": "Au centre d'encadrement des élèves"
+            "nl": "Bij het CLB van een school",
+            "fr": "Au CLB d'une école"
           }
         }
       ],
@@ -1560,6 +1642,404 @@
         {
           "title": "Vlaanderen.be: Hoeveel kost een opleiding Nederlands als tweede taal (NT2)?",
           "url": "https://www.vlaanderen.be/onderwijs-en-vorming/school-en-studiekosten/hoeveel-kost-een-opleiding-nederlands-als-tweede-taal-nt2"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-025",
+      "objective": "VO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "belang van kleuteronderwijs"
+      ],
+      "prompt": {
+        "nl": "Waarom is het goed dat je kind regelmatig naar de kleuterschool gaat?",
+        "fr": "Pourquoi est-il bon que votre enfant aille régulièrement à l'école maternelle ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het mag dan een jaar vroeger naar het secundair onderwijs gaan",
+            "fr": "Il peut alors entrer un an plus tôt dans l'enseignement secondaire"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het heeft dan meer kans op slagen in de latere schooljaren",
+            "fr": "Il a alors plus de chances de réussir les années scolaires suivantes"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De ouders betalen dan nooit meer schoolkosten",
+            "fr": "Les parents ne paient alors plus jamais de frais scolaires"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Kinderen die regelmatig naar school gaan in het kleuteronderwijs, hebben meer kans op slagen in de latere schooljaren. De kleuterschool is voor 3- en 4-jarigen niet verplicht, maar wel een aanrader.",
+        "fr": "Les enfants qui vont régulièrement à l'école maternelle ont plus de chances de réussir les années scolaires suivantes. L'école maternelle n'est pas obligatoire à 3 et 4 ans, mais elle est recommandée."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wegwijs in het gewoon kleuteronderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-gewoon-kleuteronderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-026",
+      "objective": "VO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "volwassenenonderwijs"
+      ],
+      "prompt": {
+        "nl": "Welke twee soorten centra horen bij het volwassenenonderwijs?",
+        "fr": "Quels sont les deux types de centres de l'éducation des adultes (volwassenenonderwijs) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Kleuterscholen en lagere scholen",
+            "fr": "Les écoles maternelles et les écoles primaires"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Hogescholen en universiteiten",
+            "fr": "Les hautes écoles et les universités"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Centra voor basiseducatie en centra voor volwassenenonderwijs",
+            "fr": "Les centres d'éducation de base et les centres d'éducation des adultes"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Het volwassenenonderwijs heeft twee niveaus: de centra voor basiseducatie (Ligo) en de centra voor volwassenenonderwijs (CVO). Hogescholen en universiteiten horen bij het hoger onderwijs.",
+        "fr": "L'éducation des adultes compte deux niveaux : les centres d'éducation de base (Ligo) et les centres d'éducation des adultes (CVO). Les hautes écoles et les universités relèvent de l'enseignement supérieur."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wegwijs in het volwassenenonderwijs",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/wegwijs-in-de-onderwijsniveaus/wegwijs-in-het-volwassenenonderwijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-027",
+      "objective": "VO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "opleidingscheques",
+        "toelatingsvoorwaarden en kosten"
+      ],
+      "prompt": {
+        "nl": "Voor wie zijn opleidingscheques bedoeld?",
+        "fr": "À qui les chèques-formation (opleidingscheques) sont-ils destinés ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor werknemers, ook uitzendkrachten",
+            "fr": "Aux travailleurs salariés, intérimaires compris"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Voor werklozen die een uitkering krijgen",
+            "fr": "Aux chômeurs qui reçoivent une allocation"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor zelfstandigen in hoofdberoep",
+            "fr": "Aux indépendants à titre principal"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Met een opleidingscheque betaal je een deel van een opleiding die je positie op de arbeidsmarkt versterkt. De cheques zijn er alleen voor werknemers, ook uitzendkrachten. Zelfstandigen in hoofdberoep en werklozen krijgen ze niet.",
+        "fr": "Un chèque-formation paie une partie d'une formation qui renforce votre position sur le marché du travail. Il est réservé aux travailleurs salariés, intérimaires compris. Les indépendants à titre principal et les chômeurs n'y ont pas droit."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Opleidingscheques voor werknemers",
+          "url": "https://www.vlaanderen.be/opleidingscheques-voor-werknemers"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-028",
+      "objective": "VO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "levenslang leren"
+      ],
+      "prompt": {
+        "nl": "Je werkt in de privésector in Vlaanderen en wil een opleiding volgen. Wat is het Vlaams opleidingsverlof?",
+        "fr": "Vous travaillez dans le secteur privé en Flandre et voulez suivre une formation. Qu'est-ce que le congé de formation flamand (Vlaams opleidingsverlof) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een verplichte cursus Nederlands voor alle werknemers",
+            "fr": "Un cours de néerlandais obligatoire pour tous les travailleurs"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het recht om afwezig te zijn op het werk voor een opleiding, met behoud van loon",
+            "fr": "Le droit de s'absenter du travail pour une formation, avec maintien du salaire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een extra vakantieweek zonder loon in de zomer",
+            "fr": "Une semaine de vacances en plus, sans salaire, en été"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Wil je bijleren of je omscholen? Er bestaan maatregelen die je ondersteunen. Vlaams opleidingsverlof is het recht van de werknemer in de privésector in het Vlaams Gewest om afwezig te zijn op het werk voor een opleiding, met behoud van loon.",
+        "fr": "Vous voulez apprendre ou vous réorienter ? Des mesures de soutien existent. Le congé de formation flamand est le droit du travailleur du secteur privé en Région flamande de s'absenter du travail pour suivre une formation, avec maintien du salaire."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vlaams opleidingsverlof",
+          "url": "https://www.vlaanderen.be/vlaams-opleidingsverlof"
+        },
+        {
+          "title": "Vlaanderen.be: Levenslang leren, aan de slag als burger",
+          "url": "https://www.vlaanderen.be/levenslang-leren/ga-aan-de-slag-met-levenslang-leren/aan-de-slag-als-burger"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-029",
+      "objective": "VO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "Syntra"
+      ],
+      "prompt": {
+        "nl": "Welke opleidingen biedt Syntra aan?",
+        "fr": "Quelles formations Syntra propose-t-il ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Kleuteronderwijs voor kinderen vanaf 2,5 jaar",
+            "fr": "L'enseignement maternel pour les enfants dès 2 ans et demi"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen universitaire masteropleidingen aan een universiteit",
+            "fr": "Seulement des masters universitaires"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Praktijkgerichte opleidingen voor volwassenen",
+            "fr": "Des formations axées sur la pratique pour adultes"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Syntra biedt praktijkgerichte opleidingen aan volwassenen. Het Syntra-netwerk heeft campussen in Vlaanderen en Brussel.",
+        "fr": "Syntra propose aux adultes des formations axées sur la pratique. Le réseau Syntra a des campus en Flandre et à Bruxelles."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Levenslang leren, aan de slag als burger",
+          "url": "https://www.vlaanderen.be/levenslang-leren/ga-aan-de-slag-met-levenslang-leren/aan-de-slag-als-burger"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-030",
+      "objective": "VO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "opleidingen bij VDAB",
+        "leervormen"
+      ],
+      "prompt": {
+        "nl": "Je wil thuis via internet een opleiding volgen. Wat biedt de VDAB aan?",
+        "fr": "Vous voulez suivre une formation chez vous, par internet. Que propose le VDAB ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Gratis online opleidingen",
+            "fr": "Des formations en ligne gratuites"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen opleidingen in een klaslokaal",
+            "fr": "Seulement des formations en salle de classe"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen betalende cursussen voor bedrijven",
+            "fr": "Seulement des cours payants pour les entreprises"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De VDAB heeft een opleidingsaanbod voor werkenden en werkzoekenden. Je kunt er ook gratis online opleidingen volgen.",
+        "fr": "Le VDAB a une offre de formations pour les travailleurs et les demandeurs d'emploi. Vous pouvez aussi y suivre des formations en ligne gratuites."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Levenslang leren, aan de slag als burger",
+          "url": "https://www.vlaanderen.be/levenslang-leren/ga-aan-de-slag-met-levenslang-leren/aan-de-slag-als-burger"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-031",
+      "objective": "VO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "oefenkansen Nederlands"
+      ],
+      "prompt": {
+        "nl": "Bij een activiteit staat een taalicoon. Wat toont dat icoon?",
+        "fr": "Une activité affiche un pictogramme de langue (taalicoon). Que montre ce pictogramme ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Hoeveel de activiteit kost voor een volwassene",
+            "fr": "Le prix de l'activité pour un adulte"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Hoeveel Nederlands je nodig hebt om mee te doen",
+            "fr": "Le niveau de néerlandais nécessaire pour participer"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor welke leeftijd de activiteit bedoeld is",
+            "fr": "L'âge auquel l'activité s'adresse"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Er zijn vier taaliconen. Ze tonen hoeveel Nederlands je moet begrijpen of spreken om vlot mee te doen. Bij icoon 1 begrijp of spreek je nog niet veel Nederlands, bij icoon 4 begrijp je veel en spreek je het goed. Je vindt activiteiten met taaliconen op ikdoemee.be en UiTinVlaanderen.",
+        "fr": "Il existe quatre pictogrammes de langue. Ils montrent combien de néerlandais il faut comprendre ou parler pour participer facilement. Au niveau 1, vous ne comprenez ou ne parlez pas encore beaucoup le néerlandais ; au niveau 4, vous le comprenez bien et le parlez bien. Vous trouvez ces activités sur ikdoemee.be et UiTinVlaanderen."
+      },
+      "sources": [
+        {
+          "title": "Agentschap Integratie en Inburgering: Nederlands oefenen",
+          "url": "https://www.integratie-inburgering.be/nl/wat-kunnen-we-voor-jou-doen/wil-je-nederlands-leren-enof-oefenen/nederlands-oefenen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "ON-032",
+      "objective": "VO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "ondersteunende instanties"
+      ],
+      "prompt": {
+        "nl": "Je zoekt een opleiding maar weet niet welke bij je past. Wat doet een Leerwinkel?",
+        "fr": "Vous cherchez une formation mais ne savez pas laquelle vous convient. Que fait un Leerwinkel ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Schoolboeken en schriften verkopen",
+            "fr": "Il vend des livres et des cahiers scolaires"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Diploma's uit het buitenland erkennen",
+            "fr": "Il reconnaît les diplômes étrangers"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Gratis informatie en coaching geven bij het kiezen van een opleiding",
+            "fr": "Il informe et accompagne gratuitement dans le choix d'une formation"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Bij een Leerwinkel krijg je gratis informatie en coaching bij het kiezen van een opleiding, vorming of onderwijs.",
+        "fr": "Dans un Leerwinkel, vous recevez gratuitement des informations et un accompagnement pour choisir une formation ou un enseignement."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Levenslang leren, aan de slag als burger",
+          "url": "https://www.vlaanderen.be/levenslang-leren/ga-aan-de-slag-met-levenslang-leren/aan-de-slag-als-burger"
         }
       ],
       "verifiedOn": "2026-12-24",

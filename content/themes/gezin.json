@@ -812,8 +812,8 @@
         {
           "id": "a",
           "text": {
-            "nl": "Alleen in het ziekenhuis, na een opname van één dag",
-            "fr": "Seulement à l'hôpital, après une hospitalisation d'une journée complète"
+            "nl": "Alleen in het ziekenhuis, na een opname",
+            "fr": "Seulement à l'hôpital, après une hospitalisation"
           }
         },
         {
@@ -916,8 +916,8 @@
         {
           "id": "a",
           "text": {
-            "nl": "De Vlaamse Dienst voor Arbeidsbemiddeling en Beroepsopleiding",
-            "fr": "Le service flamand de l'emploi et de la formation professionnelle (VDAB)"
+            "nl": "De Vlaamse dienst voor arbeidsbemiddeling (VDAB)",
+            "fr": "Le service flamand de l'emploi (VDAB)"
           }
         },
         {
@@ -965,8 +965,8 @@
         {
           "id": "a",
           "text": {
-            "nl": "Nee, de wet beschermt alleen vrouwen die zwanger zijn of pas bevallen",
-            "fr": "Non, la loi protège seulement les femmes enceintes ou qui viennent d'accoucher"
+            "nl": "Nee, de wet beschermt alleen zwangere vrouwen",
+            "fr": "Non, la loi protège seulement les femmes enceintes"
           }
         },
         {
@@ -1068,8 +1068,8 @@
         {
           "id": "a",
           "text": {
-            "nl": "Recht op een eigen inkomen vanaf de leeftijd van twaalf jaar",
-            "fr": "Le droit à un revenu propre à partir de l'âge de douze ans, payé par l'État"
+            "nl": "Recht op een eigen inkomen vanaf twaalf jaar",
+            "fr": "Le droit à un revenu propre à partir de douze ans"
           }
         },
         {
@@ -1271,8 +1271,8 @@
         {
           "id": "a",
           "text": {
-            "nl": "Bij de gemeente waar je woont, binnen het eerste jaar na de geboorte",
-            "fr": "À la commune où vous habitez, dans l'année qui suit la naissance"
+            "nl": "Bij de gemeente waar je woont, binnen het jaar",
+            "fr": "À la commune où vous habitez, dans l'année"
           }
         },
         {
@@ -1332,8 +1332,8 @@
         {
           "id": "b",
           "text": {
-            "nl": "Hij stuurt een brief naar het ziekenfonds van de moeder",
-            "fr": "Il envoie une lettre recommandée à la mutualité de la mère"
+            "nl": "Hij stuurt een brief naar het ziekenfonds",
+            "fr": "Il envoie une lettre à la mutualité"
           }
         },
         {
@@ -1485,15 +1485,15 @@
         {
           "id": "b",
           "text": {
-            "nl": "Voor elk gezin dezelfde vaste prijs per dag",
-            "fr": "Le même prix fixe par jour pour chaque famille"
+            "nl": "Voor elk gezin dezelfde prijs",
+            "fr": "Le même prix pour chaque famille"
           }
         },
         {
           "id": "c",
           "text": {
             "nl": "Niets, de opvang is altijd gratis",
-            "fr": "Rien, l'accueil est toujours gratuit"
+            "fr": "Rien, l'accueil est gratuit"
           }
         }
       ],
@@ -1635,8 +1635,8 @@
         {
           "id": "b",
           "text": {
-            "nl": "Voor ouders die een plaats in de kinderopvang of een school zoeken",
-            "fr": "Aux parents qui cherchent une place en crèche ou dans une école"
+            "nl": "Voor ouders die een plaats in de kinderopvang zoeken",
+            "fr": "Aux parents qui cherchent une place en crèche"
           }
         },
         {
