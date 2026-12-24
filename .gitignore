@@ -1,0 +1,22 @@
+# Packs générés (python -m mo_content build)
+/build/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Android (lot 1)
+.gradle/
+/local.properties
+*.iml
+/.idea/
+/captures/
+*.keystore
+*.jks
+
+# Systèmes
+.DS_Store
+Thumbs.db

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Momo-ELb/mo-trainer/content/schema/manifest.schema.json",
+  "title": "MO Trainer : manifeste des packs",
+  "description": "Fichier généré par tools/mo_content (build). L'app le lit en premier : version du contenu, packs disponibles avec leur empreinte, liste des thèmes prévus.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "contentVersion", "packs", "catalog"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "contentVersion": {"type": "integer", "minimum": 1},
+    "packs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["language", "file", "sha256", "bytes", "themes", "lessons", "questions"],
+        "properties": {
+          "language": {"enum": ["nl", "fr", "en", "ar", "tr"]},
+          "file": {"type": "string", "pattern": "^[a-z]{2}\\.json$"},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "bytes": {"type": "integer", "minimum": 1},
+          "themes": {"type": "integer", "minimum": 0},
+          "lessons": {"type": "integer", "minimum": 0},
+          "questions": {"type": "integer", "minimum": 0}
+        }
+      }
+    },
+    "catalog": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "slug", "order", "available", "title"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Z]{2}$"},
+          "slug": {"type": "string"},
+          "order": {"type": "integer", "minimum": 1},
+          "available": {"type": "boolean"},
+          "title": {
+            "type": "object",
+            "additionalProperties": {"type": "string", "minLength": 1}
+          }
+        }
+      }
+    }
+  }
+}

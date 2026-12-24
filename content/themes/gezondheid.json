@@ -1,0 +1,740 @@
+{
+  "$schema": "../schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "GH",
+  "slug": "gezondheid",
+  "title": {"nl": "Gezondheid", "fr": "Santé"},
+  "summary": {
+    "nl": "Ziekteverzekering, naar de dokter, preventie en je rechten als patiënt.",
+    "fr": "Assurance maladie, médecin, prévention et droits du patient."
+  },
+  "objectives": [
+    {"id": "GH1", "title": {"nl": "Het gezondheidssysteem", "fr": "Le système de santé"}},
+    {"id": "GH2", "title": {"nl": "Preventieve gezondheidszorg", "fr": "La prévention"}},
+    {"id": "GH3", "title": {"nl": "Het gezondheidssysteem gebruiken", "fr": "Utiliser le système de santé"}},
+    {"id": "GH4", "title": {"nl": "Lichamelijke integriteit", "fr": "L'intégrité physique"}}
+  ],
+  "lessons": [
+    {
+      "id": "GH-L01",
+      "objective": "GH1",
+      "title": {"nl": "Ziekteverzekering en terugbetaling", "fr": "Assurance maladie et remboursement"},
+      "points": [
+        {
+          "text": {
+            "nl": "De ziekteverzekering is verplicht. Je sluit aan bij een ziekenfonds of bij de Hulpkas (HZIV).",
+            "fr": "L'assurance maladie est obligatoire. Vous vous affiliez à une mutualité ou à la CAAMI (HZIV)."
+          },
+          "term": {"nl": "het ziekenfonds", "fr": "la mutualité"}
+        },
+        {
+          "text": {
+            "nl": "Het remgeld is het deel van de kosten dat je zelf betaalt.",
+            "fr": "Le ticket modérateur est la part des frais que vous payez vous-même."
+          },
+          "term": {"nl": "het remgeld", "fr": "le ticket modérateur"}
+        },
+        {
+          "text": {
+            "nl": "Met de derdebetalersregeling betaal je alleen je eigen deel. Het ziekenfonds betaalt de rest rechtstreeks.",
+            "fr": "Avec le tiers payant, vous ne payez que votre part. La mutualité paie le reste directement."
+          },
+          "term": {"nl": "de derdebetalersregeling", "fr": "le tiers payant"}
+        },
+        {
+          "text": {
+            "nl": "Met de verhoogde tegemoetkoming betalen mensen met een laag inkomen minder.",
+            "fr": "Avec l'intervention majorée, les personnes à faibles revenus paient moins."
+          },
+          "term": {"nl": "de verhoogde tegemoetkoming", "fr": "l'intervention majorée"}
+        },
+        {
+          "text": {
+            "nl": "Met een globaal medisch dossier (GMD) bij je vaste huisarts betaal je minder voor een raadpleging.",
+            "fr": "Avec un dossier médical global (DMG) chez votre médecin généraliste attitré, vous payez moins pour une consultation."
+          },
+          "term": {"nl": "het globaal medisch dossier", "fr": "le dossier médical global"}
+        }
+      ],
+      "sources": [
+        {"title": "Socialsecurity.be: Aansluiten bij een ziekenfonds", "url": "https://www.socialsecurity.be/citizen/nl/gezondheid/aansluiten-bij-een-ziekenfonds"},
+        {"title": "Socialsecurity.be: Terugbetaling van medische kosten", "url": "https://www.socialsecurity.be/citizen/nl/gezondheid/terugbetaling-van-medische-kosten"},
+        {"title": "RIZIV: Derdebetalersregeling", "url": "https://www.inami.fgov.be/nl/thema-s/verzorging-kosten-en-terugbetaling/financiele-toegankelijkheid/derdebetalersregeling"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-L02",
+      "objective": "GH1",
+      "title": {"nl": "Naar de dokter en de apotheker", "fr": "Chez le médecin et le pharmacien"},
+      "points": [
+        {
+          "text": {
+            "nl": "Buiten de uren van je huisarts ga je naar de huisarts van wacht. In veel gemeenten bel je 1733.",
+            "fr": "En dehors des heures de votre médecin, vous allez chez le médecin de garde. Dans beaucoup de communes, vous appelez le 1733."
+          },
+          "term": {"nl": "de huisarts van wacht", "fr": "le médecin de garde"}
+        },
+        {
+          "text": {
+            "nl": "Bij de apotheker betaal je voor een terugbetaald geneesmiddel alleen je persoonlijk aandeel.",
+            "fr": "Chez le pharmacien, vous ne payez que votre part personnelle pour un médicament remboursé."
+          },
+          "term": {"nl": "de apotheker", "fr": "le pharmacien"}
+        },
+        {
+          "text": {
+            "nl": "Kind en Gezin vaccineert kinderen gratis tot ze 3 jaar zijn.",
+            "fr": "Kind en Gezin vaccine gratuitement les enfants jusqu'à 3 ans."
+          },
+          "term": {"nl": "het consultatiebureau", "fr": "le bureau de consultation"}
+        }
+      ],
+      "sources": [
+        {"title": "Healthy Belgium: The number 1733", "url": "https://healthybelgium.be/en/key-data-in-healthcare/emergency-medical-and-psychosocial-assistance/organisation/the-number-1733"},
+        {"title": "Socialsecurity.be: Terugbetaling van medische kosten", "url": "https://www.socialsecurity.be/citizen/nl/gezondheid/terugbetaling-van-medische-kosten"},
+        {"title": "Vlaanderen.be: Basisvaccinaties voor kinderen en jongeren", "url": "https://www.vlaanderen.be/basisvaccinaties-voor-kinderen-en-jongeren"},
+        {"title": "Vlaamse overheid: folder over het basisvaccinatieschema", "url": "https://publicaties.vlaanderen.be/view-file/86371"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-L03",
+      "objective": "GH2",
+      "title": {"nl": "Ziektes voorkomen", "fr": "Prévenir les maladies"},
+      "points": [
+        {
+          "text": {
+            "nl": "Alleen de vaccinatie tegen polio is wettelijk verplicht. De ouders bezorgen het bewijs aan de gemeente.",
+            "fr": "Seule la vaccination contre la polio est obligatoire. Les parents remettent la preuve à la commune."
+          },
+          "term": {"nl": "de vaccinatie", "fr": "la vaccination"}
+        },
+        {
+          "text": {
+            "nl": "De vaccins van het basisvaccinatieschema zijn meestal gratis.",
+            "fr": "Les vaccins du schéma de vaccination de base sont le plus souvent gratuits."
+          },
+          "term": {"nl": "het basisvaccinatieschema", "fr": "le schéma de vaccination de base"}
+        },
+        {
+          "text": {
+            "nl": "De Vlaamse overheid organiseert drie bevolkingsonderzoeken naar kanker, voor borst, baarmoederhals en dikke darm.",
+            "fr": "Les autorités flamandes organisent trois dépistages du cancer, pour le sein, le col de l'utérus et le côlon."
+          },
+          "term": {"nl": "het bevolkingsonderzoek", "fr": "le dépistage"}
+        },
+        {
+          "text": {
+            "nl": "Voor dikkedarmkanker krijg je tussen 50 en 74 jaar een gratis thuistest.",
+            "fr": "Pour le cancer du côlon, vous recevez entre 50 et 74 ans un test gratuit à faire à la maison."
+          },
+          "term": {"nl": "de thuistest", "fr": "le test à domicile"}
+        }
+      ],
+      "sources": [
+        {"title": "Vlaanderen.be: Basisvaccinaties voor kinderen en jongeren", "url": "https://www.vlaanderen.be/basisvaccinaties-voor-kinderen-en-jongeren"},
+        {"title": "Vlaanderen.be: Registratie poliovaccinatie", "url": "https://www.vlaanderen.be/registratie-poliovaccinatie"},
+        {"title": "Vlaanderen.be: Bevolkingsonderzoeken", "url": "https://www.vlaanderen.be/intern/welzijn-en-gezondheid/fit-en-gezond-aan-het-werk/bevolkingsonderzoeken"},
+        {"title": "Vlaanderen.be: Bevolkingsonderzoek Dikkedarmkanker", "url": "https://www.vlaanderen.be/bevolkingsonderzoek-dikkedarmkanker"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-L04",
+      "objective": "GH3",
+      "title": {"nl": "Je rechten als patiënt", "fr": "Vos droits de patient"},
+      "points": [
+        {
+          "text": {
+            "nl": "Je kiest vrij je arts en je mag van arts veranderen.",
+            "fr": "Vous choisissez librement votre médecin et vous pouvez en changer."
+          },
+          "term": {"nl": "de vrije keuze", "fr": "le libre choix"}
+        },
+        {
+          "text": {
+            "nl": "Je hebt recht op alle informatie over je gezondheid, de behandelingen, de risico's en de kostprijs.",
+            "fr": "Vous avez droit à toutes les informations sur votre santé, les traitements, les risques et le coût."
+          },
+          "term": {"nl": "het recht op informatie", "fr": "le droit à l'information"}
+        },
+        {
+          "text": {
+            "nl": "Voor een onderzoek of behandeling is jouw toestemming nodig. Je mag weigeren.",
+            "fr": "Votre consentement est nécessaire pour un examen ou un traitement. Vous pouvez refuser."
+          },
+          "term": {"nl": "de toestemming", "fr": "le consentement"}
+        },
+        {
+          "text": {
+            "nl": "Je mag je patiëntendossier inkijken.",
+            "fr": "Vous pouvez consulter votre dossier de patient."
+          },
+          "term": {"nl": "het patiëntendossier", "fr": "le dossier de patient"}
+        }
+      ],
+      "sources": [
+        {"title": "Vlaanderen.be: Uw rechten als patiënt", "url": "https://www.vlaanderen.be/uw-rechten-als-patient"},
+        {"title": "Belgisch Staatsblad: wet van 22 augustus 2002 betreffende de rechten van de patiënt", "url": "https://www.ejustice.just.fgov.be/img_l/pdf/2002/08/22/2002022737_N.pdf"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-L05",
+      "objective": "GH4",
+      "title": {"nl": "Lichamelijke integriteit", "fr": "L'intégrité physique"},
+      "points": [
+        {
+          "text": {
+            "nl": "Vrouwelijke genitale verminking is verboden en strafbaar, ook als ze in het buitenland gebeurt.",
+            "fr": "Les mutilations génitales féminines sont interdites et punies, même si elles ont lieu à l'étranger."
+          },
+          "term": {"nl": "de genitale verminking", "fr": "la mutilation génitale"}
+        },
+        {
+          "text": {
+            "nl": "Na je overlijden ben je automatisch een mogelijke orgaandonor, tenzij je dat hebt geweigerd.",
+            "fr": "Après votre décès, vous êtes automatiquement un donneur d'organes potentiel, sauf si vous l'avez refusé."
+          },
+          "term": {"nl": "de orgaandonatie", "fr": "le don d'organes"}
+        },
+        {
+          "text": {
+            "nl": "Met vragen over geweld, misbruik of kindermishandeling bel je gratis en anoniem naar 1712.",
+            "fr": "Pour des questions sur la violence, les abus ou la maltraitance d'enfants, vous appelez gratuitement et anonymement le 1712."
+          },
+          "term": {"nl": "de hulplijn", "fr": "la ligne d'aide"}
+        }
+      ],
+      "sources": [
+        {"title": "Instituut voor de gelijkheid van vrouwen en mannen: studie vrouwelijke genitale verminking (2022)", "url": "https://igvm-iefh.belgium.be/sites/default/files/20220624_fgm_prevalencestudy_short_nl.pdf"},
+        {"title": "Vlaanderen.be: Orgaandonatie na overlijden", "url": "https://www.vlaanderen.be/orgaandonatie"},
+        {"title": "Vlaanderen.be: Hulplijn geweld, misbruik en kindermishandeling 1712", "url": "https://www.vlaanderen.be/hulplijn-geweld-misbruik-en-kindermishandeling-1712"},
+        {"title": "Opgroeien: paspoort Stop VGV van INTACT en GAMS België", "url": "https://www.opgroeien.be/sites/default/files/tool-documents/intact_passeport_nl.pdf"},
+        {"title": "Hulplijn 1712: folder", "url": "https://www.1712.be/sites/default/files/2022-06/1712folderfinal.pdf"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ],
+  "questions": [
+    {
+      "id": "GH-001",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Moet je in België een ziekteverzekering hebben?",
+        "fr": "Devez-vous avoir une assurance maladie en Belgique ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Ja, je sluit aan bij een ziekenfonds of bij de Hulpkas (HZIV)", "fr": "Oui, vous vous affiliez à une mutualité ou à la CAAMI (HZIV)"}},
+        {"id": "b", "text": {"nl": "Nee, een ziekteverzekering is een vrije keuze voor iedereen", "fr": "Non, l'assurance maladie est un libre choix pour tout le monde"}},
+        {"id": "c", "text": {"nl": "Nee, alleen mensen met een vast contract moeten dat doen", "fr": "Non, seules les personnes avec un contrat fixe doivent le faire"}}
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "In België is de verzekering tegen ziekte en invaliditeit verplicht. Je sluit aan bij een ziekenfonds (mutualiteit) naar keuze of bij de Hulpkas voor Ziekte- en Invaliditeitsverzekering (HZIV).",
+        "fr": "En Belgique, l'assurance maladie-invalidité est obligatoire. Vous vous affiliez à la mutualité (ziekenfonds) de votre choix ou à la Caisse auxiliaire d'assurance maladie-invalidité (CAAMI, en néerlandais HZIV)."
+      },
+      "sources": [
+        {"title": "Socialsecurity.be: Aansluiten bij een ziekenfonds", "url": "https://www.socialsecurity.be/citizen/nl/gezondheid/aansluiten-bij-een-ziekenfonds"},
+        {"title": "RIZIV: Aansluiten bij een ziekenfonds", "url": "https://www.inami.fgov.be/nl/thema-s/verzorging-kosten-en-terugbetaling/verzekerbaarheid/aansluiten-bij-een-ziekenfonds"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-002",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Je wil geen lidgeld betalen aan een ziekenfonds. Waar kun je aansluiten voor de verplichte verzekering?",
+        "fr": "Vous ne voulez pas payer de cotisation à une mutualité. Où pouvez-vous vous affilier pour l'assurance obligatoire ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Bij het OCMW van je gemeente", "fr": "Au CPAS (OCMW) de votre commune"}},
+        {"id": "b", "text": {"nl": "Bij de Hulpkas (HZIV)", "fr": "À la CAAMI (HZIV)"}},
+        {"id": "c", "text": {"nl": "Bij de VDAB", "fr": "Au VDAB"}}
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "De Hulpkas voor Ziekte- en Invaliditeitsverzekering (HZIV) is een openbare instelling die voor de verplichte verzekering hetzelfde doet als een ziekenfonds. Je betaalt er geen lidgeld, maar je krijgt ook geen aanvullende verzekering.",
+        "fr": "La Caisse auxiliaire d'assurance maladie-invalidité (CAAMI, en néerlandais HZIV) est une institution publique qui remplit, pour l'assurance obligatoire, la même fonction qu'une mutualité. Vous n'y payez pas de cotisation, mais vous n'avez pas d'assurance complémentaire."
+      },
+      "sources": [
+        {"title": "Socialsecurity.be: Aansluiten bij een ziekenfonds", "url": "https://www.socialsecurity.be/citizen/nl/gezondheid/aansluiten-bij-een-ziekenfonds"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-003",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Wat is het remgeld?",
+        "fr": "Qu'est-ce que le ticket modérateur (remgeld) ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Het bedrag dat het ziekenfonds aan de arts betaalt", "fr": "Le montant que la mutualité paie au médecin"}},
+        {"id": "b", "text": {"nl": "Een boete als je te laat bij de dokter komt", "fr": "Une amende si vous arrivez en retard chez le médecin"}},
+        {"id": "c", "text": {"nl": "Het deel van de medische kosten dat je zelf betaalt", "fr": "La part des frais médicaux que vous payez vous-même"}}
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Het ziekenfonds betaalt vaak maar een deel van de kosten terug. Het deel dat je zelf betaalt, heet het persoonlijk aandeel of remgeld.",
+        "fr": "La mutualité ne rembourse souvent qu'une partie des frais. La part que vous payez vous-même s'appelle la quote-part personnelle ou ticket modérateur (remgeld)."
+      },
+      "sources": [
+        {"title": "Socialsecurity.be: Terugbetaling van medische kosten", "url": "https://www.socialsecurity.be/citizen/nl/gezondheid/terugbetaling-van-medische-kosten"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-004",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Wat betekent de derdebetalersregeling?",
+        "fr": "Que signifie le tiers payant (derdebetalersregeling) ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Je betaalt alleen je eigen deel, het ziekenfonds betaalt de rest aan de zorgverlener", "fr": "Vous ne payez que votre part, la mutualité paie le reste au prestataire de soins"}},
+        {"id": "b", "text": {"nl": "Een familielid betaalt de volledige rekening van de dokter in jouw plaats", "fr": "Un membre de votre famille paie toute la note du médecin à votre place"}},
+        {"id": "c", "text": {"nl": "Je betaalt alles zelf en je vraagt later niets terug aan het ziekenfonds", "fr": "Vous payez tout vous-même et vous ne demandez rien à la mutualité ensuite"}}
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Met de derdebetalersregeling betaal je alleen het remgeld. Het ziekenfonds vergoedt de zorgverlener rechtstreeks. Een huisarts moet de regeling toepassen bij een raadpleging als je de verhoogde tegemoetkoming hebt.",
+        "fr": "Avec le tiers payant, vous ne payez que le ticket modérateur. La mutualité paie directement le prestataire de soins. Un médecin généraliste doit appliquer ce système en consultation si vous avez l'intervention majorée."
+      },
+      "sources": [
+        {"title": "RIZIV: Derdebetalersregeling", "url": "https://www.inami.fgov.be/nl/thema-s/verzorging-kosten-en-terugbetaling/financiele-toegankelijkheid/derdebetalersregeling"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-005",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Voor wie is de verhoogde tegemoetkoming bedoeld?",
+        "fr": "À qui s'adresse l'intervention majorée (verhoogde tegemoetkoming) ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Voor mensen met een hoog inkomen", "fr": "Aux personnes qui ont des revenus élevés"}},
+        {"id": "b", "text": {"nl": "Voor mensen met een laag inkomen", "fr": "Aux personnes qui ont de faibles revenus"}},
+        {"id": "c", "text": {"nl": "Alleen voor mensen ouder dan 65 jaar", "fr": "Uniquement aux personnes de plus de 65 ans"}}
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Met de verhoogde tegemoetkoming krijgen mensen met een lager inkomen een hogere vergoeding, zodat hun persoonlijk aandeel kleiner is. Ze geeft ook toegang tot andere voordelen, zoals sociale tarieven.",
+        "fr": "Avec l'intervention majorée, les personnes à faibles revenus sont mieux remboursées, si bien que leur part personnelle est plus petite. Elle donne aussi accès à d'autres avantages, comme des tarifs sociaux."
+      },
+      "sources": [
+        {"title": "RIZIV: nieuwsbericht over de verhoogde tegemoetkoming (28/09/2023)", "url": "https://www.inami.fgov.be/nl/nieuws/het-riziv-vergoedt-doktersbezoek-volledig-voor-financieel-kwetsbare-kinderen-en-jongeren"},
+        {"title": "Socialsecurity.be: Terugbetaling van medische kosten", "url": "https://www.socialsecurity.be/citizen/nl/gezondheid/terugbetaling-van-medische-kosten"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-006",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Wat is een voordeel van een globaal medisch dossier (GMD) bij je huisarts?",
+        "fr": "Quel est un avantage du dossier médical global (DMG, en néerlandais GMD) chez votre médecin généraliste ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Je mag zonder afspraak naar elke specialist", "fr": "Vous pouvez aller sans rendez-vous chez tous les spécialistes"}},
+        {"id": "b", "text": {"nl": "Je betaalt minder voor een raadpleging bij je huisarts", "fr": "Vous payez moins pour une consultation chez votre généraliste"}},
+        {"id": "c", "text": {"nl": "Je hebt geen ziekenfonds meer nodig", "fr": "Vous n'avez plus besoin d'une mutualité"}}
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "In het GMD bewaart je vaste huisarts je medische gegevens. Zo kan hij je beter opvolgen en makkelijker overleggen met andere artsen. Je raadplegingen bij je huisarts worden goedkoper. Een GMD is niet verplicht.",
+        "fr": "Dans le DMG, votre médecin généraliste attitré rassemble vos données médicales. Il peut ainsi mieux vous suivre et se concerter plus facilement avec d'autres médecins. Vos consultations chez lui coûtent moins cher. Le DMG n'est pas obligatoire."
+      },
+      "sources": [
+        {"title": "Socialsecurity.be: Terugbetaling van medische kosten", "url": "https://www.socialsecurity.be/citizen/nl/gezondheid/terugbetaling-van-medische-kosten"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-007",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Het is zaterdagavond. Je bent ziek, maar je leven is niet in gevaar. Je huisarts is gesloten. Wie contacteer je?",
+        "fr": "C'est samedi soir. Vous êtes malade, mais votre vie n'est pas en danger. Votre médecin généraliste est fermé. Qui contactez-vous ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "De huisarts van wacht", "fr": "Le médecin généraliste de garde"}},
+        {"id": "b", "text": {"nl": "Het ziekenfonds", "fr": "La mutualité"}},
+        {"id": "c", "text": {"nl": "De gemeente", "fr": "La commune"}}
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Buiten de uren van je huisarts ga je naar de huisarts van wacht. In veel gemeenten bereik je die via het nummer 1733. Elders bel je een lokaal wachtnummer.",
+        "fr": "En dehors des heures de votre médecin, vous vous adressez au médecin généraliste de garde (huisarts van wacht). Dans beaucoup de communes, vous le joignez au numéro 1733. Ailleurs, vous appelez un numéro de garde local."
+      },
+      "sources": [
+        {"title": "Healthy Belgium: The number 1733", "url": "https://healthybelgium.be/en/key-data-in-healthcare/emergency-medical-and-psychosocial-assistance/organisation/the-number-1733"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "La source donne la couverture au 01/06/2021 (503 communes). À revérifier à chaque livraison."
+    },
+    {
+      "id": "GH-008",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "VL",
+      "prompt": {
+        "nl": "Waar kun je je baby gratis laten vaccineren?",
+        "fr": "Où pouvez-vous faire vacciner votre bébé gratuitement ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Bij de apotheker", "fr": "Chez le pharmacien"}},
+        {"id": "b", "text": {"nl": "Op het gemeentehuis", "fr": "À la maison communale"}},
+        {"id": "c", "text": {"nl": "Bij Kind en Gezin", "fr": "Chez Kind en Gezin"}}
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Tot je kind 3 jaar is, kan het gratis gevaccineerd worden door Kind en Gezin. Bij de huisarts of kinderarts is het vaccin ook gratis, maar je betaalt de raadpleging. Schoolkinderen kunnen gratis terecht bij het CLB.",
+        "fr": "Jusqu'aux 3 ans de l'enfant, Kind en Gezin vaccine gratuitement. Chez le médecin généraliste ou le pédiatre, le vaccin est gratuit aussi, mais vous payez la consultation. Les enfants scolarisés peuvent être vaccinés gratuitement par le CLB."
+      },
+      "sources": [
+        {"title": "Vlaanderen.be: Basisvaccinaties voor kinderen en jongeren", "url": "https://www.vlaanderen.be/basisvaccinaties-voor-kinderen-en-jongeren"},
+        {"title": "Vlaamse overheid: folder over het basisvaccinatieschema", "url": "https://publicaties.vlaanderen.be/view-file/86371"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-009",
+      "objective": "GH1",
+      "kind": "practical",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Je koopt bij de apotheker een terugbetaald geneesmiddel op voorschrift. Wat betaal je?",
+        "fr": "Vous achetez chez le pharmacien un médicament remboursé, sur prescription. Que payez-vous ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "De volledige prijs, en je krijgt later alles terug", "fr": "Le prix complet, et tout vous est remboursé plus tard"}},
+        {"id": "b", "text": {"nl": "Alleen je persoonlijk aandeel", "fr": "Seulement votre part personnelle"}},
+        {"id": "c", "text": {"nl": "Niets, want geneesmiddelen zijn altijd gratis", "fr": "Rien, car les médicaments sont toujours gratuits"}}
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Je betaalt alleen je persoonlijk aandeel (het remgeld). Het ziekenfonds betaalt de rest rechtstreeks aan de apotheker. Heb je de verhoogde tegemoetkoming, dan is je persoonlijk aandeel kleiner.",
+        "fr": "Vous ne payez que votre part personnelle (le ticket modérateur). La mutualité paie le reste directement au pharmacien. Si vous avez l'intervention majorée, votre part personnelle est plus petite."
+      },
+      "sources": [
+        {"title": "Socialsecurity.be: Terugbetaling van medische kosten", "url": "https://www.socialsecurity.be/citizen/nl/gezondheid/terugbetaling-van-medische-kosten"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-010",
+      "objective": "GH2",
+      "kind": "practical",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Welke vaccinatie is in België wettelijk verplicht voor kinderen?",
+        "fr": "Quelle vaccination est légalement obligatoire pour les enfants en Belgique ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "De vaccinatie tegen griep", "fr": "La vaccination contre la grippe"}},
+        {"id": "b", "text": {"nl": "De vaccinatie tegen polio", "fr": "La vaccination contre la polio"}},
+        {"id": "c", "text": {"nl": "De vaccinatie tegen mazelen", "fr": "La vaccination contre la rougeole"}}
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Alleen de vaccinatie tegen polio (kinderverlamming) is wettelijk verplicht. De andere vaccins van het basisvaccinatieschema zijn aanbevolen en meestal gratis.",
+        "fr": "Seule la vaccination contre la polio (poliomyélite) est obligatoire. Les autres vaccins du schéma de base (basisvaccinatieschema) sont recommandés et le plus souvent gratuits."
+      },
+      "sources": [
+        {"title": "Vlaanderen.be: Basisvaccinaties voor kinderen en jongeren", "url": "https://www.vlaanderen.be/basisvaccinaties-voor-kinderen-en-jongeren"},
+        {"title": "Vlaanderen.be: Registratie poliovaccinatie", "url": "https://www.vlaanderen.be/registratie-poliovaccinatie"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-011",
+      "objective": "GH2",
+      "kind": "practical",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Je kind is volledig gevaccineerd tegen polio. Aan wie bezorg je het bewijs?",
+        "fr": "Votre enfant est complètement vacciné contre la polio. À qui remettez-vous la preuve ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Aan de gemeente", "fr": "À la commune"}},
+        {"id": "b", "text": {"nl": "Aan het ziekenfonds", "fr": "À la mutualité"}},
+        {"id": "c", "text": {"nl": "Aan de school", "fr": "À l'école"}}
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Ouders bezorgen het bewijs van de volledige poliovaccinatie aan de gemeente, ten laatste wanneer hun kind 18 maanden wordt.",
+        "fr": "Les parents remettent la preuve de la vaccination complète contre la polio à la commune, au plus tard quand l'enfant atteint 18 mois."
+      },
+      "sources": [
+        {"title": "Vlaanderen.be: Registratie poliovaccinatie", "url": "https://www.vlaanderen.be/registratie-poliovaccinatie"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-012",
+      "objective": "GH2",
+      "kind": "practical",
+      "scope": "VL",
+      "prompt": {
+        "nl": "Voor welke kankers organiseert de Vlaamse overheid een bevolkingsonderzoek?",
+        "fr": "Pour quels cancers les autorités flamandes organisent-elles un dépistage (bevolkingsonderzoek) ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Longkanker, huidkanker en leverkanker", "fr": "Le cancer du poumon, de la peau et du foie"}},
+        {"id": "b", "text": {"nl": "Alleen borstkanker", "fr": "Uniquement le cancer du sein"}},
+        {"id": "c", "text": {"nl": "Borstkanker, baarmoederhalskanker en dikkedarmkanker", "fr": "Le cancer du sein, du col de l'utérus et du côlon"}}
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Er zijn drie bevolkingsonderzoeken. Borstkanker is voor vrouwen van 50 tot en met 69 jaar, baarmoederhalskanker voor vrouwen van 25 tot en met 64 jaar en dikkedarmkanker voor mannen en vrouwen van 50 tot en met 74 jaar. Je krijgt een uitnodiging.",
+        "fr": "Il existe trois dépistages. Celui du cancer du sein concerne les femmes de 50 à 69 ans, celui du col de l'utérus les femmes de 25 à 64 ans et celui du côlon les hommes et les femmes de 50 à 74 ans. Vous recevez une invitation."
+      },
+      "sources": [
+        {"title": "Vlaanderen.be: Bevolkingsonderzoeken", "url": "https://www.vlaanderen.be/intern/welzijn-en-gezondheid/fit-en-gezond-aan-het-werk/bevolkingsonderzoeken"},
+        {"title": "Vlaanderen.be: Bevolkingsonderzoek Baarmoederhalskanker", "url": "https://www.vlaanderen.be/bevolkingsonderzoek-baarmoederhalskanker"},
+        {"title": "Vlaanderen.be: Bevolkingsonderzoek Dikkedarmkanker", "url": "https://www.vlaanderen.be/bevolkingsonderzoek-dikkedarmkanker"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-013",
+      "objective": "GH2",
+      "kind": "practical",
+      "scope": "VL",
+      "prompt": {
+        "nl": "Hoe verloopt het Bevolkingsonderzoek Dikkedarmkanker?",
+        "fr": "Comment se déroule le dépistage du cancer du côlon (Bevolkingsonderzoek Dikkedarmkanker) ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Met een gratis test die je thuis doet", "fr": "Avec un test gratuit à faire à la maison"}},
+        {"id": "b", "text": {"nl": "Met een operatie in het ziekenhuis", "fr": "Avec une opération à l'hôpital"}},
+        {"id": "c", "text": {"nl": "Met een bloedafname bij de apotheker", "fr": "Avec une prise de sang chez le pharmacien"}}
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Mannen en vrouwen van 50 tot en met 74 jaar krijgen een thuistest. Het bevolkingsonderzoek zelf is gratis.",
+        "fr": "Les hommes et les femmes de 50 à 74 ans reçoivent un test à faire à domicile (thuistest). Le dépistage lui-même est gratuit."
+      },
+      "sources": [
+        {"title": "Vlaanderen.be: Bevolkingsonderzoek Dikkedarmkanker", "url": "https://www.vlaanderen.be/bevolkingsonderzoek-dikkedarmkanker"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-014",
+      "objective": "GH2",
+      "kind": "practical",
+      "scope": "VL",
+      "prompt": {
+        "nl": "Je krijgt een uitnodiging voor het Bevolkingsonderzoek Baarmoederhalskanker. Bij wie maak je een afspraak voor het uitstrijkje?",
+        "fr": "Vous recevez une invitation au dépistage du cancer du col de l'utérus. Chez qui prenez-vous rendez-vous pour le frottis ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Bij het ziekenfonds", "fr": "À la mutualité"}},
+        {"id": "b", "text": {"nl": "Bij je huisarts of gynaecoloog", "fr": "Chez votre généraliste ou votre gynécologue"}},
+        {"id": "c", "text": {"nl": "Bij de apotheker", "fr": "Chez le pharmacien"}}
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Vrouwen van 25 tot en met 64 jaar krijgen een uitnodiging per post of via My eBox. Je maakt zelf een afspraak bij je huisarts of gynaecoloog. Het onderzoek van het uitstrijkje is meestal gratis, maar de raadpleging betaal je.",
+        "fr": "Les femmes de 25 à 64 ans reçoivent une invitation par la poste ou via My eBox. Vous prenez vous-même rendez-vous chez votre médecin généraliste ou votre gynécologue. L'analyse du frottis (uitstrijkje) est le plus souvent gratuite, mais vous payez la consultation."
+      },
+      "sources": [
+        {"title": "Vlaanderen.be: Bevolkingsonderzoek Baarmoederhalskanker", "url": "https://www.vlaanderen.be/bevolkingsonderzoek-baarmoederhalskanker"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-015",
+      "objective": "GH3",
+      "kind": "practical",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Mag je zelf kiezen naar welke huisarts je gaat?",
+        "fr": "Pouvez-vous choisir vous-même votre médecin généraliste ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Ja, je kiest vrij en je mag van arts veranderen", "fr": "Oui, vous choisissez librement et vous pouvez en changer"}},
+        {"id": "b", "text": {"nl": "Nee, de gemeente wijst een arts aan", "fr": "Non, la commune désigne un médecin"}},
+        {"id": "c", "text": {"nl": "Nee, het ziekenfonds kiest in jouw plaats", "fr": "Non, la mutualité choisit à votre place"}}
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Elke patiënt heeft recht op de vrije keuze van zijn zorgverlener en mag die keuze ook wijzigen. De wet kan dat in enkele gevallen beperken.",
+        "fr": "Chaque patient a droit au libre choix de son prestataire de soins et peut modifier ce choix. La loi peut limiter ce droit dans quelques cas."
+      },
+      "sources": [
+        {"title": "Belgisch Staatsblad: wet van 22 augustus 2002 betreffende de rechten van de patiënt", "url": "https://www.ejustice.just.fgov.be/img_l/pdf/2002/08/22/2002022737_N.pdf"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-016",
+      "objective": "GH3",
+      "kind": "values",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Een arts stelt een behandeling voor. Mag je die weigeren?",
+        "fr": "Un médecin vous propose un traitement. Pouvez-vous le refuser ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Nee, de arts beslist altijd in jouw plaats", "fr": "Non, le médecin décide toujours à votre place"}},
+        {"id": "b", "text": {"nl": "Alleen als je familie daarmee akkoord gaat", "fr": "Seulement si votre famille est d'accord"}},
+        {"id": "c", "text": {"nl": "Ja, je mag een behandeling weigeren", "fr": "Oui, vous pouvez refuser un traitement"}}
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Je moet uitdrukkelijk je toestemming kunnen geven voor een onderzoek of behandeling, en je mag ook weigeren.",
+        "fr": "Vous devez pouvoir donner expressément votre consentement à un examen ou à un traitement, et vous pouvez aussi le refuser."
+      },
+      "sources": [
+        {"title": "Vlaanderen.be: Uw rechten als patiënt", "url": "https://www.vlaanderen.be/uw-rechten-als-patient"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GH-017",
+      "objective": "GH3",
+      "kind": "practical",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Welke informatie mag je als patiënt van je arts krijgen?",
+        "fr": "Quelles informations pouvez-vous recevoir de votre médecin en tant que patient ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Alleen de naam van je ziekte, zonder verdere uitleg", "fr": "Seulement le nom de votre maladie, sans autre explication"}},
+        {"id": "b", "text": {"nl": "Alles over je gezondheid, de behandelingen, de risico's en de prijs", "fr": "Tout sur votre santé, les traitements, les risques et le prix"}},
+        {"id": "c", "text": {"nl": "Geen informatie, want die is alleen bestemd voor artsen", "fr": "Aucune information, car elle est réservée aux médecins"}}
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Als patiënt heb je recht op alle informatie over je gezondheidstoestand, de mogelijke behandelingen, de risico's en de kostprijs. Je mag ook je patiëntendossier inkijken.",
+        "fr": "En tant que patient, vous avez droit à toutes les informations sur votre état de santé, les traitements possibles, les risques et le coût. Vous pouvez aussi consulter votre dossier de patient."
+      },
+      "sources": [
+        {"title": "Vlaanderen.be: Uw rechten als patiënt", "url": "https://www.vlaanderen.be/uw-rechten-als-patient"},
+        {"title": "Belgisch Staatsblad: wet van 22 augustus 2002 betreffende de rechten van de patiënt", "url": "https://www.ejustice.just.fgov.be/img_l/pdf/2002/08/22/2002022737_N.pdf"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-018",
+      "objective": "GH4",
+      "kind": "values",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Is de besnijdenis van meisjes (vrouwelijke genitale verminking) toegelaten in België?",
+        "fr": "L'excision des filles (mutilation génitale féminine) est-elle autorisée en Belgique ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Ja, als de twee ouders daarmee akkoord gaan", "fr": "Oui, si les deux parents sont d'accord"}},
+        {"id": "b", "text": {"nl": "Nee, ze is verboden, ook in het buitenland", "fr": "Non, elle est interdite, même à l'étranger"}},
+        {"id": "c", "text": {"nl": "Ja, als een arts de ingreep uitvoert", "fr": "Oui, si un médecin pratique l'intervention"}}
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Vrouwelijke genitale verminking is in België sinds 2001 uitdrukkelijk verboden en strafbaar. Ook ouders die hun dochter in het buitenland laten besnijden, kunnen in België gestraft worden.",
+        "fr": "Les mutilations génitales féminines sont expressément interdites et punies en Belgique depuis 2001. Les parents qui font exciser leur fille à l'étranger peuvent aussi être punis en Belgique."
+      },
+      "sources": [
+        {"title": "Instituut voor de gelijkheid van vrouwen en mannen: studie vrouwelijke genitale verminking (2022)", "url": "https://igvm-iefh.belgium.be/sites/default/files/20220624_fgm_prevalencestudy_short_nl.pdf"},
+        {"title": "Opgroeien: paspoort Stop VGV van INTACT en GAMS België", "url": "https://www.opgroeien.be/sites/default/files/tool-documents/intact_passeport_nl.pdf"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GH-019",
+      "objective": "GH4",
+      "kind": "practical",
+      "scope": "BE",
+      "prompt": {
+        "nl": "Wat zegt de Belgische wet over orgaandonatie na overlijden?",
+        "fr": "Que dit la loi belge sur le don d'organes après le décès ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "Je bent alleen donor als je dat zelf bij de gemeente hebt aangevraagd", "fr": "Vous êtes donneur seulement si vous l'avez demandé vous-même à la commune"}},
+        {"id": "b", "text": {"nl": "Orgaandonatie na overlijden is in België bij wet verboden", "fr": "Le don d'organes après le décès est interdit par la loi en Belgique"}},
+        {"id": "c", "text": {"nl": "Je bent automatisch een mogelijke donor, tenzij je dat hebt geweigerd", "fr": "Vous êtes automatiquement un donneur potentiel, sauf si vous avez refusé"}}
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Wie in het bevolkingsregister staat, of minstens 6 maanden in het vreemdelingenregister, is automatisch een mogelijke donor, tenzij hij dat tijdens zijn leven uitdrukkelijk heeft geweigerd.",
+        "fr": "Toute personne inscrite au registre de la population, ou depuis au moins 6 mois au registre des étrangers, est automatiquement un donneur potentiel, sauf si elle l'a refusé expressément de son vivant."
+      },
+      "sources": [
+        {"title": "Vlaanderen.be: Orgaandonatie na overlijden", "url": "https://www.vlaanderen.be/orgaandonatie"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "GH-020",
+      "objective": "GH4",
+      "kind": "practical",
+      "scope": "VL",
+      "prompt": {
+        "nl": "Welk nummer bel je gratis en anoniem met vragen over geweld, misbruik of kindermishandeling?",
+        "fr": "Quel numéro appelez-vous gratuitement et anonymement pour des questions sur la violence, les abus ou la maltraitance d'enfants ?"
+      },
+      "options": [
+        {"id": "a", "text": {"nl": "1733", "fr": "1733"}},
+        {"id": "b", "text": {"nl": "1712", "fr": "1712"}},
+        {"id": "c", "text": {"nl": "1700", "fr": "1700"}}
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "1712 is de hulplijn voor vragen over geweld, misbruik en kindermishandeling. Een professionele hulpverlener luistert en geeft informatie en advies. De lijn is gratis en anoniem, voor volwassenen en kinderen.",
+        "fr": "Le 1712 est la ligne d'aide flamande pour les questions sur la violence, les abus et la maltraitance d'enfants. Un professionnel vous écoute, vous informe et vous conseille. La ligne est gratuite et anonyme, pour les adultes et les enfants."
+      },
+      "sources": [
+        {"title": "Vlaanderen.be: Hulplijn geweld, misbruik en kindermishandeling 1712", "url": "https://www.vlaanderen.be/hulplijn-geweld-misbruik-en-kindermishandeling-1712"},
+        {"title": "Vlaanderen.be: Veilig Huis, dringend hulp nodig", "url": "https://www.vlaanderen.be/veilig-huis/dringend-hulp-nodig"},
+        {"title": "Hulplijn 1712: folder", "url": "https://www.1712.be/sites/default/files/2022-06/1712folderfinal.pdf"}
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ]
+}

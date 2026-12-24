@@ -1,0 +1,45 @@
+name: Liens des sources
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+  push:
+    paths:
+      - "content/**"
+      - "tools/mo_content/links.py"
+      - ".github/workflows/liens.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: liens-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  liens:
+    name: Les sources répondent-elles encore ?
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: tools
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v5
+
+      - name: Installer Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+
+      - name: Installer les dépendances
+        run: python -m pip install -r requirements.txt
+
+      - name: Contrôler les liens
+        run: |
+          set -o pipefail
+          python -m mo_content links | tee -a "$GITHUB_STEP_SUMMARY"

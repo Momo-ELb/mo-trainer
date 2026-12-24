@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Momo-ELb/mo-trainer/content/schema/allowlist.schema.json",
+  "title": "MO Trainer : domaines autorisés pour les sources",
+  "description": "Une source n'est acceptée que si son domaine figure ici (le domaine lui-même ou un sous-domaine). Ajouter un domaine est une décision éditoriale : il doit appartenir à une autorité publique ou à un organisme qu'elle mandate.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["domains"],
+  "properties": {
+    "$schema": {"type": "string"},
+    "domains": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["domain", "owner"],
+        "properties": {
+          "domain": {"type": "string", "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)+$"},
+          "owner": {"type": "string", "minLength": 3}
+        }
+      }
+    }
+  }
+}

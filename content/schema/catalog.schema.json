@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Momo-ELb/mo-trainer/content/schema/catalog.schema.json",
+  "title": "MO Trainer : catalogue des thèmes",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "contentVersion", "languages", "questionsPerTheme", "themes"],
+  "properties": {
+    "$schema": {"type": "string"},
+    "schemaVersion": {"const": 1},
+    "contentVersion": {
+      "description": "À augmenter de 1 à chaque livraison de contenu. L'app compare cette valeur pour savoir s'il faut télécharger un pack plus récent.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "languages": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["required", "planned"],
+      "properties": {
+        "required": {
+          "description": "Langues obligatoires pour chaque texte.",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/language"}
+        },
+        "planned": {
+          "description": "Langues en cours de traduction : acceptées dans les textes, livrées seulement quand tout est traduit.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/language"}
+        }
+      }
+    },
+    "questionsPerTheme": {"type": "integer", "minimum": 1},
+    "themes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/theme"}
+    }
+  },
+  "$defs": {
+    "language": {"enum": ["nl", "fr", "en", "ar", "tr"]},
+    "theme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "slug", "order", "status", "title"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[A-Z]{2}$"},
+        "slug": {"type": "string", "pattern": "^[a-z]+(-[a-z]+)*$"},
+        "order": {"type": "integer", "minimum": 1},
+        "status": {
+          "description": "planned : pas encore de fichier. ready : fichier content/themes/<slug>.json complet.",
+          "enum": ["planned", "ready"]
+        },
+        "title": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {"$ref": "#/$defs/language"},
+          "additionalProperties": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

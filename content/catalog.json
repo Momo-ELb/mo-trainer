@@ -1,0 +1,23 @@
+{
+  "$schema": "./schema/catalog.schema.json",
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "languages": {
+    "required": ["nl", "fr"],
+    "planned": ["en", "ar"]
+  },
+  "questionsPerTheme": 20,
+  "themes": [
+    {"id": "SL", "slug": "stad-en-land", "order": 1, "status": "planned", "title": {"nl": "Stad en land", "fr": "Ville et pays"}},
+    {"id": "VS", "slug": "verblijfssituatie", "order": 2, "status": "planned", "title": {"nl": "Verblijfssituatie", "fr": "Situation de séjour"}},
+    {"id": "GE", "slug": "gezin", "order": 3, "status": "planned", "title": {"nl": "Gezin", "fr": "Famille"}},
+    {"id": "WE", "slug": "werk", "order": 4, "status": "planned", "title": {"nl": "Werk", "fr": "Travail"}},
+    {"id": "WO", "slug": "wonen", "order": 5, "status": "ready", "title": {"nl": "Wonen", "fr": "Logement"}},
+    {"id": "GH", "slug": "gezondheid", "order": 6, "status": "ready", "title": {"nl": "Gezondheid", "fr": "Santé"}},
+    {"id": "ON", "slug": "onderwijs", "order": 7, "status": "planned", "title": {"nl": "Onderwijs", "fr": "Enseignement"}},
+    {"id": "PD", "slug": "publieke-diensten", "order": 8, "status": "planned", "title": {"nl": "Publieke diensten", "fr": "Services publics"}},
+    {"id": "MO", "slug": "mobiliteit", "order": 9, "status": "planned", "title": {"nl": "Mobiliteit", "fr": "Mobilité"}},
+    {"id": "CO", "slug": "consumptie", "order": 10, "status": "planned", "title": {"nl": "Consumptie", "fr": "Consommation"}},
+    {"id": "VT", "slug": "vrije-tijd", "order": 11, "status": "planned", "title": {"nl": "Vrije tijd", "fr": "Loisirs"}}
+  ]
+}

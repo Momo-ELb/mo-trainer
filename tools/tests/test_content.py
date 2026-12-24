@@ -1,0 +1,45 @@
+"""Specification tests of the real content: what the plan promises for each ready theme."""
+
+from __future__ import annotations
+
+import pytest
+
+from mo_content.common import DEFAULT_CONTENT_DIR, is_shipped
+from mo_content.validate import ValidationResult, validate_content
+
+
+@pytest.fixture(scope="module")
+def content() -> ValidationResult:
+    return validate_content(DEFAULT_CONTENT_DIR)
+
+
+def test_content_has_no_error(content: ValidationResult) -> None:
+    assert [str(issue) for issue in content.errors] == []
+
+
+def test_catalog_lists_the_eleven_official_themes(content: ValidationResult) -> None:
+    assert content.catalog is not None
+    assert len(content.catalog["themes"]) == 11
+
+
+def test_app_languages(content: ValidationResult) -> None:
+    assert content.catalog is not None
+    assert content.catalog["languages"]["required"][:2] == ["nl", "fr"]
+
+
+def test_each_ready_theme_ships_twenty_questions(content: ValidationResult) -> None:
+    assert content.themes, "aucun thème prêt"
+    for theme_id, theme in content.themes.items():
+        shipped = [question for question in theme["questions"] if is_shipped(question)]
+        assert len(shipped) == 20, theme_id
+
+
+def test_each_lesson_points_at_an_objective_with_questions(content: ValidationResult) -> None:
+    for theme_id, theme in content.themes.items():
+        covered = {question["objective"] for question in theme["questions"]}
+        for lesson in theme["lessons"]:
+            assert lesson["objective"] in covered, f"{theme_id} {lesson['id']}"
+
+
+def test_pilot_themes_are_ready(content: ValidationResult) -> None:
+    assert {"WO", "GH"} <= set(content.themes)

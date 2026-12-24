@@ -1,0 +1,58 @@
+name: Contenu
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: contenu-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  contenu:
+    name: Validation et packs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: tools
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v5
+
+      - name: Installer Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+
+      - name: Installer les dépendances
+        run: python -m pip install -r requirements.txt
+
+      - name: Lint
+        run: |
+          python -m ruff check .
+          python -m ruff format --check .
+
+      - name: Tests
+        run: python -m pytest
+
+      - name: Valider le contenu
+        run: python -m mo_content validate
+
+      - name: Générer les packs
+        run: python -m mo_content build --out ../build/packs
+
+      - name: Résumé
+        run: python -m mo_content stats >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publier les packs
+        uses: actions/upload-artifact@v5
+        with:
+          name: packs-contenu
+          path: build/packs
+          if-no-files-found: error

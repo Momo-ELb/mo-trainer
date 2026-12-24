@@ -1,0 +1,17 @@
+{
+  "$schema": "./schema/allowlist.schema.json",
+  "domains": [
+    {"domain": "vlaanderen.be", "owner": "Vlaamse overheid (dont publicaties.vlaanderen.be et codex.vlaanderen.be)"},
+    {"domain": "belgium.be", "owner": "Autorité fédérale (dont health.belgium.be et igvm-iefh.belgium.be)"},
+    {"domain": "fgov.be", "owner": "Services publics fédéraux (dont inami.fgov.be et ejustice.just.fgov.be)"},
+    {"domain": "socialsecurity.be", "owner": "Portail de la sécurité sociale belge"},
+    {"domain": "healthybelgium.be", "owner": "Site fédéral « Vers une Belgique en bonne santé »"},
+    {"domain": "integratie-inburgering.be", "owner": "Agentschap Integratie en Inburgering"},
+    {"domain": "vlaamsmensenrechteninstituut.be", "owner": "Vlaams Mensenrechteninstituut"},
+    {"domain": "vlaamsenutsregulator.be", "owner": "Vlaamse Nutsregulator (ex-VREG)"},
+    {"domain": "opgroeien.be", "owner": "Agentschap Opgroeien (Kind en Gezin)"},
+    {"domain": "kindengezin.be", "owner": "Kind en Gezin (Agentschap Opgroeien)"},
+    {"domain": "1712.be", "owner": "Hulplijn 1712, soutenue par les autorités flamandes"},
+    {"domain": "vvsg.be", "owner": "Vereniging van Vlaamse Steden en Gemeenten"}
+  ]
+}

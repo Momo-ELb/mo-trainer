@@ -1,0 +1,80 @@
+# MO Trainer : consignes pour Claude Code
+
+## Le projet
+
+App Android indépendante pour s'entraîner au test MO (maatschappelijke oriëntatie) du parcours d'inburgering en Flandre et à Bruxelles. Sortie en production visée : 15 février 2027.
+
+Le plan complet (périmètre, écrans, modèle économique, lots, règles Google Play) est ici : https://claude.ai/artifact/M4W6JCoW2sMwADr9NqCAEZ
+Les maquettes du lot 1 et l'icône sont ici : https://claude.ai/artifact/3RS75MZBi9mgZfzU8kpTYs
+
+Avant de coder un lot, relire la section du plan qui le décrit. Si une demande sort du plan, le dire et attendre la décision de Mohamed.
+
+## Décisions validées le 24 décembre 2026
+
+- Nom : MO Trainer, sous-titre « inburgering test oefenen ».
+- Prix : 6,99 € en achat unique. Gratuit : un thème et une mini-simulation de 10 questions.
+- Langues de la V1 : néerlandais, français, anglais, arabe. Le turc vient après.
+- Relecture de l'arabe par un locuteur natif de confiance, à désigner avant le 25 janvier 2027.
+- Questions rédigées par Claude avec une source officielle par question. Mohamed relit les 60 questions de valeurs et un quart des autres.
+- Compte Google Play personnel existant, mise en production directe.
+- Calendrier : début le 28 décembre 2026, sortie le 15 février 2027.
+- Icône : variante B7 (monogramme MO menthe sur fond sombre, point ambre). Fichiers dans `design/icon/`.
+
+## Règles qui ne se discutent pas
+
+1. L'app est indépendante. Jamais de logo officiel, jamais le mot « officiel » pour parler de l'app. La mention de non-affiliation reste visible dès le premier écran et dans la fiche Google Play.
+2. Aucune question du test officiel n'est reprise. Tout le contenu est écrit à partir des objectifs publics du cours et des pages des autorités.
+3. Un fait, une source officielle, une date de vérification. On n'écrit rien de mémoire. Voir `content/README.md`.
+4. Pas de compte utilisateur, pas de donnée personnelle envoyée à un serveur.
+5. Un brouillon (`status: draft`) n'est jamais livré dans un pack.
+
+## Organisation du dépôt
+
+- `content/` : source de vérité du contenu. Un fichier par thème, toutes langues côte à côte.
+- `tools/mo_content/` : validateur (`validate`), générateur de packs (`build`), compteurs (`stats`).
+- `tools/tests/` : tests de l'outillage et tests de spécification du contenu réel.
+- `design/icon/` : icône B7 et couches de l'icône adaptative.
+- Le projet Android (lot 1) se place à la racine : `app/`, `settings.gradle.kts`, `gradle/`.
+
+## Commandes
+
+```bash
+cd tools
+python -m pip install -r requirements.txt
+python -m mo_content validate
+python -m mo_content build      # build/packs/<langue>.json + manifest.json
+python -m mo_content links      # les sources répondent-elles encore ? (réseau requis)
+python -m pytest
+python -m ruff check . && python -m ruff format --check .
+```
+
+Le CI (`.github/workflows/contenu.yml`) rejoue lint, tests, validation et build à chaque push et publie les packs en artefact. `liens.yml` contrôle les liens des sources chaque lundi et à chaque changement du contenu : une page disparue (404, 410) fait échouer le run, un refus ou un délai dépassé est seulement signalé.
+
+## Conventions Android (à partir du lot 1)
+
+- Kotlin, Jetpack Compose en dernière version stable, Material 3, architecture MVVM, injection avec Hilt.
+- Android Gradle Plugin 9.5.x, R8 activé en release.
+- Données locales : Room pour la progression, DataStore pour les réglages.
+- Contenu : packs JSON par langue embarqués dans l'APK (`assets/content/`), lus selon `content/schema/pack.schema.json`. Mise à jour à distance par `manifest.json` (comparer `contentVersion`, vérifier `sha256`) depuis un hébergement statique.
+- L'app mélange l'ordre des options à l'affichage et attribue les lettres A, B, C après le mélange.
+- Achat : Google Play Billing, un produit à achat unique.
+- Qualité : Firebase Crashlytics, SonarQube, GitHub Actions à chaque push.
+- Accessibilité : TalkBack, tailles de police jusqu'à 200 %, sens de lecture gauche à droite et droite à gauche (arabe).
+- Thème clair et thème sombre. Palette et typographie : voir les maquettes (IBM Plex Sans, IBM Plex Sans Arabic).
+
+## Tests
+
+Chaque lot se termine avec des tests unitaires, d'intégration, de spécification et de bout en bout, tous verts dans le CI. Un lot n'est pas fini tant que le CI n'est pas vert.
+
+## Contenu : où on en est
+
+- Prêts : Wonen (WO) et Gezondheid (GH), 20 questions chacun, en néerlandais et en français, vérifiés le 24/12/2026.
+- À écrire : les 9 autres thèmes du catalogue et le lot de 60 questions de valeurs.
+- Laissés pour le lot des valeurs, avec relecture de Mohamed : euthanasie et avortement (objectif GH4).
+- Les règles propres à Bruxelles (`scope: BRU`) ne sont pas encore écrites : les thèmes pilotes donnent les règles flamandes et fédérales.
+- À revérifier à chaque livraison : les questions qui portent une `note`.
+
+## Échéances hors code
+
+- Avant le 25 janvier 2027 : désigner le relecteur arabe.
+- Avant le 1er février 2027 : déclarer le statut de commerçant dans Google Play Console. À partir du 1er mars 2027, l'adresse et le téléphone du compte commerçant personnel sont publics sur la fiche.
