@@ -1,0 +1,1767 @@
+{
+  "$schema": "../schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "MO",
+  "slug": "mobiliteit",
+  "title": {
+    "nl": "Mobiliteit",
+    "fr": "Mobilité"
+  },
+  "summary": {
+    "nl": "Openbaar vervoer, fiets en auto, verkeersregels en je route plannen.",
+    "fr": "Transports en commun, vélo et voiture, règles de circulation et planification du trajet."
+  },
+  "objectives": [
+    {
+      "id": "MO1",
+      "title": {
+        "nl": "Vervoermiddelen",
+        "fr": "Les moyens de transport"
+      },
+      "topics": [
+        "te voet",
+        "fiets",
+        "openbaar vervoer",
+        "auto",
+        "taxi",
+        "deelvoertuigen",
+        "vervoersmaatschappijen",
+        "vervoerbewijzen",
+        "wettelijke verplichtingen voor de auto"
+      ]
+    },
+    {
+      "id": "MO2",
+      "title": {
+        "nl": "Een vervoermiddel kiezen",
+        "fr": "Choisir son moyen de transport"
+      },
+      "topics": [
+        "gezondheid",
+        "milieu",
+        "werk",
+        "budget",
+        "kortingen",
+        "duurzame keuzes"
+      ]
+    },
+    {
+      "id": "MO3",
+      "title": {
+        "nl": "Verkeersregels en veiligheid",
+        "fr": "Règles et sécurité"
+      },
+      "topics": [
+        "verkeersborden en voorrang",
+        "kwetsbare weggebruikers",
+        "veiligheid",
+        "geldig vervoerbewijs",
+        "verplichte documenten van het voertuig"
+      ]
+    },
+    {
+      "id": "MO4",
+      "title": {
+        "nl": "Je route plannen",
+        "fr": "Planifier son trajet"
+      },
+      "topics": [
+        "herkenningspunten",
+        "kostprijs en reistijd",
+        "vervoermiddelen vergelijken"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "MO-L01",
+      "objective": "MO1",
+      "topics": [
+        "openbaar vervoer",
+        "vervoersmaatschappijen",
+        "vervoerbewijzen"
+      ],
+      "title": {
+        "nl": "Openbaar vervoer",
+        "fr": "Les transports en commun"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "De Lijn verzorgt bus en tram in Vlaanderen. De NMBS organiseert het treinverkeer in België.",
+            "fr": "De Lijn assure les bus et les trams en Flandre. La NMBS (SNCB) organise les trains en Belgique."
+          },
+          "term": {
+            "nl": "het openbaar vervoer",
+            "fr": "les transports en commun"
+          }
+        },
+        {
+          "text": {
+            "nl": "In Brussel rijdt de MIVB met bus, tram en metro. In Wallonië rijdt de TEC.",
+            "fr": "À Bruxelles, la MIVB (STIB) exploite bus, trams et métro. En Wallonie, c'est le TEC."
+          },
+          "term": {
+            "nl": "de metro",
+            "fr": "le métro"
+          }
+        },
+        {
+          "text": {
+            "nl": "Op bus en tram heb je altijd een geldig vervoerbewijs nodig.",
+            "fr": "Dans le bus et le tram, il faut toujours un titre de transport valable."
+          },
+          "term": {
+            "nl": "het vervoerbewijs",
+            "fr": "le titre de transport"
+          }
+        },
+        {
+          "text": {
+            "nl": "Reis je vaak? Neem dan een abonnement: Buzzy Pazz (6 tot 24 jaar), Omnipas (25 tot 64 jaar) of Omnipas 65+.",
+            "fr": "Vous voyagez souvent ? Prenez un abonnement : Buzzy Pazz (6 à 24 ans), Omnipas (25 à 64 ans) ou Omnipas 65+."
+          },
+          "term": {
+            "nl": "het abonnement",
+            "fr": "l'abonnement"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Reizen met bus, tram of metro",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/bus-tram-en-metro/reizen-met-bus-tram-of-metro"
+        },
+        {
+          "title": "Vlaanderen.be: Reizen met de trein",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/trein/reizen-met-de-trein"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-L02",
+      "objective": "MO1",
+      "topics": [
+        "auto",
+        "wettelijke verplichtingen voor de auto"
+      ],
+      "title": {
+        "nl": "Met de auto",
+        "fr": "En voiture"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Om met de auto te rijden heb je een rijbewijs B nodig. Het praktijkexamen kan vanaf 18 jaar.",
+            "fr": "Pour conduire une voiture, il faut un permis B. L'examen pratique est possible à partir de 18 ans."
+          },
+          "term": {
+            "nl": "het rijbewijs",
+            "fr": "le permis de conduire"
+          }
+        },
+        {
+          "text": {
+            "nl": "Elke auto op de openbare weg moet een BA autoverzekering hebben.",
+            "fr": "Toute voiture sur la voie publique doit avoir une assurance RC auto."
+          },
+          "term": {
+            "nl": "de verzekering",
+            "fr": "l'assurance"
+          }
+        },
+        {
+          "text": {
+            "nl": "Bij de technische keuring controleert een erkend centrum of je auto geen gebreken heeft.",
+            "fr": "Au contrôle technique, un centre agréé vérifie que votre voiture n'a pas de défauts."
+          },
+          "term": {
+            "nl": "de technische keuring",
+            "fr": "le contrôle technique"
+          }
+        },
+        {
+          "text": {
+            "nl": "Heb altijd je rijbewijs, identiteitskaart, verzekeringsbewijs, inschrijvingsbewijs en keuringsbewijs bij je.",
+            "fr": "Ayez toujours sur vous permis, carte d'identité, preuve d'assurance, certificat d'immatriculation et certificat de contrôle technique."
+          },
+          "term": {
+            "nl": "het inschrijvingsbewijs",
+            "fr": "le certificat d'immatriculation"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Rijbewijs B voor auto",
+          "url": "https://www.vlaanderen.be/rijbewijs"
+        },
+        {
+          "title": "Vlaanderen.be: Wat moet u verplicht bij hebben als u met een voertuig rijdt?",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/wat-moet-u-verplicht-bij-hebben-als-u-met-een-voertuig-rijdt"
+        },
+        {
+          "title": "Vlaanderen.be: Technische keuring van voertuigen",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/technische-keuring-van-voertuigen"
+        },
+        {
+          "title": "Wikifin: Voor welke voertuigen is een BA Autoverzekering nodig?",
+          "url": "https://www.wikifin.be/nl/themas/verzekeren/autoverzekering/verplichte-ba/voor-welke-voertuigen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-L03",
+      "objective": "MO2",
+      "topics": [
+        "budget",
+        "milieu",
+        "kortingen",
+        "duurzame keuzes",
+        "werk"
+      ],
+      "title": {
+        "nl": "Slim kiezen",
+        "fr": "Bien choisir"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Bij autodelen gebruiken meerdere mensen één auto. Bij carpoolen rijd je samen en deel je de kosten.",
+            "fr": "Dans l'autopartage, plusieurs personnes utilisent une même voiture. Dans le covoiturage, on roule ensemble et on partage les frais."
+          },
+          "term": {
+            "nl": "het autodelen",
+            "fr": "l'autopartage"
+          }
+        },
+        {
+          "text": {
+            "nl": "In een lage-emissiezone mogen voertuigen die te veel vervuilen niet binnen. Antwerpen en Gent hebben er een.",
+            "fr": "Dans une zone de basses émissions, les véhicules trop polluants ne peuvent pas entrer. Anvers et Gand en ont une."
+          },
+          "term": {
+            "nl": "de lage-emissiezone",
+            "fr": "la zone de basses émissions"
+          }
+        },
+        {
+          "text": {
+            "nl": "Wie de verhoogde tegemoetkoming heeft, koopt een abonnement van De Lijn aan sterk verminderd tarief.",
+            "fr": "Les personnes qui ont l'intervention majorée achètent un abonnement De Lijn à tarif fortement réduit."
+          },
+          "term": {
+            "nl": "de korting",
+            "fr": "la réduction"
+          }
+        },
+        {
+          "text": {
+            "nl": "Ga je met de fiets naar het werk? Dan kun je van je werkgever misschien een fietsvergoeding krijgen.",
+            "fr": "Vous allez au travail à vélo ? Vous pouvez peut-être recevoir une indemnité vélo de votre employeur."
+          },
+          "term": {
+            "nl": "de fietsvergoeding",
+            "fr": "l'indemnité vélo"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Carpoolen",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/carpoolen"
+        },
+        {
+          "title": "Vlaanderen.be: Autodelen",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/autodelen"
+        },
+        {
+          "title": "Vlaanderen.be: Lage-emissiezones (LEZ)",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/lage-emissiezones-lez"
+        },
+        {
+          "title": "Vlaanderen.be: Buzzy Pazz of Omnipas Verhoogde Tegemoetkoming (VT)",
+          "url": "https://www.vlaanderen.be/buzzy-pazz-of-omnipas-verhoogde-tegemoetkoming-vt"
+        },
+        {
+          "title": "Vlaanderen.be: Fietsvergoeding",
+          "url": "https://www.vlaanderen.be/fietsvergoeding"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-L04",
+      "objective": "MO3",
+      "topics": [
+        "veiligheid",
+        "kwetsbare weggebruikers",
+        "verkeersborden en voorrang"
+      ],
+      "title": {
+        "nl": "Veilig in het verkeer",
+        "fr": "En sécurité dans la circulation"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Op een fiets zijn een bel, twee remmen en reflectoren verplicht.",
+            "fr": "Sur un vélo, une sonnette, deux freins et des catadioptres sont obligatoires."
+          },
+          "term": {
+            "nl": "de bel",
+            "fr": "la sonnette"
+          }
+        },
+        {
+          "text": {
+            "nl": "Zet je fietslichten aan zodra het donker wordt of bij slecht zicht. Vooraan wit of geel, achteraan rood.",
+            "fr": "Allumez vos feux de vélo dès qu'il fait sombre ou si la visibilité est mauvaise. Blanc ou jaune à l'avant, rouge à l'arrière."
+          },
+          "term": {
+            "nl": "het fietslicht",
+            "fr": "le feu de vélo"
+          }
+        },
+        {
+          "text": {
+            "nl": "Blijf als fietser uit de dode hoek van vrachtwagens en bussen.",
+            "fr": "À vélo, restez hors de l'angle mort des camions et des bus."
+          },
+          "term": {
+            "nl": "de dode hoek",
+            "fr": "l'angle mort"
+          }
+        },
+        {
+          "text": {
+            "nl": "Voor een elektrische step moet je minstens 16 jaar zijn. Je volgt de regels voor fietsers.",
+            "fr": "Pour une trottinette électrique, il faut avoir au moins 16 ans. On suit les règles des cyclistes."
+          },
+          "term": {
+            "nl": "de step",
+            "fr": "la trottinette"
+          }
+        },
+        {
+          "text": {
+            "nl": "Buiten de bebouwde kom geldt in Vlaanderen normaal 70 km per uur.",
+            "fr": "Hors agglomération, la limite normale en Flandre est de 70 km à l'heure."
+          },
+          "term": {
+            "nl": "de snelheidslimiet",
+            "fr": "la limite de vitesse"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Verplichte minimale uitrusting voor de fiets",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/te-voet-fiets-bromfiets/verplichte-minimale-uitrusting-voor-de-fiets"
+        },
+        {
+          "title": "Vlaanderen.be: Veilig onderweg",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/verkeer/veilig-onderweg"
+        },
+        {
+          "title": "Vlaanderen.be: Verkeersreglement en sancties",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/verkeer/verkeersreglement-en-sancties"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-L05",
+      "objective": "MO4",
+      "topics": [
+        "vervoermiddelen vergelijken",
+        "kostprijs en reistijd"
+      ],
+      "title": {
+        "nl": "Je route plannen",
+        "fr": "Planifier votre trajet"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Met de routeplanner of de app van De Lijn of de NMBS vind je snel je reisweg.",
+            "fr": "Avec le planificateur ou l'app de De Lijn ou de la NMBS, vous trouvez vite votre itinéraire."
+          },
+          "term": {
+            "nl": "de routeplanner",
+            "fr": "le planificateur d'itinéraire"
+          }
+        },
+        {
+          "text": {
+            "nl": "De trein is er vooral voor grotere afstanden tussen steden. Bus en tram verbinden belangrijke plaatsen.",
+            "fr": "Le train sert surtout aux grandes distances entre villes. Bus et trams relient les lieux importants."
+          },
+          "term": {
+            "nl": "de afstand",
+            "fr": "la distance"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Reizen met bus, tram of metro",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/bus-tram-en-metro/reizen-met-bus-tram-of-metro"
+        },
+        {
+          "title": "Vlaanderen.be: Reizen met de trein",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/trein/reizen-met-de-trein"
+        },
+        {
+          "title": "Vlaanderen.be: Netwerk openbaar vervoer in Vlaanderen",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/netwerk-openbaar-vervoer-in-vlaanderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ],
+  "questions": [
+    {
+      "id": "MO-001",
+      "objective": "MO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "vervoersmaatschappijen",
+        "openbaar vervoer"
+      ],
+      "prompt": {
+        "nl": "Welke maatschappij verzorgt het bus- en tramvervoer in Vlaanderen?",
+        "fr": "Quelle société assure le transport en bus et en tram en Flandre ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De NMBS",
+            "fr": "La NMBS (SNCB)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De Lijn",
+            "fr": "De Lijn"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De TEC",
+            "fr": "Le TEC"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Wie in Vlaanderen een bus of tram wil nemen, reist met De Lijn. In Brussel rijdt de MIVB met bus, tram en metro. In Wallonië verzorgt de TEC het bus- en tramverkeer.",
+        "fr": "En Flandre, on prend le bus ou le tram avec De Lijn. À Bruxelles, la MIVB (STIB) exploite bus, trams et métro. En Wallonie, le TEC assure les bus et les trams."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Reizen met bus, tram of metro",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/bus-tram-en-metro/reizen-met-bus-tram-of-metro"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-002",
+      "objective": "MO1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "vervoersmaatschappijen"
+      ],
+      "prompt": {
+        "nl": "Welke maatschappij organiseert het treinvervoer voor reizigers in België?",
+        "fr": "Quelle société organise le transport de voyageurs en train en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Infrabel",
+            "fr": "Infrabel"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De Lijn",
+            "fr": "De Lijn"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De NMBS",
+            "fr": "La NMBS (SNCB)"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De Nationale Maatschappij van de Belgische Spoorwegen (NMBS) organiseert het vervoer van treinreizigers. Infrabel beheert de spoorinfrastructuur, zoals de sporen en de seinen.",
+        "fr": "La Société nationale des chemins de fer belges (NMBS en néerlandais) organise le transport des voyageurs en train. Infrabel gère l'infrastructure ferroviaire, comme les voies et la signalisation."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Reizen met de trein",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/trein/reizen-met-de-trein"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-003",
+      "objective": "MO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "vervoerbewijzen"
+      ],
+      "prompt": {
+        "nl": "Je neemt elke dag de bus naar je werk. Wat is meestal de beste keuze?",
+        "fr": "Vous prenez le bus chaque jour pour aller au travail. Quel est en général le meilleur choix ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een abonnement",
+            "fr": "Un abonnement"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Elke dag een los ticket aan het loket",
+            "fr": "Un billet séparé chaque jour, acheté au guichet"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een dagticket voor toeristen",
+            "fr": "Un billet à la journée pour touristes"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Wie maar af en toe de bus of tram neemt, kiest een ticket of een 10-rittenkaart. Wie regelmatig reist, neemt beter een abonnement: een Buzzy Pazz (6 tot 24 jaar), een Omnipas (25 tot 64 jaar) of een Omnipas 65+.",
+        "fr": "Si vous prenez le bus ou le tram de temps en temps, choisissez un billet ou une carte de 10 trajets. Si vous voyagez régulièrement, mieux vaut un abonnement : Buzzy Pazz (6 à 24 ans), Omnipas (25 à 64 ans) ou Omnipas 65+."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Reizen met bus, tram of metro",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/bus-tram-en-metro/reizen-met-bus-tram-of-metro"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-004",
+      "objective": "MO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "vervoerbewijzen"
+      ],
+      "prompt": {
+        "nl": "Voor wie is de Buzzy Pazz van De Lijn?",
+        "fr": "À qui s'adresse le Buzzy Pazz de De Lijn ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor reizigers van 65 jaar en ouder",
+            "fr": "Aux voyageurs de 65 ans et plus"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Voor reizigers van 6 tot 24 jaar",
+            "fr": "Aux voyageurs de 6 à 24 ans"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor wie een auto heeft",
+            "fr": "À ceux qui ont une voiture"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "De Buzzy Pazz is het abonnement van De Lijn voor reizigers van 6 tot 24 jaar. Kinderen tot en met 5 jaar reizen altijd gratis mee, met een begeleider van minstens 12 jaar.",
+        "fr": "Le Buzzy Pazz est l'abonnement de De Lijn pour les voyageurs de 6 à 24 ans. Les enfants jusqu'à 5 ans voyagent toujours gratuitement, accompagnés d'une personne d'au moins 12 ans."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Reizen met bus, tram of metro",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/bus-tram-en-metro/reizen-met-bus-tram-of-metro"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-005",
+      "objective": "MO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "auto",
+        "wettelijke verplichtingen voor de auto"
+      ],
+      "prompt": {
+        "nl": "Vanaf welke leeftijd kun je het praktijkexamen voor het rijbewijs B afleggen?",
+        "fr": "À partir de quel âge peut-on passer l'examen pratique du permis B ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Vanaf 16 jaar",
+            "fr": "À partir de 16 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Vanaf 21 jaar",
+            "fr": "À partir de 21 ans"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Vanaf 18 jaar",
+            "fr": "À partir de 18 ans"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Wie met de auto wil rijden, heeft een rijbewijs B nodig. Het theorie-examen kan vanaf 17 jaar, het praktijkexamen vanaf 18 jaar. Tussen beide examens oefen je met een voorlopig rijbewijs.",
+        "fr": "Pour conduire une voiture, il faut un permis B. L'examen théorique est possible à partir de 17 ans, l'examen pratique à partir de 18 ans. Entre les deux, on s'exerce avec un permis provisoire."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Rijbewijs B voor auto",
+          "url": "https://www.vlaanderen.be/rijbewijs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-006",
+      "objective": "MO1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "wettelijke verplichtingen voor de auto"
+      ],
+      "prompt": {
+        "nl": "Welke verzekering is verplicht voor elke auto op de openbare weg?",
+        "fr": "Quelle assurance est obligatoire pour toute voiture sur la voie publique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De BA autoverzekering",
+            "fr": "L'assurance RC auto (BA autoverzekering)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De omniumverzekering",
+            "fr": "L'assurance omnium"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De hospitalisatieverzekering",
+            "fr": "L'assurance hospitalisation"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Voor elk voertuig op de openbare weg moet een BA autoverzekering zijn afgesloten. Dat geldt ook voor een auto die op de openbare weg geparkeerd staat.",
+        "fr": "Une assurance RC auto doit être conclue pour tout véhicule qui se trouve sur la voie publique. Cela vaut aussi pour une voiture garée sur la voie publique."
+      },
+      "sources": [
+        {
+          "title": "Wikifin: Voor welke voertuigen is een BA Autoverzekering nodig?",
+          "url": "https://www.wikifin.be/nl/themas/verzekeren/autoverzekering/verplichte-ba/voor-welke-voertuigen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-007",
+      "objective": "MO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "wettelijke verplichtingen voor de auto"
+      ],
+      "prompt": {
+        "nl": "Wat gebeurt er bij de technische keuring?",
+        "fr": "Que se passe-t-il au contrôle technique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De politie controleert of je rijbewijs nog geldig is",
+            "fr": "La police vérifie que votre permis est encore valable"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een erkend centrum controleert of je voertuig geen gebreken heeft",
+            "fr": "Un centre agréé vérifie que votre véhicule n'a pas de défauts"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De verzekeraar berekent je premie",
+            "fr": "L'assureur calcule votre prime"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Tijdens een technische keuring in een erkend keuringscentrum wordt gecontroleerd of je voertuig geen gebreken vertoont. Dat is goed voor de verkeersveiligheid en voor het milieu.",
+        "fr": "Lors du contrôle technique, un centre agréé vérifie que votre véhicule ne présente pas de défauts. C'est bon pour la sécurité routière et pour l'environnement."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Technische keuring van voertuigen",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/technische-keuring-van-voertuigen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-008",
+      "objective": "MO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "taxi"
+      ],
+      "prompt": {
+        "nl": "Wat doe je best voor je in een taxi stapt?",
+        "fr": "Que faites-vous de préférence avant de monter dans un taxi ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Je identiteitskaart afgeven aan de chauffeur",
+            "fr": "Remettre votre carte d'identité au chauffeur"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een abonnement kopen",
+            "fr": "Acheter un abonnement"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Vragen wat de rit ongeveer kost",
+            "fr": "Demander combien coûte à peu près la course"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Vraag vóór je instapt wat de rit naar je bestemming ongeveer kost. Je kunt een taxi bestellen bij een taxibedrijf, instappen aan een taxistandplaats of een vrije taxi op straat tegenhouden.",
+        "fr": "Avant de monter, demandez combien coûte à peu près la course jusqu'à votre destination. Vous pouvez commander un taxi auprès d'une société, monter à une station de taxis ou arrêter un taxi libre dans la rue."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Taxi nemen",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/taxi-nemen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-009",
+      "objective": "MO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "deelvoertuigen"
+      ],
+      "prompt": {
+        "nl": "Wat is autodelen?",
+        "fr": "Qu'est-ce que l'autopartage (autodelen) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Met meerdere mensen één auto gebruiken",
+            "fr": "Utiliser une même voiture à plusieurs"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je auto verkopen aan je buren",
+            "fr": "Vendre votre voiture à vos voisins"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Samen met iemand één rijbewijs gebruiken",
+            "fr": "Utiliser un seul permis de conduire à plusieurs"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Wie een auto deelt, maakt met meerdere mensen gebruik van één auto. Je gebruikt de auto wanneer je hem nodig hebt. Het is vooral nuttig voor wie geen auto heeft of weinig rijdt.",
+        "fr": "Dans l'autopartage, plusieurs personnes utilisent une même voiture. Vous l'utilisez quand vous en avez besoin. C'est surtout utile pour ceux qui n'ont pas de voiture ou qui roulent peu."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Autodelen",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/autodelen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-010",
+      "objective": "MO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "te voet"
+      ],
+      "prompt": {
+        "nl": "Tot welke leeftijd heeft een kind meestal begeleiding nodig om te voet naar school te gaan?",
+        "fr": "Jusqu'à quel âge un enfant a-t-il le plus souvent besoin d'être accompagné pour aller à l'école à pied ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Tot ongeveer 4 jaar",
+            "fr": "Jusqu'à 4 ans environ"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Tot ongeveer 8 jaar",
+            "fr": "Jusqu'à 8 ans environ"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Tot ongeveer 14 jaar",
+            "fr": "Jusqu'à 14 ans environ"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Een kind kan pas zelfstandig naar school stappen als het ingewikkelde verkeerssituaties begrijpt. Te voet is begeleiding nodig tot ongeveer 8 jaar. Kies altijd de veiligste weg, ook als die niet de kortste is.",
+        "fr": "Un enfant ne peut aller seul à l'école que s'il comprend les situations de circulation compliquées. À pied, un accompagnement est nécessaire jusqu'à 8 ans environ. Choisissez toujours le chemin le plus sûr, même s'il n'est pas le plus court."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Woon-schoolverkeer",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/verkeer/woon-schoolverkeer"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-011",
+      "objective": "MO1",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "fiets",
+        "deelvoertuigen"
+      ],
+      "prompt": {
+        "nl": "Hoe werkt een systeem van deelfietsen in een stad?",
+        "fr": "Comment fonctionne un système de vélos partagés dans une ville ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Je koopt samen met je buren één fiets en gebruikt hem om de beurt, elk een week",
+            "fr": "Vous achetez un vélo avec vos voisins et l'utilisez à tour de rôle, une semaine chacun"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je huurt een fiets voor een heel jaar",
+            "fr": "Vous louez un vélo pour une année entière"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je neemt een fiets in een fietsstation en levert hem in een ander station in",
+            "fr": "Vous prenez un vélo à une station et le rendez à une autre station"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Sommige steden hebben een systeem van fietsdelen. Overal in de stad zijn er fietsstations waar je als abonnee een fiets kunt nemen. Je kunt de fiets in elk ander fietsstation terug inleveren. Aan treinstations kun je vaak ook fietsen huren.",
+        "fr": "Certaines villes ont un système de vélos partagés. Partout dans la ville, il y a des stations où l'abonné peut prendre un vélo. Il peut le rendre dans n'importe quelle autre station. Dans les gares, on peut souvent aussi louer des vélos."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Fietsdelen",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/te-voet-fiets-bromfiets/fietsdelen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-012",
+      "objective": "MO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "budget",
+        "milieu",
+        "duurzame keuzes"
+      ],
+      "prompt": {
+        "nl": "Wat is een voordeel van carpoolen?",
+        "fr": "Quel est un avantage du covoiturage ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Je deelt de autokosten en stoot minder CO2 uit",
+            "fr": "Vous partagez les frais de voiture et émettez moins de CO2"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je mag sneller rijden op de autosnelweg",
+            "fr": "Vous pouvez rouler plus vite sur l'autoroute"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je hebt geen rijbewijs nodig",
+            "fr": "Vous n'avez pas besoin de permis"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Carpoolen is met elkaar meerijden bij verplaatsingen die regelmatig plaatsvinden, vooral van en naar het werk. De autokosten worden verdeeld onder de inzittenden en je stoot minder CO2 uit.",
+        "fr": "Le covoiturage consiste à faire ensemble des trajets réguliers, surtout entre le domicile et le travail. Les frais de voiture sont répartis entre les occupants et vous émettez moins de CO2."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Carpoolen",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/carpoolen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-013",
+      "objective": "MO2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "werk",
+        "budget"
+      ],
+      "prompt": {
+        "nl": "Wat is een fietsvergoeding?",
+        "fr": "Qu'est-ce qu'une indemnité vélo (fietsvergoeding) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een boete voor wie zonder licht fietst",
+            "fr": "Une amende pour ceux qui roulent à vélo sans feux"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een vergoeding van je werkgever als je met de fiets naar het werk gaat",
+            "fr": "Une indemnité de votre employeur si vous allez au travail à vélo"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een belasting op elektrische fietsen",
+            "fr": "Une taxe sur les vélos électriques"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Ga je geheel of gedeeltelijk met de fiets naar je werk, dan kun je van je werkgever misschien een fietsvergoeding krijgen. In de publieke sector is ze sinds 2023 verplicht.",
+        "fr": "Si vous allez au travail à vélo, en tout ou en partie, vous pouvez peut-être recevoir une indemnité vélo de votre employeur. Dans le secteur public, elle est obligatoire depuis 2023."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Fietsvergoeding",
+          "url": "https://www.vlaanderen.be/fietsvergoeding"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-014",
+      "objective": "MO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "kortingen"
+      ],
+      "prompt": {
+        "nl": "Wie kan een abonnement van De Lijn kopen aan sterk verminderd tarief?",
+        "fr": "Qui peut acheter un abonnement De Lijn à tarif fortement réduit ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Wie een eigen auto heeft en die thuis laat staan",
+            "fr": "Celles qui ont une voiture et la laissent à la maison"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Wie in het buitenland woont",
+            "fr": "Celles qui habitent à l'étranger"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Wie recht heeft op de verhoogde tegemoetkoming",
+            "fr": "Les personnes qui ont droit à l'intervention majorée"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Personen met recht op de verhoogde tegemoetkoming kunnen een Omnipas of Buzzy Pazz kopen aan sterk verminderd tarief. Dat abonnement is 12 maanden geldig.",
+        "fr": "Les personnes qui ont droit à l'intervention majorée (verhoogde tegemoetkoming) peuvent acheter un Omnipas ou un Buzzy Pazz à tarif fortement réduit. Cet abonnement est valable 12 mois."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Buzzy Pazz of Omnipas Verhoogde Tegemoetkoming (VT)",
+          "url": "https://www.vlaanderen.be/buzzy-pazz-of-omnipas-verhoogde-tegemoetkoming-vt"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-015",
+      "objective": "MO2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "milieu"
+      ],
+      "prompt": {
+        "nl": "Wat is een lage-emissiezone (LEZ)?",
+        "fr": "Qu'est-ce qu'une zone de basses émissions (LEZ) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een zone waar voertuigen die te veel vervuilen niet binnen mogen",
+            "fr": "Une zone où les véhicules trop polluants ne peuvent pas entrer"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een zone waar iedereen gratis mag parkeren",
+            "fr": "Une zone où tout le monde peut se garer gratuitement"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een zone alleen voor bussen",
+            "fr": "Une zone réservée aux bus"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "In een lage-emissiezone mogen bepaalde voertuigen niet binnen, of alleen onder voorwaarden, omdat ze te veel schadelijke stoffen uitstoten. Rijd je er toch binnen, dan krijg je een boete. Antwerpen en Gent zijn de Vlaamse steden met een LEZ. Ook Brussel heeft er een.",
+        "fr": "Dans une zone de basses émissions, certains véhicules ne peuvent pas entrer, ou seulement sous conditions, parce qu'ils émettent trop de substances nocives. Si vous y entrez quand même, vous recevez une amende. Anvers et Gand sont les villes flamandes qui ont une LEZ. Bruxelles en a une aussi."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Lage-emissiezones (LEZ)",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/lage-emissiezones-lez"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-016",
+      "objective": "MO2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "duurzame keuzes"
+      ],
+      "prompt": {
+        "nl": "Welke fiets mag je gratis meenemen op de trein?",
+        "fr": "Quel vélo pouvez-vous emporter gratuitement dans le train ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een elektrische bakfiets",
+            "fr": "Un vélo cargo électrique"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een plooifiets",
+            "fr": "Un vélo pliant"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Elke fiets",
+            "fr": "N'importe quel vélo"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Een plooifiets mag gratis mee op de trein als je hem tijdens de rit opbergt. Voor andere fietsen heb je een apart biljet nodig. Zo kun je het openbaar vervoer en de fiets combineren.",
+        "fr": "Un vélo pliant voyage gratuitement dans le train si vous le rangez pendant le trajet. Pour les autres vélos, il faut un billet séparé. Vous pouvez ainsi combiner transports en commun et vélo."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Combinatie van openbaar vervoer en fiets",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/te-voet-fiets-bromfiets/combinatie-van-openbaar-vervoer-en-fiets"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-017",
+      "objective": "MO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "veiligheid",
+        "kwetsbare weggebruikers"
+      ],
+      "prompt": {
+        "nl": "Wanneer moet je op de fiets je lichten aanzetten?",
+        "fr": "Quand devez-vous allumer vos feux à vélo ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen tussen 22 uur 's avonds en 6 uur 's ochtends",
+            "fr": "Seulement entre 22 heures et 6 heures"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen buiten de bebouwde kom",
+            "fr": "Seulement hors agglomération"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Zodra het donker wordt of als je minder dan ongeveer 200 meter ver ziet",
+            "fr": "Dès qu'il commence à faire sombre ou si vous voyez à moins de 200 mètres environ"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Zet je lichten aan zodra het donker begint te worden. Ook overdag moeten ze aan als je niet meer duidelijk kunt zien tot op ongeveer 200 meter, bijvoorbeeld bij mist. Het voorlicht is wit of geel, het achterlicht rood.",
+        "fr": "Allumez vos feux dès qu'il commence à faire sombre. Ils doivent aussi être allumés le jour si vous ne voyez plus clairement jusqu'à environ 200 mètres, par exemple dans le brouillard. Le feu avant est blanc ou jaune, le feu arrière rouge."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Verplichte minimale uitrusting voor de fiets",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/te-voet-fiets-bromfiets/verplichte-minimale-uitrusting-voor-de-fiets"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-018",
+      "objective": "MO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "veiligheid"
+      ],
+      "prompt": {
+        "nl": "Wat is verplicht op een gewone fiets?",
+        "fr": "Qu'est-ce qui est obligatoire sur un vélo ordinaire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een bel, twee remmen en reflectoren",
+            "fr": "Une sonnette, deux freins et des catadioptres"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een helm en een fluovestje voor de fietser",
+            "fr": "Un casque et un gilet fluo pour le cycliste"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een nummerplaat en een verzekeringsbewijs",
+            "fr": "Une plaque d'immatriculation et une preuve d'assurance"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Op een gewone fiets zijn verplicht: een bel, twee goed werkende remmen (één op het voorwiel en één op het achterwiel) en reflectoren, onder meer wit vooraan en rood achteraan.",
+        "fr": "Sur un vélo ordinaire sont obligatoires : une sonnette, deux freins en bon état (un sur la roue avant et un sur la roue arrière) et des catadioptres, notamment blanc à l'avant et rouge à l'arrière."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Verplichte minimale uitrusting voor de fiets",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/te-voet-fiets-bromfiets/verplichte-minimale-uitrusting-voor-de-fiets"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-019",
+      "objective": "MO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "veiligheid"
+      ],
+      "prompt": {
+        "nl": "Vanaf welke leeftijd mag je met een elektrische step rijden?",
+        "fr": "À partir de quel âge peut-on rouler en trottinette électrique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Vanaf 12 jaar",
+            "fr": "À partir de 12 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Vanaf 16 jaar",
+            "fr": "À partir de 16 ans"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Vanaf 18 jaar",
+            "fr": "À partir de 18 ans"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Voor een elektrische step is de minimumleeftijd 16 jaar en de maximumsnelheid 25 km per uur. Je volgt de verkeersregels voor fietsers. Je mag niet met twee op één step rijden en in principe niet op het voetpad.",
+        "fr": "Pour une trottinette électrique, l'âge minimum est de 16 ans et la vitesse maximale de 25 km à l'heure. Vous suivez les règles de circulation des cyclistes. Il est interdit de rouler à deux sur une trottinette et, en principe, de rouler sur le trottoir."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Veilig onderweg",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/verkeer/veilig-onderweg"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-020",
+      "objective": "MO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "geldig vervoerbewijs"
+      ],
+      "prompt": {
+        "nl": "Wat moet je altijd hebben als je de bus of de tram neemt?",
+        "fr": "Que devez-vous toujours avoir quand vous prenez le bus ou le tram ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Je rijbewijs of je identiteitskaart",
+            "fr": "Votre permis de conduire ou votre carte d'identité"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een reservatie voor een zitplaats",
+            "fr": "Une réservation pour une place assise"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een geldig vervoerbewijs",
+            "fr": "Un titre de transport valable"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Op de bus of de tram moet je altijd over een geldig vervoerbewijs beschikken: een ticket of een abonnement.",
+        "fr": "Dans le bus ou le tram, vous devez toujours avoir un titre de transport valable : un billet ou un abonnement."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Reizen met bus, tram of metro",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/bus-tram-en-metro/reizen-met-bus-tram-of-metro"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-021",
+      "objective": "MO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "verplichte documenten van het voertuig"
+      ],
+      "prompt": {
+        "nl": "Welke documenten moet je altijd bij je hebben als je met de auto rijdt?",
+        "fr": "Quels documents devez-vous toujours avoir sur vous quand vous conduisez une voiture ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Rijbewijs, identiteitskaart, verzekeringsbewijs, inschrijvingsbewijs en keuringsbewijs",
+            "fr": "Permis, carte d'identité, preuve d'assurance, certificat d'immatriculation et de contrôle"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen je rijbewijs",
+            "fr": "Seulement votre permis de conduire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je rijbewijs en je huurcontract",
+            "fr": "Votre permis et votre contrat de bail"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Wie met de auto rijdt, moet altijd bij zich hebben: rijbewijs en identiteitskaart, het verzekeringsbewijs van de verzekeraar, het inschrijvingsbewijs van de DIV, het keuringsbewijs en het gelijkvormigheidsattest.",
+        "fr": "En voiture, vous devez toujours avoir sur vous : permis de conduire et carte d'identité, la preuve d'assurance de votre assureur, le certificat d'immatriculation (DIV), le certificat de contrôle technique et le certificat de conformité."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wat moet u verplicht bij hebben als u met een voertuig rijdt?",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/wat-moet-u-verplicht-bij-hebben-als-u-met-een-voertuig-rijdt"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-022",
+      "objective": "MO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "veiligheid"
+      ],
+      "prompt": {
+        "nl": "Wat moet verplicht in je auto aanwezig zijn?",
+        "fr": "Qu'est-ce qui doit obligatoirement se trouver dans votre voiture ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een reservewiel, een gps en een wegenkaart",
+            "fr": "Une roue de secours, un GPS et une carte routière"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een gevarendriehoek, een brandblusser, een fluovestje en een verbanddoos",
+            "fr": "Un triangle de danger, un extincteur, un gilet fluo et une trousse de secours"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een zaklamp en een deken",
+            "fr": "Une lampe de poche et une couverture"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Vier zaken zijn verplicht aanwezig in je voertuig: een gevarendriehoek, een brandblusapparaat, een fluovestje en een verbanddoos.",
+        "fr": "Quatre choses doivent se trouver dans votre véhicule : un triangle de danger, un extincteur, un gilet fluo et une trousse de secours."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Wat moet u verplicht bij hebben als u met een voertuig rijdt?",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/wat-moet-u-verplicht-bij-hebben-als-u-met-een-voertuig-rijdt"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-023",
+      "objective": "MO3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "verkeersborden en voorrang"
+      ],
+      "prompt": {
+        "nl": "Welke snelheidslimiet geldt in Vlaanderen normaal buiten de bebouwde kom?",
+        "fr": "Quelle limite de vitesse s'applique normalement en Flandre hors agglomération ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "90 km per uur",
+            "fr": "90 km à l'heure"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "120 km per uur",
+            "fr": "120 km à l'heure"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "70 km per uur",
+            "fr": "70 km à l'heure"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Buiten de bebouwde kom geldt in Vlaanderen normaal 70 km per uur. Verkeersborden kunnen een andere limiet opleggen: zo kan een gemeente een zone 30 invoeren waar normaal 50 km per uur geldt.",
+        "fr": "Hors agglomération, la limite normale en Flandre est de 70 km à l'heure. Des panneaux peuvent imposer une autre limite : une commune peut par exemple créer une zone 30 là où la limite normale est de 50 km à l'heure."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Verkeersreglement en sancties",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/verkeer/verkeersreglement-en-sancties"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-024",
+      "objective": "MO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "veiligheid"
+      ],
+      "prompt": {
+        "nl": "Een chauffeur heeft minder dan twee jaar zijn rijbewijs B en rijdt onder invloed van alcohol. Wat gebeurt er?",
+        "fr": "Un conducteur a son permis B depuis moins de deux ans et conduit sous l'influence de l'alcool. Que se passe-t-il ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Hij moet voor de rechter verschijnen en krijgt een rijverbod",
+            "fr": "Il doit comparaître devant le juge et reçoit une interdiction de conduire"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Hij krijgt alleen een waarschuwing, omdat hij nog leert rijden",
+            "fr": "Il reçoit seulement un avertissement, parce qu'il apprend encore à conduire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Niets, tot zijn derde overtreding",
+            "fr": "Rien, jusqu'à sa troisième infraction"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Voor wie minder dan 2 jaar zijn rijbewijs B heeft, gelden strengere straffen. Bij rijden onder invloed moet je altijd voor de rechter verschijnen. Je krijgt een rijverbod van minstens 8 dagen en moet opnieuw examen afleggen.",
+        "fr": "Des sanctions plus sévères s'appliquent à ceux qui ont leur permis B depuis moins de 2 ans. En cas de conduite sous influence, on comparaît toujours devant le juge. On reçoit une interdiction de conduire d'au moins 8 jours et il faut repasser un examen."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Strengere straffen voor beginnende chauffeurs",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/strengere-straffen-voor-beginnende-chauffeurs"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-025",
+      "objective": "MO3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "kwetsbare weggebruikers"
+      ],
+      "prompt": {
+        "nl": "Waar moet je als fietser extra voor opletten bij vrachtwagens en bussen?",
+        "fr": "À quoi devez-vous faire particulièrement attention à vélo près des camions et des bus ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor de kleur van de nummerplaat",
+            "fr": "À la couleur de la plaque d'immatriculation"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Voor de dode hoek",
+            "fr": "À l'angle mort"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor de reclame op de zijkant",
+            "fr": "À la publicité sur le côté"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Blijf uit de dode hoek van vrachtwagens en bussen: de bestuurder kan je daar niet zien. Let ook extra op aan kruispunten en rotondes en steek je arm uit voor je afslaat.",
+        "fr": "Restez hors de l'angle mort (dode hoek) des camions et des bus : le conducteur ne peut pas vous y voir. Soyez aussi très attentif aux carrefours et aux ronds-points et tendez le bras avant de tourner."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Veilig onderweg",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/verkeer/veilig-onderweg"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-026",
+      "objective": "MO4",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "vervoermiddelen vergelijken",
+        "kostprijs en reistijd"
+      ],
+      "prompt": {
+        "nl": "Hoe vind je snel hoe je met de bus of de trein ergens geraakt?",
+        "fr": "Comment trouver rapidement comment aller quelque part en bus ou en train ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Door te bellen naar het noodnummer 112",
+            "fr": "En appelant le numéro d'urgence 112"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Dat kan alleen aan het loket",
+            "fr": "C'est possible seulement au guichet"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Met de routeplanner of de app van De Lijn of de NMBS",
+            "fr": "Avec le planificateur d'itinéraire ou l'app de De Lijn ou de la NMBS"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Met de routeplanner van De Lijn of de NMBS vind je snel reisinformatie op maat. Op de website en in de app van de NMBS vind je ook de tarieven en de dienstregelingen.",
+        "fr": "Le planificateur d'itinéraire de De Lijn ou de la NMBS (SNCB) donne rapidement des informations de voyage sur mesure. Le site et l'app de la NMBS donnent aussi les tarifs et les horaires."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Reizen met bus, tram of metro",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/bus-tram-en-metro/reizen-met-bus-tram-of-metro"
+        },
+        {
+          "title": "Vlaanderen.be: Reizen met de trein",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/trein/reizen-met-de-trein"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "MO-027",
+      "objective": "MO4",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "vervoermiddelen vergelijken"
+      ],
+      "prompt": {
+        "nl": "Waarvoor gebruik je in Vlaanderen vooral de trein?",
+        "fr": "À quoi sert surtout le train en Flandre ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor grotere afstanden tussen steden",
+            "fr": "Aux grandes distances entre les villes"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Voor korte ritten binnen je eigen wijk",
+            "fr": "Aux courts trajets dans votre propre quartier"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor het vervoer naar kleine dorpen zonder station",
+            "fr": "Au transport vers les petits villages sans gare"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Het openbaar vervoer in Vlaanderen bestaat uit vier lagen. De trein is er voor grotere afstanden tussen steden. Bus- en tramlijnen van het kernnet verbinden belangrijke plaatsen. Het aanvullend net bedient kleinere dorpen en vervoer op maat vult aan.",
+        "fr": "Les transports en commun flamands comptent quatre couches. Le train sert aux grandes distances entre les villes. Les lignes de bus et de tram du « kernnet » relient les lieux importants. L'« aanvullend net » dessert les petits villages et le transport sur mesure complète l'offre."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Netwerk openbaar vervoer in Vlaanderen",
+          "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/openbaar-vervoer-en-taxi/netwerk-openbaar-vervoer-in-vlaanderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ]
+}
