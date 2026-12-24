@@ -1,0 +1,1578 @@
+{
+  "$schema": "../schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "PD",
+  "slug": "publieke-diensten",
+  "title": {
+    "nl": "Publieke diensten",
+    "fr": "Services publics"
+  },
+  "summary": {
+    "nl": "Sociale zekerheid, gemeente, OCMW, noodnummers en de overheid online.",
+    "fr": "Sécurité sociale, commune, CPAS, numéros d'urgence et administration en ligne."
+  },
+  "objectives": [
+    {
+      "id": "PD1",
+      "title": {
+        "nl": "De sociale zekerheid",
+        "fr": "La sécurité sociale"
+      },
+      "topics": [
+        "RSZ",
+        "RVA",
+        "vakbond",
+        "ziekenfonds",
+        "drie stelsels",
+        "sociale bijdragen",
+        "takken van de sociale zekerheid",
+        "RIZIV",
+        "Federale Pensioendienst"
+      ]
+    },
+    {
+      "id": "PD2",
+      "title": {
+        "nl": "Diensten van de overheid",
+        "fr": "Les services publics"
+      },
+      "topics": [
+        "gemeente en haar diensten",
+        "OCMW",
+        "VDAB",
+        "neutraliteit van de overheid",
+        "sociale hulp",
+        "noodnummers",
+        "+klachten en ombudsman",
+        "+aangifte bij de politie"
+      ]
+    },
+    {
+      "id": "PD3",
+      "title": {
+        "nl": "Digitale overheid",
+        "fr": "L'administration numérique"
+      },
+      "topics": [
+        "e-ID",
+        "websites en apps van de overheid",
+        "e-loket",
+        "digitale sleutels",
+        "itsme",
+        "privacy en gegevensbescherming",
+        "digitale vaardigheden"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "PD-L01",
+      "objective": "PD1",
+      "topics": [
+        "drie stelsels",
+        "sociale bijdragen",
+        "RSZ",
+        "RVA",
+        "RIZIV",
+        "Federale Pensioendienst",
+        "takken van de sociale zekerheid"
+      ],
+      "title": {
+        "nl": "De sociale zekerheid",
+        "fr": "La sécurité sociale"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Er zijn drie stelsels: voor werknemers, voor zelfstandigen en voor ambtenaren.",
+            "fr": "Il y a trois régimes : pour les salariés, pour les indépendants et pour les fonctionnaires."
+          },
+          "term": {
+            "nl": "het stelsel",
+            "fr": "le régime"
+          }
+        },
+        {
+          "text": {
+            "nl": "Werknemers en werkgevers betalen bijdragen aan de RSZ.",
+            "fr": "Les travailleurs et les employeurs paient des cotisations à l'ONSS (RSZ)."
+          },
+          "term": {
+            "nl": "de bijdrage",
+            "fr": "la cotisation"
+          }
+        },
+        {
+          "text": {
+            "nl": "De RVA is bevoegd voor de werkloosheid, het RIZIV voor de ziekteverzekering.",
+            "fr": "L'ONEM (RVA) est compétent pour le chômage, l'INAMI (RIZIV) pour l'assurance maladie."
+          },
+          "term": {
+            "nl": "de ziekteverzekering",
+            "fr": "l'assurance maladie"
+          }
+        },
+        {
+          "text": {
+            "nl": "De Federale Pensioendienst betaalt de pensioenen uit.",
+            "fr": "Le Service fédéral des Pensions paie les pensions."
+          },
+          "term": {
+            "nl": "het pensioen",
+            "fr": "la pension"
+          }
+        },
+        {
+          "text": {
+            "nl": "De gezinsbijslag is geregionaliseerd. In Vlaanderen heet ze het Groeipakket.",
+            "fr": "Les allocations familiales sont régionalisées. En Flandre, elles s'appellent le Groeipakket."
+          },
+          "term": {
+            "nl": "de gezinsbijslag",
+            "fr": "les allocations familiales"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "FOD Sociale Zekerheid: Over de sociale zekerheid",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid"
+        },
+        {
+          "title": "FOD Sociale Zekerheid: Financiering",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid/financiering"
+        },
+        {
+          "title": "FOD Sociale Zekerheid: Structuur en organisatie",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid/structuur-en-organisatie"
+        },
+        {
+          "title": "FOD Sociale Zekerheid: Takken van de sociale zekerheid",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid/takken-van-de-sociale-zekerheid"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-L02",
+      "objective": "PD2",
+      "topics": [
+        "gemeente en haar diensten",
+        "OCMW",
+        "sociale hulp"
+      ],
+      "title": {
+        "nl": "Gemeente en OCMW",
+        "fr": "La commune et le CPAS"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Bij de gemeente regel je je identiteitspapieren en je inschrijving in het bevolkingsregister.",
+            "fr": "À la commune, vous réglez vos papiers d'identité et votre inscription au registre de la population."
+          },
+          "term": {
+            "nl": "het bevolkingsregister",
+            "fr": "le registre de la population"
+          }
+        },
+        {
+          "text": {
+            "nl": "Verhuis je? Meld je nieuwe adres binnen acht werkdagen bij je nieuwe gemeente.",
+            "fr": "Vous déménagez ? Déclarez votre nouvelle adresse dans les huit jours ouvrables à votre nouvelle commune."
+          },
+          "term": {
+            "nl": "de adreswijziging",
+            "fr": "le changement d'adresse"
+          }
+        },
+        {
+          "text": {
+            "nl": "Elke stad en gemeente heeft een OCMW. Het helpt mensen in een moeilijke situatie.",
+            "fr": "Chaque ville et commune a un CPAS (OCMW). Il aide les personnes en situation difficile."
+          },
+          "term": {
+            "nl": "het OCMW",
+            "fr": "le CPAS"
+          }
+        },
+        {
+          "text": {
+            "nl": "Het leefloon is een minimuminkomen voor wie onvoldoende bestaansmiddelen heeft.",
+            "fr": "Le revenu d'intégration (leefloon) est un revenu minimum pour ceux qui n'ont pas assez de moyens d'existence."
+          },
+          "term": {
+            "nl": "het leefloon",
+            "fr": "le revenu d'intégration"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Belgium.be: België (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/belgie"
+        },
+        {
+          "title": "Belgium.be: Adreswijziging",
+          "url": "https://www.belgium.be/nl/huisvesting/verhuizen/adreswijziging"
+        },
+        {
+          "title": "Belgium.be: Sociale bijstand en sociale huisvesting (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/sociale_bijstand_en_sociale_huisvesting"
+        },
+        {
+          "title": "Vlaanderen.be: Leefloon",
+          "url": "https://www.vlaanderen.be/leefloon"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-L03",
+      "objective": "PD2",
+      "topics": [
+        "noodnummers"
+      ],
+      "title": {
+        "nl": "Noodnummers",
+        "fr": "Les numéros d'urgence"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Bel 112 voor een ambulance of de brandweer. Dat nummer werkt in heel de Europese Unie.",
+            "fr": "Appelez le 112 pour une ambulance ou les pompiers. Ce numéro fonctionne dans toute l'Union européenne."
+          },
+          "term": {
+            "nl": "de ambulance",
+            "fr": "l'ambulance"
+          }
+        },
+        {
+          "text": {
+            "nl": "Voor dringende politiehulp bel je 101.",
+            "fr": "Pour une aide urgente de la police, appelez le 101."
+          },
+          "term": {
+            "nl": "de politie",
+            "fr": "la police"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een noodoproep is gratis.",
+            "fr": "Un appel d'urgence est gratuit."
+          },
+          "term": {
+            "nl": "de noodoproep",
+            "fr": "l'appel d'urgence"
+          }
+        },
+        {
+          "text": {
+            "nl": "Zeg waar je bent, wat er gebeurd is, of er gewonden zijn en wie je bent. Haak niet in.",
+            "fr": "Dites où vous êtes, ce qui s'est passé, s'il y a des blessés et qui vous êtes. Ne raccrochez pas."
+          },
+          "term": {
+            "nl": "de gewonde",
+            "fr": "le blessé"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Noodoproepen",
+          "url": "https://www.vlaanderen.be/noodoproepen"
+        },
+        {
+          "title": "Vlaanderen.be: Openbare hulpdiensten en infolijnen",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/noodhulp/openbare-hulpdiensten-en-infolijnen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-L04",
+      "objective": "PD3",
+      "topics": [
+        "digitale sleutels",
+        "itsme",
+        "e-ID",
+        "e-loket",
+        "websites en apps van de overheid"
+      ],
+      "title": {
+        "nl": "De overheid online",
+        "fr": "L'administration en ligne"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Voor onlinediensten van de overheid meld je je aan met een digitale sleutel, zoals itsme of je eID met kaartlezer.",
+            "fr": "Pour les services en ligne des autorités, vous vous connectez avec une clé numérique, comme itsme ou votre eID avec lecteur de carte."
+          },
+          "term": {
+            "nl": "de digitale sleutel",
+            "fr": "la clé numérique"
+          }
+        },
+        {
+          "text": {
+            "nl": "Met je eID kun je ook documenten elektronisch ondertekenen.",
+            "fr": "Avec votre eID, vous pouvez aussi signer des documents électroniquement."
+          },
+          "term": {
+            "nl": "de handtekening",
+            "fr": "la signature"
+          }
+        },
+        {
+          "text": {
+            "nl": "Mijn Burgerprofiel verzamelt je officiële gegevens en overheidsadministratie op één plek.",
+            "fr": "Mijn Burgerprofiel rassemble vos données officielles et vos démarches administratives en un seul endroit."
+          },
+          "term": {
+            "nl": "de gegevens",
+            "fr": "les données"
+          }
+        },
+        {
+          "text": {
+            "nl": "De eBox is je beveiligde digitale brievenbus van de overheid.",
+            "fr": "L'eBox est votre boîte aux lettres numérique sécurisée des autorités."
+          },
+          "term": {
+            "nl": "de brievenbus",
+            "fr": "la boîte aux lettres"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Aanmelden bij de overheid: Mijn Digitale Sleutels",
+          "url": "https://www.vlaanderen.be/aanmelden-bij-de-overheid-en-digitale-loketten/aanmelden-bij-de-overheid-mijn-digitale-sleutels"
+        },
+        {
+          "title": "Vlaanderen.be: Mijn Burgerprofiel",
+          "url": "https://www.vlaanderen.be/uw-overheid/mijn-burgerprofiel"
+        },
+        {
+          "title": "Vlaanderen.be: De eBox in Mijn Burgerprofiel",
+          "url": "https://www.vlaanderen.be/uw-overheid/mijn-burgerprofiel/de-ebox-in-mijn-burgerprofiel"
+        },
+        {
+          "title": "Belgium.be: Identiteitskaart (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/identiteitskaart"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ],
+  "questions": [
+    {
+      "id": "PD-001",
+      "objective": "PD1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "drie stelsels"
+      ],
+      "prompt": {
+        "nl": "Welke drie stelsels kent de klassieke sociale zekerheid in België?",
+        "fr": "Quels sont les trois régimes de la sécurité sociale classique en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor Belgen, voor EU-burgers en voor andere buitenlanders",
+            "fr": "Pour les Belges, pour les citoyens de l'UE et pour les autres étrangers"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Voor werknemers, voor zelfstandigen en voor ambtenaren",
+            "fr": "Pour les salariés, pour les indépendants et pour les fonctionnaires"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor jongeren, voor volwassenen en voor ouderen",
+            "fr": "Pour les jeunes, pour les adultes et pour les personnes âgées"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "De klassieke sociale zekerheid valt uiteen in drie stelsels: dat van de werknemers, dat van de zelfstandigen en dat van de (federale) ambtenaren.",
+        "fr": "La sécurité sociale classique se divise en trois régimes : celui des travailleurs salariés, celui des indépendants et celui des fonctionnaires (fédéraux)."
+      },
+      "sources": [
+        {
+          "title": "FOD Sociale Zekerheid: Over de sociale zekerheid",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-002",
+      "objective": "PD1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "RSZ",
+        "sociale bijdragen"
+      ],
+      "prompt": {
+        "nl": "Welke instelling int de sociale bijdragen van werknemers en werkgevers?",
+        "fr": "Quelle institution perçoit les cotisations sociales des travailleurs et des employeurs ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De RVA",
+            "fr": "L'ONEM (RVA)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De VDAB",
+            "fr": "Le VDAB"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De RSZ",
+            "fr": "L'ONSS (RSZ)"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De Rijksdienst voor Sociale Zekerheid (RSZ) int de bijdragen van de werknemers en de werkgevers. Die bijdragen financieren de sociale zekerheid, samen met geld van de federale overheid.",
+        "fr": "L'Office national de sécurité sociale (ONSS, RSZ en néerlandais) perçoit les cotisations des travailleurs et des employeurs. Ces cotisations financent la sécurité sociale, avec de l'argent de l'État fédéral."
+      },
+      "sources": [
+        {
+          "title": "FOD Sociale Zekerheid: Structuur en organisatie",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid/structuur-en-organisatie"
+        },
+        {
+          "title": "FOD Sociale Zekerheid: Financiering",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid/financiering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-003",
+      "objective": "PD1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "RIZIV"
+      ],
+      "prompt": {
+        "nl": "Welke federale instelling is bevoegd voor de ziekte- en invaliditeitsverzekering?",
+        "fr": "Quelle institution fédérale est compétente pour l'assurance maladie-invalidité ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het RIZIV",
+            "fr": "L'INAMI (RIZIV)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De Rijksdienst voor Jaarlijkse Vakantie (RJV)",
+            "fr": "L'Office national des vacances annuelles (RJV)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Fedris",
+            "fr": "Fedris"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Het Rijksinstituut voor Ziekte- en Invaliditeitsverzekering (RIZIV) is de instelling voor de verzekering voor geneeskundige verzorging en uitkeringen. Zelf sluit je je aan bij een ziekenfonds.",
+        "fr": "L'Institut national d'assurance maladie-invalidité (INAMI, RIZIV en néerlandais) est l'institution de l'assurance soins de santé et indemnités. Vous-même, vous vous affiliez à une mutualité."
+      },
+      "sources": [
+        {
+          "title": "FOD Sociale Zekerheid: Structuur en organisatie",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid/structuur-en-organisatie"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-004",
+      "objective": "PD1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "Federale Pensioendienst"
+      ],
+      "prompt": {
+        "nl": "Welke instelling betaalt de wettelijke pensioenen uit?",
+        "fr": "Quelle institution paie les pensions légales ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De Rijksdienst voor Arbeidsvoorziening",
+            "fr": "L'Office national de l'emploi"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De Federale Pensioendienst",
+            "fr": "Le Service fédéral des Pensions"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het ziekenfonds",
+            "fr": "La mutualité"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "De Federale Pensioendienst is de uitbetalingsinstelling voor de rust- en overlevingspensioenen.",
+        "fr": "Le Service fédéral des Pensions (Federale Pensioendienst) est l'organisme de paiement des pensions de retraite et de survie."
+      },
+      "sources": [
+        {
+          "title": "FOD Sociale Zekerheid: Structuur en organisatie",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid/structuur-en-organisatie"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-005",
+      "objective": "PD1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "RVA"
+      ],
+      "prompt": {
+        "nl": "Waarvoor is de RVA bevoegd?",
+        "fr": "De quoi l'ONEM (RVA) est-il chargé ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor de terugbetaling van dokterskosten",
+            "fr": "Du remboursement des frais de médecin"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Voor de pensioenen",
+            "fr": "Des pensions"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor de werkloosheidsuitkeringen",
+            "fr": "Des allocations de chômage"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De Rijksdienst voor Arbeidsvoorziening (RVA) is bevoegd voor de werkloosheid. De RVA beslist of je recht hebt op een werkloosheidsuitkering.",
+        "fr": "L'Office national de l'emploi (ONEM, RVA en néerlandais) est compétent pour le chômage. Il décide si vous avez droit à une allocation de chômage."
+      },
+      "sources": [
+        {
+          "title": "FOD Sociale Zekerheid: Structuur en organisatie",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid/structuur-en-organisatie"
+        },
+        {
+          "title": "Vlaanderen.be: Werkloosheidsuitkering",
+          "url": "https://www.vlaanderen.be/werkloosheidsuitkering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-006",
+      "objective": "PD1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "takken van de sociale zekerheid"
+      ],
+      "prompt": {
+        "nl": "Wat hoort bij de sociale zekerheid?",
+        "fr": "Qu'est-ce qui fait partie de la sécurité sociale ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Uitkeringen bij arbeidsongevallen en beroepsziekten",
+            "fr": "Les indemnités en cas d'accident du travail et de maladie professionnelle"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De verkeersbelasting die je elk jaar voor je auto betaalt",
+            "fr": "La taxe de circulation que vous payez chaque année pour votre voiture ou moto"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De huurwaarborg voor je woning",
+            "fr": "La garantie locative de votre logement"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De sociale zekerheid omvat onder meer werkloosheid, pensioenen, geneeskundige verzorging, uitkeringen bij ziekte, gezinsbijslag, moederschapsuitkeringen, arbeidsongevallen en beroepsziekten, en jaarlijkse vakantie.",
+        "fr": "La sécurité sociale comprend notamment le chômage, les pensions, les soins de santé, les indemnités de maladie, les allocations familiales, les indemnités de maternité, les accidents du travail et maladies professionnelles, et les vacances annuelles."
+      },
+      "sources": [
+        {
+          "title": "FOD Sociale Zekerheid: Takken van de sociale zekerheid",
+          "url": "https://socialsecurity.belgium.be/nl/over-de-sociale-zekerheid/takken-van-de-sociale-zekerheid"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-007",
+      "objective": "PD1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "ziekenfonds"
+      ],
+      "prompt": {
+        "nl": "Wat moet je doen om een deel van je dokterskosten terug te krijgen?",
+        "fr": "Que devez-vous faire pour récupérer une partie de vos frais de médecin ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een aanvraag indienen bij de dienst bevolking van de gemeente",
+            "fr": "Introduire une demande au service de la population de la commune"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je aansluiten bij een ziekenfonds",
+            "fr": "Vous affilier à une mutualité"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je inschrijven bij de VDAB",
+            "fr": "Vous inscrire au VDAB"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Als je aangesloten bent bij een ziekenfonds, heb je recht op vergoedingen van de verplichte verzekering: een deel van de kosten van een consultatie, een tegemoetkoming bij ziekenhuisopname en een uitkering bij arbeidsongeschiktheid of moederschap.",
+        "fr": "Si vous êtes affilié à une mutualité (ziekenfonds), vous avez droit aux remboursements de l'assurance obligatoire : une partie des frais de consultation, une intervention en cas d'hospitalisation et une indemnité en cas d'incapacité de travail ou de maternité."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Verplichte verzekering voor geneeskundige verzorging en uitkeringen",
+          "url": "https://www.belgium.be/nl/gezondheid/medische_kosten/verplichte_verzekering"
+        },
+        {
+          "title": "Belgium.be: De kosten van de gezondheidszorg (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/de_kosten_van_de_gezondheidszorg"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-008",
+      "objective": "PD1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "vakbond"
+      ],
+      "prompt": {
+        "nl": "Welke rol kan een vakbond spelen als je werkloos wordt?",
+        "fr": "Quel rôle un syndicat peut-il jouer si vous devenez chômeur ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Hij beslist of je recht hebt op een uitkering",
+            "fr": "Il décide si vous avez droit à une allocation"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Hij betaalt je wettelijk pensioen",
+            "fr": "Il paie votre pension légale"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Hij kan je uitbetalingsinstelling zijn voor je uitkering",
+            "fr": "Il peut être votre organisme de paiement pour votre allocation"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Je vakbond kan je uitbetalingsinstelling zijn: hij maakt je aanvraagdossier en bezorgt het aan de RVA. Wie geen lid is van een vakbond, gaat naar de Hulpkas voor Werkloosheidsuitkeringen. De RVA beslist over het recht op een uitkering.",
+        "fr": "Votre syndicat peut être votre organisme de paiement : il constitue votre dossier de demande et le transmet à l'ONEM (RVA). Ceux qui ne sont pas syndiqués s'adressent à la Hulpkas voor Werkloosheidsuitkeringen. C'est l'ONEM qui décide du droit à l'allocation."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Werkloosheidsuitkering",
+          "url": "https://www.vlaanderen.be/werkloosheidsuitkering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-009",
+      "objective": "PD2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "gemeente en haar diensten"
+      ],
+      "prompt": {
+        "nl": "Waarvoor ga je naar de gemeente?",
+        "fr": "Pour quoi allez-vous à la commune ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Voor je identiteitspapieren en je inschrijving in het bevolkingsregister",
+            "fr": "Pour vos papiers d'identité et votre inscription au registre de la population"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Voor je werkloosheidsuitkering en je pensioen",
+            "fr": "Pour votre allocation de chômage et votre pension"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Voor je belastingaangifte",
+            "fr": "Pour votre déclaration d'impôts"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De gemeente houdt zich bezig met het dagelijks leven van haar inwoners. Ze zorgt onder meer voor je identiteitspapieren, het bevolkingsregister en mensen die geld of ondersteuning nodig hebben.",
+        "fr": "La commune s'occupe de la vie quotidienne de ses habitants. Elle se charge notamment de vos papiers d'identité, du registre de la population et des personnes qui ont besoin d'argent ou de soutien."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: België (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/belgie"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-010",
+      "objective": "PD2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "gemeente en haar diensten"
+      ],
+      "prompt": {
+        "nl": "Je verhuist. Binnen welke termijn meld je je nieuwe adres bij de gemeente?",
+        "fr": "Vous déménagez. Dans quel délai déclarez-vous votre nouvelle adresse à la commune ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Binnen drie maanden na de verhuizing",
+            "fr": "Dans les trois mois qui suivent le déménagement"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Binnen acht werkdagen",
+            "fr": "Dans les huit jours ouvrables"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Binnen een jaar",
+            "fr": "Dans l'année"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Na je verhuizing heb je acht werkdagen om je nieuwe adres te melden bij de dienst bevolking van je nieuwe woonplaats, ook als je binnen dezelfde gemeente verhuist. Een wijkagent komt controleren of je er echt woont. Daarna laat je je identiteitskaart aanpassen.",
+        "fr": "Après votre déménagement, vous avez huit jours ouvrables pour déclarer votre nouvelle adresse au service de la population de votre nouvelle commune, même si vous déménagez dans la même commune. Un agent de quartier vient vérifier que vous y habitez vraiment. Vous faites ensuite adapter votre carte d'identité."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Adreswijziging",
+          "url": "https://www.belgium.be/nl/huisvesting/verhuizen/adreswijziging"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-011",
+      "objective": "PD2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "OCMW"
+      ],
+      "prompt": {
+        "nl": "Wat is het OCMW?",
+        "fr": "Qu'est-ce que l'OCMW (CPAS) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De dienst die werkzoekenden aan een job en een beroepsopleiding helpt",
+            "fr": "Le service qui aide les demandeurs d'emploi à trouver un emploi et une formation"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De federale dienst voor de pensioenen",
+            "fr": "Le service fédéral des pensions"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een dienst in elke gemeente die mensen in een moeilijke situatie helpt",
+            "fr": "Un service qui, dans chaque commune, aide les personnes en situation difficile"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "OCMW staat voor openbaar centrum voor maatschappelijk welzijn. Elke stad en elke gemeente heeft er een. Het OCMW kan helpen met geld, een woning, gezondheidszorg, werk zoeken en het beheren van je budget.",
+        "fr": "OCMW signifie « openbaar centrum voor maatschappelijk welzijn » (centre public d'action sociale, CPAS). Chaque ville et chaque commune en a un. Il peut aider pour l'argent, le logement, les soins de santé, la recherche d'emploi et la gestion du budget."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Sociale bijstand en sociale huisvesting (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/sociale_bijstand_en_sociale_huisvesting"
+        },
+        {
+          "title": "Vlaanderen.be: Dienstverlening van de OCMW's",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/zorg-vinden/dienstverlening-van-de-openbare-centra-voor-maatschappelijk-welzijn-ocmw"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-012",
+      "objective": "PD2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "sociale hulp"
+      ],
+      "prompt": {
+        "nl": "Wat is het leefloon?",
+        "fr": "Qu'est-ce que le « leefloon » (revenu d'intégration) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een minimuminkomen voor wie onvoldoende bestaansmiddelen heeft",
+            "fr": "Un revenu minimum pour ceux qui n'ont pas assez de moyens d'existence"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het loon dat een jobstudent verdient tijdens de maanden juli en augustus",
+            "fr": "Le salaire qu'un étudiant jobiste gagne pendant les mois de juillet et d'août"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een premie voor wie een huis koopt",
+            "fr": "Une prime pour ceux qui achètent une maison"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Het leefloon is een minimuminkomen voor mensen die over onvoldoende bestaansmiddelen beschikken. Je vraagt het aan bij het OCMW van je gemeente. Een maatschappelijk werker onderzoekt je situatie en het OCMW beslist.",
+        "fr": "Le leefloon est un revenu minimum pour les personnes qui ne disposent pas de moyens d'existence suffisants. Vous le demandez au CPAS (OCMW) de votre commune. Un travailleur social examine votre situation et le CPAS décide."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Leefloon",
+          "url": "https://www.vlaanderen.be/leefloon"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-013",
+      "objective": "PD2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "noodnummers"
+      ],
+      "prompt": {
+        "nl": "Welk nummer bel je in elk land van de Europese Unie voor een ambulance of de brandweer?",
+        "fr": "Quel numéro appelez-vous dans chaque pays de l'Union européenne pour une ambulance ou les pompiers ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "1733",
+            "fr": "1733"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "112",
+            "fr": "112"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "1712",
+            "fr": "1712"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "In elk land van de Europese Unie kun je 112 bellen bij nood aan dringende medische hulp, de brandweer of de politie. In België is dat nummer dag en nacht gratis bereikbaar.",
+        "fr": "Dans chaque pays de l'Union européenne, vous pouvez appeler le 112 pour une aide médicale urgente, les pompiers ou la police. En Belgique, ce numéro est joignable gratuitement jour et nuit."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Noodoproepen",
+          "url": "https://www.vlaanderen.be/noodoproepen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-014",
+      "objective": "PD2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "noodnummers"
+      ],
+      "prompt": {
+        "nl": "Welk nummer bel je in België voor dringende hulp van de politie?",
+        "fr": "Quel numéro appelez-vous en Belgique pour une aide urgente de la police ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "106",
+            "fr": "106"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "102",
+            "fr": "102"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "101",
+            "fr": "101"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Voor dringende politiehulp bel je 101. Voor een ambulance of de brandweer bel je 112. 106 is Tele-Onthaal en 102 is Awel.",
+        "fr": "Pour une aide urgente de la police, appelez le 101. Pour une ambulance ou les pompiers, appelez le 112. Le 106 est Tele-Onthaal et le 102 est Awel."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Noodoproepen",
+          "url": "https://www.vlaanderen.be/noodoproepen"
+        },
+        {
+          "title": "Vlaanderen.be: Openbare hulpdiensten en infolijnen",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/noodhulp/openbare-hulpdiensten-en-infolijnen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-015",
+      "objective": "PD2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "noodnummers"
+      ],
+      "prompt": {
+        "nl": "Je belt een noodnummer. Wat wil de operator zeker van je weten?",
+        "fr": "Vous appelez un numéro d'urgence. Que veut savoir l'opérateur à coup sûr ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De juiste plaats, wat er gebeurd is en of er gewonden zijn",
+            "fr": "Le lieu exact, ce qui s'est passé et s'il y a des blessés"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je rijksregisternummer en de naam van je ziekenfonds",
+            "fr": "Votre numéro de registre national et le nom de votre mutualité"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De naam van je huisarts",
+            "fr": "Le nom de votre médecin généraliste"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Geef de juiste locatie, zeg wat er gebeurd is, of er gewonden zijn en wie je bent. Wacht rustig op antwoord en haak niet in: anders kom je opnieuw achteraan in de wachtrij.",
+        "fr": "Donnez le lieu exact, dites ce qui s'est passé, s'il y a des blessés et qui vous êtes. Attendez calmement la réponse et ne raccrochez pas : sinon vous retournez au début de la file d'attente."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Noodoproepen",
+          "url": "https://www.vlaanderen.be/noodoproepen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-016",
+      "objective": "PD2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "VDAB"
+      ],
+      "prompt": {
+        "nl": "Wat kun je doen zodra je bij de VDAB bent ingeschreven als werkzoekende?",
+        "fr": "Que pouvez-vous faire dès que vous êtes inscrit au VDAB comme demandeur d'emploi ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Je verblijfskaart laten verlengen voor een periode van vijf jaar",
+            "fr": "Faire prolonger votre carte de séjour pour une période de cinq ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Gratis opleidingen volgen en de vacaturedatabank gebruiken",
+            "fr": "Suivre des formations gratuites et consulter les offres d'emploi"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een leefloon aanvragen",
+            "fr": "Demander un revenu d'intégration"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "De VDAB is de Vlaamse dienst voor arbeidsbemiddeling en beroepsopleiding. Als ingeschreven werkzoekende krijg je hulp bij het zoeken naar werk, kun je de vacaturedatabank gebruiken en gratis opleidingen volgen.",
+        "fr": "Le VDAB est le service flamand de l'emploi et de la formation professionnelle. Une fois inscrit comme demandeur d'emploi, vous êtes aidé dans votre recherche, vous pouvez utiliser la banque d'offres d'emploi et suivre gratuitement des formations."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Inschrijving als werkzoekende bij VDAB",
+          "url": "https://www.vlaanderen.be/werken/werk-zoeken/inschrijving-als-werkzoekende-bij-vdab"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-017",
+      "objective": "PD2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+klachten en ombudsman"
+      ],
+      "prompt": {
+        "nl": "Je hebt een probleem met een overheidsdienst en je raakt er zelf niet uit. Bij wie kun je terecht?",
+        "fr": "Vous avez un problème avec un service public et vous n'arrivez pas à le résoudre seul. À qui pouvez-vous vous adresser ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Bij een notaris in je gemeente",
+            "fr": "À un notaire de votre commune"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij de koning",
+            "fr": "Au Roi"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij een ombudsman",
+            "fr": "À un médiateur (ombudsman)"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Heb je een probleem met een overheidsdienst, zoals de gemeente, het OCMW of de belastingdienst, dan kun je contact opnemen met een bemiddelaar. Die wordt ook ombudsman genoemd en helpt bij het vinden van een oplossing.",
+        "fr": "Si vous avez un problème avec un service public, comme la commune, le CPAS ou l'administration fiscale, vous pouvez contacter un médiateur. On l'appelle aussi ombudsman ; il aide à trouver une solution."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Slachtoffer (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/slachtoffer"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-018",
+      "objective": "PD2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "+aangifte bij de politie"
+      ],
+      "prompt": {
+        "nl": "Je bent het slachtoffer van een diefstal. Wat betekent 'aangifte doen'?",
+        "fr": "Vous êtes victime d'un vol. Que signifie « faire une déclaration » (aangifte doen) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Naar de politie gaan, uitleggen wat er gebeurd is en dat laten registreren",
+            "fr": "Aller à la police, expliquer ce qui s'est passé et le faire enregistrer"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Zelf de dader zoeken en bij de politie afleveren",
+            "fr": "Chercher vous-même l'auteur et le livrer à la police"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een brief sturen naar de gemeente",
+            "fr": "Envoyer une lettre à la commune"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Aangifte doen betekent: naar de politie gaan, uitleggen wat er gebeurd is en vragen om je aangifte te registreren. Soms kan dat ook online. De politie stuurt je dossier naar de procureur, die beslist wat ermee gebeurt.",
+        "fr": "Faire une déclaration, c'est aller à la police, expliquer ce qui s'est passé et demander d'enregistrer votre déclaration. C'est parfois possible en ligne. La police envoie votre dossier au procureur, qui décide de la suite."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Slachtoffer (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/slachtoffer"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-019",
+      "objective": "PD3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "digitale sleutels",
+        "itsme"
+      ],
+      "prompt": {
+        "nl": "Wat heb je nodig om je aan te melden bij een onlinedienst van de overheid?",
+        "fr": "De quoi avez-vous besoin pour vous connecter à un service en ligne des autorités ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alleen je e-mailadres",
+            "fr": "Seulement de votre adresse e-mail"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een digitale sleutel, zoals itsme of je eID met kaartlezer",
+            "fr": "D'une clé numérique, comme itsme ou votre eID avec un lecteur de carte"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een brief van de burgemeester",
+            "fr": "D'une lettre du bourgmestre"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Om je aan te melden bij de online overheid moet je eerst je identiteit bevestigen met een digitale sleutel. Voorbeelden zijn de eID met kaartlezer, de app itsme of een beveiligingscode via een mobiele app of sms.",
+        "fr": "Pour vous connecter aux services publics en ligne, vous devez d'abord confirmer votre identité avec une clé numérique. Exemples : l'eID avec un lecteur de carte, l'app itsme ou un code de sécurité reçu par une app mobile ou par SMS."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Aanmelden bij de overheid: Mijn Digitale Sleutels",
+          "url": "https://www.vlaanderen.be/aanmelden-bij-de-overheid-en-digitale-loketten/aanmelden-bij-de-overheid-mijn-digitale-sleutels"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-020",
+      "objective": "PD3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "e-ID"
+      ],
+      "prompt": {
+        "nl": "Wat kun je doen met de chip van je elektronische identiteitskaart (eID)?",
+        "fr": "Que pouvez-vous faire avec la puce de votre carte d'identité électronique (eID) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Gratis bellen naar het buitenland, ook buiten de Europese Unie",
+            "fr": "Téléphoner gratuitement à l'étranger, même hors de l'Union européenne"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Geld afhalen zonder bankkaart",
+            "fr": "Retirer de l'argent sans carte bancaire"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je veilig aanmelden op websites en documenten ondertekenen",
+            "fr": "Vous connecter en sécurité à des sites et signer des documents"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Met je eID kun je je veilig aanmelden op een website, bijvoorbeeld van de belastingen. Volwassenen kunnen er ook documenten elektronisch mee ondertekenen. Die handtekening is even geldig als een handtekening op papier.",
+        "fr": "Avec votre eID, vous pouvez vous connecter en sécurité à un site, par exemple celui des impôts. Les adultes peuvent aussi signer électroniquement des documents. Cette signature a la même valeur qu'une signature sur papier."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Identiteitskaart (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/identiteitskaart"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-021",
+      "objective": "PD3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "websites en apps van de overheid",
+        "e-loket"
+      ],
+      "prompt": {
+        "nl": "Wat is Mijn Burgerprofiel?",
+        "fr": "Qu'est-ce que « Mijn Burgerprofiel » ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Eén plek met je officiële gegevens en je overheidsadministratie",
+            "fr": "Un seul endroit pour vos données officielles et vos démarches administratives"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een sociaal netwerk voor de inwoners van je gemeente",
+            "fr": "Un réseau social pour les habitants de votre commune"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een betaalapp van de banken",
+            "fr": "Une application de paiement des banques"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Mijn Burgerprofiel verzamelt al je officiële gegevens en overheidsadministratie overzichtelijk op één plek. Je gebruikt het via de app van je gemeente, de app Mijn Burgerprofiel of de website. Je kunt er attesten opvragen en je dossiers opvolgen.",
+        "fr": "Mijn Burgerprofiel rassemble toutes vos données officielles et vos démarches administratives en un seul endroit. Vous l'utilisez via l'app de votre commune, l'app Mijn Burgerprofiel ou le site. Vous pouvez y demander des attestations et suivre vos dossiers."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Mijn Burgerprofiel",
+          "url": "https://www.vlaanderen.be/uw-overheid/mijn-burgerprofiel"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-022",
+      "objective": "PD3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "e-loket",
+        "websites en apps van de overheid"
+      ],
+      "prompt": {
+        "nl": "Wat is de eBox?",
+        "fr": "Qu'est-ce que l'eBox ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een pakjesautomaat van de post in je straat, waar je dag en nacht terechtkunt",
+            "fr": "Un distributeur de colis de la poste dans votre rue, accessible jour et nuit"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je persoonlijke, beveiligde digitale brievenbus van de overheid",
+            "fr": "Votre boîte aux lettres numérique personnelle et sécurisée des autorités"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een spaarrekening bij de overheid",
+            "fr": "Un compte d'épargne auprès de l'État"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "In de eBox ontvang je belangrijke documenten van overheidsdiensten digitaal op één plaats. De documenten hebben dezelfde juridische waarde als papieren documenten. Elke burger heeft automatisch een eBox, maar je moet ze eerst activeren.",
+        "fr": "Dans l'eBox, vous recevez en numérique, à un seul endroit, les documents importants des services publics. Ils ont la même valeur juridique que les documents papier. Chaque citoyen a automatiquement une eBox, mais il faut d'abord l'activer."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: De eBox in Mijn Burgerprofiel",
+          "url": "https://www.vlaanderen.be/uw-overheid/mijn-burgerprofiel/de-ebox-in-mijn-burgerprofiel"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-023",
+      "objective": "PD3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "digitale vaardigheden"
+      ],
+      "prompt": {
+        "nl": "Je leest schokkend nieuws op sociale media en twijfelt of het klopt. Wat doe je best?",
+        "fr": "Vous lisez une nouvelle choquante sur les réseaux sociaux et vous doutez qu'elle soit vraie. Que faites-vous de préférence ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het snel delen, zodat iedereen in je omgeving gewaarschuwd is",
+            "fr": "La partager vite, pour que tout votre entourage soit prévenu"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het geloven als er een foto bij staat",
+            "fr": "La croire s'il y a une photo"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het niet delen en het nakijken op betrouwbare websites",
+            "fr": "Ne pas la partager et la vérifier sur des sites fiables"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Desinformatie is valse informatie die iemand bewust verspreidt, vaak op sociale media. Kijk wie de informatie heeft geschreven en zoek ze op twee of drie betrouwbare websites. Twijfel je? Deel de informatie dan niet.",
+        "fr": "La désinformation est une fausse information diffusée exprès, souvent sur les réseaux sociaux. Regardez qui a écrit l'information et cherchez-la sur deux ou trois sites fiables. Vous doutez ? Alors ne la partagez pas."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Desinformatie (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/vereenvoudigde_taal/desinformatie"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "PD-024",
+      "objective": "PD3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "privacy en gegevensbescherming"
+      ],
+      "prompt": {
+        "nl": "Je krijgt een verdacht bericht over je Groeipakket, met een link. Wat doe je?",
+        "fr": "Vous recevez un message suspect au sujet de votre Groeipakket, avec un lien. Que faites-vous ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Niet op de link klikken en zelf naar de officiële website gaan",
+            "fr": "Ne pas cliquer sur le lien et aller vous-même sur le site officiel"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Meteen je bankcode invullen, anders stopt de betaling voor altijd",
+            "fr": "Encoder tout de suite votre code bancaire, sinon le paiement s'arrête"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het bericht doorsturen naar al je contacten",
+            "fr": "Transférer le message à tous vos contacts"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Let op voor phishing: valse berichten waarmee oplichters je gegevens proberen te krijgen. Klik bij twijfel niet op links. Zoek informatie alleen via de officiële website en raadpleeg je dossier via het portaal van je uitbetaler.",
+        "fr": "Attention au phishing (hameçonnage) : de faux messages par lesquels des escrocs essaient d'obtenir vos données. En cas de doute, ne cliquez pas sur les liens. Cherchez l'information uniquement sur le site officiel et consultez votre dossier via le portail de votre organisme de paiement."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vlaams Groeipakket",
+          "url": "https://www.vlaanderen.be/vlaams-groeipakket"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "S'appuie sur un avertissement d'actualité de la page (phishing) : à revérifier à chaque livraison."
+    }
+  ]
+}

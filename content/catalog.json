@@ -88,7 +88,7 @@
       "id": "PD",
       "slug": "publieke-diensten",
       "order": 8,
-      "status": "planned",
+      "status": "ready",
       "title": {
         "nl": "Publieke diensten",
         "fr": "Services publics"
