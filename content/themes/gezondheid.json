@@ -1943,6 +1943,356 @@
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
+    },
+    {
+      "id": "GH-029",
+      "objective": "GH4",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "euthanasie"
+      ],
+      "prompt": {
+        "nl": "Wie kan in België om euthanasie vragen?",
+        "fr": "En Belgique, qui peut demander l'euthanasie ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De familie, in de plaats van de patiënt",
+            "fr": "La famille, à la place du patient"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De arts, zonder de patiënt iets te vragen",
+            "fr": "Le médecin, sans rien demander au patient"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen de patiënt zelf",
+            "fr": "Seulement le patient lui-même"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Euthanasie is een medische handeling waarbij een arts opzettelijk iemands leven beëindigt, op verzoek van die persoon zelf. Het verzoek moet vrijwillig, overwogen en herhaald zijn, zonder druk van buitenaf. Een naaste kan nooit in de plaats van de betrokkene om euthanasie vragen.",
+        "fr": "L'euthanasie est un acte médical par lequel un médecin met intentionnellement fin à la vie d'une personne, à sa propre demande. La demande doit être volontaire, réfléchie et répétée, sans pression extérieure. Un proche ne peut jamais demander l'euthanasie à la place de la personne."
+      },
+      "sources": [
+        {
+          "title": "FOD Volksgezondheid: Euthanasie in België",
+          "url": "https://www.health.belgium.be/nl/themas/gezondheid/jouw-gezondheid/euthanasie/euthanasie-belgie"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GH-030",
+      "objective": "GH4",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "euthanasie"
+      ],
+      "prompt": {
+        "nl": "Een patiënt voldoet aan alle wettelijke voorwaarden en vraagt euthanasie. Is de arts verplicht om dat uit te voeren?",
+        "fr": "Un patient remplit toutes les conditions légales et demande l'euthanasie. Le médecin est-il obligé de la pratiquer ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, een arts is nooit verplicht",
+            "fr": "Non, un médecin n'y est jamais obligé"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, een arts mag dat verzoek niet weigeren",
+            "fr": "Oui, un médecin ne peut pas refuser cette demande"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, als de familie van de patiënt erom vraagt",
+            "fr": "Oui, si la famille du patient le demande"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Euthanasie mag alleen door een arts worden uitgevoerd, volgens een strikte wettelijke procedure. Ook als aan alle voorwaarden is voldaan, is de arts nooit verplicht om euthanasie uit te voeren.",
+        "fr": "L'euthanasie ne peut être pratiquée que par un médecin, selon une procédure légale stricte. Même si toutes les conditions sont réunies, le médecin n'est jamais obligé de pratiquer une euthanasie."
+      },
+      "sources": [
+        {
+          "title": "FOD Volksgezondheid: Euthanasie in België",
+          "url": "https://www.health.belgium.be/nl/themas/gezondheid/jouw-gezondheid/euthanasie/euthanasie-belgie"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GH-031",
+      "objective": "GH4",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "abortus"
+      ],
+      "prompt": {
+        "nl": "Een vrouw wil haar zwangerschap laten afbreken. Heeft ze de toelating van haar echtgenoot of partner nodig?",
+        "fr": "Une femme veut interrompre sa grossesse. A-t-elle besoin de l'autorisation de son mari ou de son partenaire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, haar echtgenoot moet schriftelijk toestemmen",
+            "fr": "Oui, son mari doit donner son accord par écrit"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, de vrouw beslist zelf",
+            "fr": "Non, la femme décide elle-même"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, haar ouders moeten akkoord gaan, ook als ze volwassen is",
+            "fr": "Oui, ses parents doivent être d'accord, même si elle est adulte"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Binnen de wettelijke voorwaarden beslist de vrouw zelf. Ze heeft geen toelating nodig van haar partner, echtgenoot of ouders. De zorgverleners zijn gebonden door het beroepsgeheim.",
+        "fr": "Dans les conditions prévues par la loi, la femme décide elle-même. Elle n'a pas besoin de l'autorisation de son partenaire, de son mari ou de ses parents. Les prestataires de soins sont tenus au secret professionnel."
+      },
+      "sources": [
+        {
+          "title": "FOD Volksgezondheid: Vrijwillige zwangerschapsafbreking",
+          "url": "https://www.health.belgium.be/nl/themas/gezondheid/je-gezondheid/tijdens-na-zwangerschap/vrijwillige-zwangerschapsafbreking"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GH-032",
+      "objective": "GH4",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "abortus"
+      ],
+      "prompt": {
+        "nl": "Tot wanneer kan een vrouw in België haar zwangerschap vrijwillig laten afbreken?",
+        "fr": "Jusqu'à quand une femme peut-elle interrompre volontairement sa grossesse en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Tot op de dag van de geboorte, zonder voorwaarden",
+            "fr": "Jusqu'au jour de la naissance, sans condition"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nooit: het is in België altijd verboden",
+            "fr": "Jamais : c'est toujours interdit en Belgique"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Vóór het einde van de twaalfde week na de bevruchting",
+            "fr": "Avant la fin de la douzième semaine après la conception"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Een vrijwillige zwangerschapsafbreking kan vóór het einde van de twaalfde week na de bevruchting. Later kan het alleen als de gezondheid van de vrouw ernstig in gevaar is of als het kind een ernstige, ongeneeslijke ziekte zal hebben. Er is een wettelijke wachttijd van minstens zes dagen.",
+        "fr": "Une interruption volontaire de grossesse est possible avant la fin de la douzième semaine après la conception. Plus tard, elle n'est possible que si la santé de la femme est gravement menacée ou si l'enfant sera atteint d'une maladie grave et incurable. Un délai d'attente légal d'au moins six jours s'applique."
+      },
+      "sources": [
+        {
+          "title": "FOD Volksgezondheid: Vrijwillige zwangerschapsafbreking",
+          "url": "https://www.health.belgium.be/nl/themas/gezondheid/je-gezondheid/tijdens-na-zwangerschap/vrijwillige-zwangerschapsafbreking"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed. Délai légal à revérifier à chaque livraison."
+    },
+    {
+      "id": "GH-033",
+      "objective": "GH3",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "gezondheidszorg als basisrecht"
+      ],
+      "prompt": {
+        "nl": "Wat zegt de Belgische grondwet over gezondheid?",
+        "fr": "Que dit la Constitution belge sur la santé ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ieder heeft recht op bescherming van de gezondheid en geneeskundige bijstand",
+            "fr": "Chacun a droit à la protection de la santé et à l'aide médicale"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen wie werkt, heeft recht op een arts",
+            "fr": "Seul celui qui travaille a droit à un médecin"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Gezondheidszorg is een gunst van de gemeente",
+            "fr": "Les soins de santé sont une faveur de la commune"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Artikel 23 van de grondwet zegt dat ieder het recht heeft een menswaardig leven te leiden. Daarbij hoort het recht op bescherming van de gezondheid en op geneeskundige bijstand.",
+        "fr": "L'article 23 de la Constitution dit que chacun a le droit de mener une vie conforme à la dignité humaine. Ce droit comprend la protection de la santé et l'aide médicale."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GH-034",
+      "objective": "GH3",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "patiëntenrechten"
+      ],
+      "prompt": {
+        "nl": "Je werkgever belt je huisarts en vraagt waarvoor je in behandeling bent. Wat mag de arts doen?",
+        "fr": "Votre employeur téléphone à votre médecin et demande pourquoi vous êtes en traitement. Que peut faire le médecin ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Alles vertellen, want de werkgever betaalt je loon",
+            "fr": "Tout dire, car l'employeur paie votre salaire"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Niets vertellen zonder jouw toestemming",
+            "fr": "Ne rien dire sans votre autorisation"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je medisch dossier naar de werkgever sturen",
+            "fr": "Envoyer votre dossier médical à l'employeur"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Medische informatie over jou is beschermd door het beroepsgeheim. Zonder je toestemming mag die informatie niet aan derden worden meegedeeld, behalve in de gevallen die de wet bepaalt.",
+        "fr": "Les informations médicales qui vous concernent sont protégées par le secret professionnel. Sans votre autorisation, elles ne peuvent pas être communiquées à des tiers, sauf dans les cas prévus par la loi."
+      },
+      "sources": [
+        {
+          "title": "FOD Volksgezondheid: Je rechten als patiënt",
+          "url": "https://www.health.belgium.be/nl/themas/gezondheid/jouw-gezondheid/jij-patient/je-rechten-patient"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GH-035",
+      "objective": "GH3",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "patiëntenrechten"
+      ],
+      "prompt": {
+        "nl": "Heeft elke patiënt recht op dezelfde kwaliteit van zorg?",
+        "fr": "Chaque patient a-t-il droit à la même qualité de soins ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, de kwaliteit van de zorg hangt af van je geloofsovertuiging of je afkomst",
+            "fr": "Non, la qualité des soins dépend de vos convictions religieuses ou de votre origine"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, alleen wie Belg is, krijgt goede zorg",
+            "fr": "Non, seuls les Belges reçoivent de bons soins"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, zonder onderscheid, bijvoorbeeld op basis van geloof of seksuele geaardheid",
+            "fr": "Oui, sans distinction, par exemple de conviction ou d'orientation sexuelle"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Als patiënt heb je recht op kwaliteitsvolle zorg, zonder onderscheid op basis van bijvoorbeeld sociale status, geloofsovertuiging of seksuele geaardheid.",
+        "fr": "Comme patient, vous avez droit à des soins de qualité, sans distinction fondée par exemple sur votre statut social, vos convictions ou votre orientation sexuelle."
+      },
+      "sources": [
+        {
+          "title": "FOD Volksgezondheid: Je rechten als patiënt",
+          "url": "https://www.health.belgium.be/nl/themas/gezondheid/jouw-gezondheid/jij-patient/je-rechten-patient"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
     }
   ]
 }

@@ -2054,6 +2054,664 @@
       "verifiedOn": "2026-12-24",
       "status": "verified",
       "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-032",
+      "objective": "SL2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "grondrechten in de grondwet"
+      ],
+      "prompt": {
+        "nl": "Een rijke ondernemer en een arbeider begaan dezelfde overtreding. Wat zegt de grondwet?",
+        "fr": "Un riche entrepreneur et un ouvrier commettent la même infraction. Que dit la Constitution ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Wie een hoge functie heeft, krijgt een lichtere straf",
+            "fr": "Celui qui a une haute fonction reçoit une peine plus légère"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Wie meer belastingen betaalt, heeft meer rechten",
+            "fr": "Celui qui paie plus d'impôts a plus de droits"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De Belgen zijn gelijk voor de wet",
+            "fr": "Les Belges sont égaux devant la loi"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Artikel 10 van de grondwet zegt: 'De Belgen zijn gelijk voor de wet.' In de Staat is er geen onderscheid van standen. Dezelfde regels gelden dus voor iedereen.",
+        "fr": "L'article 10 de la Constitution dit : « Les Belges sont égaux devant la loi. » Il n'y a dans l'État aucune distinction d'ordres. Les mêmes règles valent donc pour tous."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-033",
+      "objective": "SL2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "grondrechten in de grondwet"
+      ],
+      "prompt": {
+        "nl": "Kan een rechter in België iemand ter dood veroordelen?",
+        "fr": "Un juge peut-il condamner quelqu'un à mort en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, de doodstraf is afgeschaft",
+            "fr": "Non, la peine de mort est abolie"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, maar alleen voor zeer zware misdrijven",
+            "fr": "Oui, mais seulement pour les crimes très graves"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, als de koning dat goedkeurt",
+            "fr": "Oui, si le Roi l'approuve"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Artikel 14bis van de grondwet zegt: 'De doodstraf is afgeschaft.' Geen enkele rechter kan iemand ter dood veroordelen.",
+        "fr": "L'article 14bis de la Constitution dit : « La peine de mort est abolie. » Aucun juge ne peut condamner quelqu'un à mort."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-034",
+      "objective": "SL2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "grondrechten in de grondwet"
+      ],
+      "prompt": {
+        "nl": "Mag de politie zomaar je woning binnengaan om ze te doorzoeken?",
+        "fr": "La police peut-elle entrer comme elle veut chez vous pour fouiller votre logement ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, de politie mag dat altijd en overal",
+            "fr": "Oui, la police le peut toujours et partout"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, alleen in de gevallen die de wet bepaalt",
+            "fr": "Non, seulement dans les cas prévus par la loi"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, als een buur dat aan de politie vraagt",
+            "fr": "Oui, si un voisin le demande à la police"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Artikel 15 van de grondwet zegt: 'De woning is onschendbaar.' Een huiszoeking kan alleen in de gevallen die de wet bepaalt en in de vorm die ze voorschrijft.",
+        "fr": "L'article 15 de la Constitution dit : « Le domicile est inviolable. » Une perquisition n'est possible que dans les cas prévus par la loi et dans la forme qu'elle prescrit."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-035",
+      "objective": "SL2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "grondrechten in de grondwet"
+      ],
+      "prompt": {
+        "nl": "Mag de overheid vooraf controleren en schrappen wat een krant wil publiceren?",
+        "fr": "Les autorités peuvent-elles contrôler à l'avance et supprimer ce qu'un journal veut publier ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, voor elk artikel dat over politiek of godsdienst gaat",
+            "fr": "Oui, pour chaque article qui parle de politique ou de religion"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, als de burgemeester dat vraagt",
+            "fr": "Oui, si le bourgmestre le demande"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Nee, de drukpers is vrij en censuur is verboden",
+            "fr": "Non, la presse est libre et la censure est interdite"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Artikel 25 van de grondwet zegt: 'De drukpers is vrij; de censuur kan nooit worden ingevoerd.' Journalisten hoeven hun teksten dus niet vooraf te laten goedkeuren.",
+        "fr": "L'article 25 de la Constitution dit : « La presse est libre ; la censure ne pourra jamais être établie. » Les journalistes ne doivent donc pas faire approuver leurs textes à l'avance."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-036",
+      "objective": "SL2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "grondrechten in de grondwet"
+      ],
+      "prompt": {
+        "nl": "Mag je in België samenkomen om vreedzaam je mening te tonen, bijvoorbeeld in een betoging?",
+        "fr": "En Belgique, pouvez-vous vous rassembler pour montrer pacifiquement votre opinion, par exemple dans une manifestation ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, maar in open lucht gelden de politiewetten",
+            "fr": "Oui, mais en plein air les lois de police s'appliquent"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, een betoging is in België altijd en overal verboden",
+            "fr": "Non, une manifestation est toujours et partout interdite en Belgique"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, en buiten zijn er geen regels",
+            "fr": "Oui, et dehors il n'y a aucune règle"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Artikel 26 van de grondwet geeft het recht om vreedzaam en ongewapend te vergaderen. Voor bijeenkomsten in open lucht, zoals een betoging op straat, blijven de politiewetten gelden.",
+        "fr": "L'article 26 de la Constitution donne le droit de s'assembler paisiblement et sans armes. Les rassemblements en plein air, comme une manifestation dans la rue, restent soumis aux lois de police."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-037",
+      "objective": "SL2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "grondrechten in de grondwet"
+      ],
+      "prompt": {
+        "nl": "Je buren nodigen je uit voor een religieuze plechtigheid. Je wil niet meedoen. Wat zegt de grondwet?",
+        "fr": "Vos voisins vous invitent à une cérémonie religieuse. Vous ne voulez pas y participer. Que dit la Constitution ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Je moet meedoen als de meerderheid van de buren dat wil",
+            "fr": "Vous devez participer si la majorité des voisins le veut"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Niemand kan gedwongen worden om deel te nemen",
+            "fr": "Nul ne peut être contraint d'y participer"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je moet meedoen als je in die wijk woont",
+            "fr": "Vous devez participer si vous habitez ce quartier"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Artikel 20 van de grondwet zegt dat niemand kan worden gedwongen om deel te nemen aan handelingen en plechtigheden van een eredienst. Artikel 19 waarborgt de vrijheid van eredienst.",
+        "fr": "L'article 20 de la Constitution dit que nul ne peut être contraint de participer aux actes et aux cérémonies d'un culte. L'article 19 garantit la liberté des cultes."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-038",
+      "objective": "SL2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "grondrechten in de grondwet"
+      ],
+      "prompt": {
+        "nl": "Is de vrijheid om je mening te uiten in België onbeperkt?",
+        "fr": "La liberté d'exprimer son opinion est-elle illimitée en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, je mag altijd alles zeggen zonder gevolgen",
+            "fr": "Oui, on peut toujours tout dire sans conséquence"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, je mag alleen de mening van de regering of de koning herhalen",
+            "fr": "Non, on peut seulement répéter l'opinion du gouvernement ou du Roi"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Nee, wie daarbij een misdrijf pleegt, kan gestraft worden",
+            "fr": "Non, celui qui commet un délit à cette occasion peut être puni"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Artikel 19 van de grondwet waarborgt de vrijheid om op elk gebied je mening te uiten. Maar misdrijven die bij het gebruik van die vrijheid worden gepleegd, kunnen bestraft worden. Aanzetten tot haat is bijvoorbeeld verboden.",
+        "fr": "L'article 19 de la Constitution garantit la liberté de manifester ses opinions en toute matière. Mais les délits commis à l'occasion de l'usage de cette liberté peuvent être punis. L'incitation à la haine est par exemple interdite."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        },
+        {
+          "title": "Unia: 45 jaar Antiracismewet",
+          "url": "https://www.unia.be/nl/actua/45-ans-loi-antiracisme-protection-toujours-essentielle"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-039",
+      "objective": "SL2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "grondrechten in de grondwet",
+        "scheiding der machten"
+      ],
+      "prompt": {
+        "nl": "Van wie gaan volgens de grondwet alle machten uit?",
+        "fr": "Selon la Constitution, de qui émanent tous les pouvoirs ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Van de Natie",
+            "fr": "De la Nation"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Van de koning alleen",
+            "fr": "Du Roi seul"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Van de religieuze leiders",
+            "fr": "Des chefs religieux"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Artikel 33 van de grondwet zegt: 'Alle machten gaan uit van de Natie.' Ze worden uitgeoefend op de manier die de grondwet bepaalt.",
+        "fr": "L'article 33 de la Constitution dit : « Tous les pouvoirs émanent de la Nation. » Ils sont exercés de la manière établie par la Constitution."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-040",
+      "objective": "SL2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "grondrechten in de grondwet"
+      ],
+      "prompt": {
+        "nl": "De politie houdt iemand aan. Wie beslist of die persoon langer vastgehouden wordt?",
+        "fr": "La police arrête quelqu'un. Qui décide si cette personne reste détenue plus longtemps ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De politieagent die de persoon heeft aangehouden",
+            "fr": "Le policier qui a arrêté la personne"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een rechter, met een gemotiveerd bevel",
+            "fr": "Un juge, par une ordonnance motivée"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De burgemeester van de gemeente",
+            "fr": "Le bourgmestre de la commune"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Artikel 12 van de grondwet waarborgt de vrijheid van de persoon. Behalve bij betrapping op heterdaad kan niemand worden aangehouden zonder een met redenen omkleed bevel van een rechter. Dat bevel moet binnen 48 uur worden betekend.",
+        "fr": "L'article 12 de la Constitution garantit la liberté individuelle. Hors le cas de flagrant délit, nul ne peut être arrêté sans une ordonnance motivée d'un juge. Cette ordonnance doit être signifiée dans les 48 heures."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-041",
+      "objective": "SL3",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "sociale zekerheid",
+        "solidariteit via de overheid"
+      ],
+      "prompt": {
+        "nl": "Je wordt ziek of je verliest je werk. Welk recht geeft de grondwet je om menswaardig te leven?",
+        "fr": "Vous tombez malade ou vous perdez votre travail. Quel droit la Constitution vous donne-t-elle pour mener une vie digne ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het recht op een gratis woning van de gemeente waar je woont",
+            "fr": "Le droit à un logement gratuit de la commune où vous habitez"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het recht om geen belastingen meer te betalen",
+            "fr": "Le droit de ne plus payer d'impôts"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het recht op sociale zekerheid en sociale bijstand",
+            "fr": "Le droit à la sécurité sociale et à l'aide sociale"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Artikel 23 van de grondwet zegt dat ieder het recht heeft een menswaardig leven te leiden. Daarbij hoort het recht op sociale zekerheid, bescherming van de gezondheid en sociale, geneeskundige en juridische bijstand.",
+        "fr": "L'article 23 de la Constitution dit que chacun a le droit de mener une vie conforme à la dignité humaine. Ce droit comprend la sécurité sociale, la protection de la santé et l'aide sociale, médicale et juridique."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-042",
+      "objective": "SL4",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "diversiteit in de samenleving",
+        "verbod op discriminatie"
+      ],
+      "prompt": {
+        "nl": "Een kleine groep mensen heeft een andere overtuiging dan de meerderheid. Wat zegt de grondwet?",
+        "fr": "Un petit groupe de personnes a une autre conviction que la majorité. Que dit la Constitution ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Hun rechten en vrijheden zijn ook beschermd",
+            "fr": "Leurs droits et libertés sont aussi protégés"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ze moeten de overtuiging van de meerderheid overnemen",
+            "fr": "Ils doivent adopter la conviction de la majorité"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ze mogen hun overtuiging alleen thuis hebben",
+            "fr": "Ils ne peuvent avoir leur conviction que chez eux"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Artikel 11 van de grondwet zegt dat rechten en vrijheden zonder discriminatie verzekerd moeten worden. De wet waarborgt in het bijzonder de rechten en vrijheden van de ideologische en filosofische minderheden.",
+        "fr": "L'article 11 de la Constitution dit que les droits et libertés doivent être assurés sans discrimination. La loi garantit notamment les droits et libertés des minorités idéologiques et philosophiques."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-043",
+      "objective": "SL4",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "verbod op discriminatie"
+      ],
+      "prompt": {
+        "nl": "Een café weigert twee mannen omdat ze een koppel zijn. Wat zegt de wet?",
+        "fr": "Un café refuse deux hommes parce qu'ils forment un couple. Que dit la loi ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een café mag elke klant weigeren, om gelijk welke reden",
+            "fr": "Un café peut refuser n'importe quel client, pour n'importe quelle raison"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Dat is discriminatie op grond van seksuele oriëntatie en verboden",
+            "fr": "C'est une discrimination fondée sur l'orientation sexuelle, et c'est interdit"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Dat mag, als andere klanten erom vragen",
+            "fr": "C'est permis si d'autres clients le demandent"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Discriminatie is in België bij wet verboden. Seksuele oriëntatie is een beschermd kenmerk, net zoals huidskleur, leeftijd of handicap. Iemand anders behandelen om zo'n kenmerk, zonder geldige reden, is discriminatie.",
+        "fr": "En Belgique, la discrimination est interdite par la loi. L'orientation sexuelle est une caractéristique protégée, comme la couleur de peau, l'âge ou le handicap. Traiter quelqu'un autrement pour une telle caractéristique, sans raison valable, est une discrimination."
+      },
+      "sources": [
+        {
+          "title": "Unia: Wat is discriminatie?",
+          "url": "https://www.unia.be/nl/discriminatie-begrijpen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "SL-044",
+      "objective": "SL4",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "verbod op discriminatie",
+        "diversiteit in de samenleving"
+      ],
+      "prompt": {
+        "nl": "Een fitnessclub weigert iemand als lid, alleen omdat hij een handicap heeft. Mag dat?",
+        "fr": "Un club de fitness refuse une personne comme membre, seulement parce qu'elle a un handicap. Est-ce permis ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, een club kiest vrij wie lid wordt, zonder enige regel",
+            "fr": "Oui, un club choisit librement ses membres, sans aucune règle"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, als de andere leden dat liever hebben",
+            "fr": "Oui, si les autres membres le préfèrent"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Nee, handicap is een beschermd kenmerk",
+            "fr": "Non, le handicap est une caractéristique protégée"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Discriminatie is in België bij wet verboden. Handicap is een beschermd kenmerk. Iemand zonder geldige reden anders behandelen om zijn handicap is discriminatie.",
+        "fr": "En Belgique, la discrimination est interdite par la loi. Le handicap est une caractéristique protégée. Traiter quelqu'un autrement à cause de son handicap, sans raison valable, est une discrimination."
+      },
+      "sources": [
+        {
+          "title": "Unia: Wat is discriminatie?",
+          "url": "https://www.unia.be/nl/discriminatie-begrijpen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
     }
   ]
 }

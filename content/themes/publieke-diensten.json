@@ -1573,6 +1573,106 @@
       "verifiedOn": "2026-12-24",
       "status": "verified",
       "note": "S'appuie sur un avertissement d'actualité de la page (phishing) : à revérifier à chaque livraison."
+    },
+    {
+      "id": "PD-025",
+      "objective": "PD2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "neutraliteit van de overheid"
+      ],
+      "prompt": {
+        "nl": "Een ambtenaar van de gemeente behandelt je aanvraag. Mag hij je anders behandelen omdat je een andere godsdienst hebt?",
+        "fr": "Un agent de la commune traite votre demande. Peut-il vous traiter autrement parce que vous avez une autre religion ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, als de meeste inwoners een andere godsdienst hebben dan jij",
+            "fr": "Oui, si la plupart des habitants ont une autre religion que vous"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, de overheid behandelt iedereen zonder discriminatie",
+            "fr": "Non, les autorités traitent chacun sans discrimination"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, de ambtenaar beslist dat helemaal zelf",
+            "fr": "Oui, l'agent en décide tout seul"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Artikel 11 van de grondwet zegt dat rechten en vrijheden zonder discriminatie verzekerd moeten worden. Artikel 19 waarborgt de vrijheid van eredienst. Een overheidsdienst behandelt iedereen dus op dezelfde manier, wat zijn overtuiging ook is.",
+        "fr": "L'article 11 de la Constitution dit que les droits et libertés doivent être assurés sans discrimination. L'article 19 garantit la liberté des cultes. Un service public traite donc chacun de la même manière, quelle que soit sa conviction."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "PD-026",
+      "objective": "PD3",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "privacy en gegevensbescherming"
+      ],
+      "prompt": {
+        "nl": "Welk recht over je privéleven staat in de Belgische grondwet?",
+        "fr": "Quel droit sur votre vie privée figure dans la Constitution belge ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De overheid mag alles over je privéleven publiceren",
+            "fr": "Les autorités peuvent tout publier sur votre vie privée"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen Belgen ouder dan 65 hebben recht op privacy",
+            "fr": "Seuls les Belges de plus de 65 ans ont droit à la vie privée"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ieder heeft recht op eerbiediging van zijn privéleven en zijn gezinsleven",
+            "fr": "Chacun a droit au respect de sa vie privée et familiale"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Artikel 22 van de grondwet zegt: 'Ieder heeft recht op eerbiediging van zijn privéleven en zijn gezinsleven.' Uitzonderingen kunnen alleen in de gevallen en onder de voorwaarden die de wet bepaalt.",
+        "fr": "L'article 22 de la Constitution dit : « Chacun a droit au respect de sa vie privée et familiale. » Des exceptions ne sont possibles que dans les cas et aux conditions fixés par la loi."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
     }
   ]
 }

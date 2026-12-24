@@ -68,13 +68,12 @@ Les objectifs du cours MO (le « doelenkader » de l'Agentschap Integratie en In
 
 Une notion dont le libellé commence par « + » est un point pratique que nous avons ajouté (par exemple « +Groeipakket »). Elle peut porter des questions, mais elle ne compte jamais dans le taux.
 
-Au 24/12/2026, 39 notions n'ont pas de question. Les raisons :
+Au 24/12/2026, 35 notions n'ont pas de question. Les raisons :
 
 | Raison | Notions |
 | --- | --- |
-| Laissé exprès pour le lot des valeurs, avec relecture de Mohamed | euthanasie, abortus |
 | Traité dans un autre thème, où une question existe déjà | geestelijke gezondheid, mentaal welzijn, hulp bij psychosociale problemen, gezinsplanning (voir Gezin) ; ondersteunende instanties de SL5 (voir Werk, Onderwijs, Publieke diensten) |
-| Pas de fait précis trouvé sur une page officielle pendant la recherche du 24/12/2026 : recherche à reprendre | les 32 autres : par exemple papier en karton, glas, restafval, woningtypes, tandarts, hygiëne, uitzendwerk, Stebo, CKG, meertaligheid, dekolonisatie, neutraliteit van de overheid |
+| Pas de fait précis trouvé sur une page officielle pendant la recherche du 24/12/2026 : recherche à reprendre | les 30 autres : par exemple papier en karton, glas, restafval, woningtypes, tandarts, hygiëne, uitzendwerk, Stebo, CKG, meertaligheid, dekolonisatie, dialoog |
 
 On n'écrit pas une question sans source pour faire monter le taux. Une notion sans source reste dans la liste jusqu'à ce qu'une page officielle soit trouvée.
 

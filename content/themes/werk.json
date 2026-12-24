@@ -25,7 +25,8 @@
         "inkomen",
         "pensioen",
         "vakantiegeld",
-        "werkloosheidsuitkering"
+        "werkloosheidsuitkering",
+        "+vrije keuze van beroep"
       ]
     },
     {
@@ -1674,6 +1675,206 @@
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
+    },
+    {
+      "id": "WE-027",
+      "objective": "WE2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "discriminatie op het werk"
+      ],
+      "prompt": {
+        "nl": "Een werkgever weigert een sollicitant alleen omdat hij 55 jaar is. Wat zegt de wet?",
+        "fr": "Un employeur refuse un candidat seulement parce qu'il a 55 ans. Que dit la loi ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Leeftijd is een beschermd kenmerk: zonder geldige reden is dat discriminatie",
+            "fr": "L'âge est une caractéristique protégée : sans raison valable, c'est une discrimination"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een werkgever mag altijd de jongste kandidaat kiezen, zonder enige uitleg of reden",
+            "fr": "Un employeur peut toujours choisir le candidat le plus jeune, sans aucune explication ni raison"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Vanaf 50 jaar heb je geen recht meer op werk",
+            "fr": "À partir de 50 ans, on n'a plus droit au travail"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Discriminatie is in België bij wet verboden. Leeftijd is een beschermd kenmerk, net zoals huidskleur, seksuele oriëntatie of handicap. Iemand zonder geldige reden anders behandelen om zijn leeftijd is discriminatie.",
+        "fr": "En Belgique, la discrimination est interdite par la loi. L'âge est une caractéristique protégée, comme la couleur de peau, l'orientation sexuelle ou le handicap. Traiter quelqu'un autrement à cause de son âge, sans raison valable, est une discrimination."
+      },
+      "sources": [
+        {
+          "title": "Unia: Wat is discriminatie?",
+          "url": "https://www.unia.be/nl/discriminatie-begrijpen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "WE-028",
+      "objective": "WE1",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "+vrije keuze van beroep"
+      ],
+      "prompt": {
+        "nl": "Je familie wil dat je een bepaald beroep kiest. Wat zegt de grondwet?",
+        "fr": "Votre famille veut que vous choisissiez un métier précis. Que dit la Constitution ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Je vader kiest je beroep tot je 30 jaar bent",
+            "fr": "Votre père choisit votre métier jusqu'à vos 30 ans, sauf si vous êtes marié"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je hebt recht op de vrije keuze van je beroep",
+            "fr": "Vous avez droit au libre choix de votre activité professionnelle"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De gemeente wijst je een beroep toe",
+            "fr": "La commune vous attribue un métier"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Artikel 23 van de grondwet noemt het recht op arbeid en op de vrije keuze van beroepsarbeid. Het noemt ook het recht op billijke arbeidsvoorwaarden en een billijke beloning.",
+        "fr": "L'article 23 de la Constitution cite le droit au travail et au libre choix d'une activité professionnelle. Il cite aussi le droit à des conditions de travail et à une rémunération équitables."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "WE-029",
+      "objective": "WE2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "vakbond"
+      ],
+      "prompt": {
+        "nl": "Mogen werknemers in België lid worden van een vakbond?",
+        "fr": "En Belgique, les travailleurs peuvent-ils devenir membres d'un syndicat ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, dat is verboden voor werknemers in de privésector",
+            "fr": "Non, c'est interdit aux travailleurs du secteur privé"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen als hun werkgever daarvoor toestemming geeft",
+            "fr": "Seulement si leur employeur donne son autorisation"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, de grondwet waarborgt het recht van vereniging",
+            "fr": "Oui, la Constitution garantit le droit d'association"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Artikel 27 van de grondwet waarborgt het recht van vereniging. Artikel 23 noemt het recht op informatie, overleg en collectief onderhandelen. Werknemers mogen dus vrij lid worden van een vakbond.",
+        "fr": "L'article 27 de la Constitution garantit le droit de s'associer. L'article 23 cite le droit d'information, de consultation et de négociation collective. Les travailleurs peuvent donc librement devenir membres d'un syndicat."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "WE-030",
+      "objective": "WE2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "discriminatie op het werk"
+      ],
+      "prompt": {
+        "nl": "Een werkgever betaalt een vrouw minder dan een man voor hetzelfde werk, alleen omdat ze een vrouw is. Mag dat?",
+        "fr": "Un employeur paie une femme moins qu'un homme pour le même travail, seulement parce que c'est une femme. Est-ce permis ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, dat is discriminatie op grond van geslacht",
+            "fr": "Non, c'est une discrimination fondée sur le sexe"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, de werkgever beslist vrij over elk loon, zonder regels",
+            "fr": "Oui, l'employeur décide librement de chaque salaire, sans règles"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, als de vrouw getrouwd is",
+            "fr": "Oui, si la femme est mariée"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "De Genderwet verbiedt elke vorm van discriminatie op grond van iemands geslacht. Discriminatie is altijd verboden, of de werkgever nu de bedoeling heeft om te discrimineren of niet.",
+        "fr": "La loi Genre (Genderwet) interdit toute forme de discrimination fondée sur le sexe. La discrimination est toujours interdite, que l'employeur ait ou non l'intention de discriminer."
+      },
+      "sources": [
+        {
+          "title": "Instituut voor de gelijkheid van vrouwen en mannen: Een discriminatievrije toegang tot werk",
+          "url": "https://igvm-iefh.belgium.be/sites/default/files/129_-_toegang_tot_werk_sollicitanten.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
     }
   ]
 }

@@ -64,3 +64,22 @@ def test_coverage_report_in_the_repository_is_up_to_date(content: ValidationResu
     assert report.read_text(encoding="utf-8") == coverage.report_file(content), (
         "lancer : python -m mo_content coverage --write"
     )
+
+
+def values_questions(content: ValidationResult) -> list[dict]:
+    return [
+        question
+        for theme in content.themes.values()
+        for question in theme["questions"]
+        if question["kind"] == "values" and is_shipped(question)
+    ]
+
+
+def test_the_values_lot_has_sixty_questions(content: ValidationResult) -> None:
+    assert len(values_questions(content)) >= 60
+
+
+def test_an_unreviewed_values_question_asks_for_the_review(content: ValidationResult) -> None:
+    for question in values_questions(content):
+        if question["status"] != "reviewed":
+            assert "à relire par Mohamed" in question.get("note", ""), question["id"]

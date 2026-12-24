@@ -8,7 +8,7 @@ MO Trainer est une app indépendante. Elle n'a aucun lien avec le gouvernement f
 
 | Étape | Période | Contenu | État |
 | --- | --- | --- | --- |
-| Cadrage | 28/12/2026 au 3/1/2027 | Dépôt, CI, format du contenu, les 11 thèmes en néerlandais et en français, maquettes du lot 1 | Livré le 24/12/2026. Reste : relecture de Mohamed, lot des 60 questions de valeurs |
+| Cadrage | 28/12/2026 au 3/1/2027 | Dépôt, CI, format du contenu, les 11 thèmes en néerlandais et en français, maquettes du lot 1 | Livré le 24/12/2026. Reste : relecture de Mohamed |
 | Lot 1 | 4/1 au 10/1/2027 | Quiz par thème | À faire |
 | Lot 2 | 11/1 au 24/1/2027 | Simulation d'examen | À faire |
 | Lot 3 | 25/1 au 7/2/2027 | Achat unique et arabe | À faire |
@@ -17,7 +17,7 @@ MO Trainer est une app indépendante. Elle n'a aucun lien avec le gouvernement f
 
 Le détail de chaque lot est dans le plan (lien en bas de page).
 
-Au 24/12/2026, lint, tests (110), validation et build passent en local et dans GitHub Actions : les workflows `contenu.yml` et `liens.yml` sont verts sur `main`.
+Au 24/12/2026, lint, tests (112), validation et build passent en local et dans GitHub Actions : les workflows `contenu.yml` et `liens.yml` sont verts sur `main`.
 
 ## Ce que contient le dépôt
 
@@ -51,30 +51,29 @@ python -m ruff check . && python -m ruff format --check .
 
 ## Contenu livré au 24/12/2026
 
-Les 11 thèmes du cours, en néerlandais et en français : 300 questions et 49 fiches. Chaque question cite la page officielle où le fait a été lu le 24/12/2026.
+Les 11 thèmes du cours, en néerlandais et en français : 334 questions et 49 fiches, dont 60 questions de valeurs. Chaque question cite la page officielle où le fait a été lu le 24/12/2026.
 
 | Thème | Fiches | Questions |
 | --- | ---: | ---: |
-| Stad en land | 5 | 31 |
-| Verblijfssituatie | 4 | 23 |
-| Gezin | 4 | 28 |
-| Werk | 4 | 26 |
+| Stad en land | 5 | 44 |
+| Verblijfssituatie | 4 | 24 |
+| Gezin | 4 | 34 |
+| Werk | 4 | 30 |
 | Wonen | 6 | 35 |
-| Gezondheid | 6 | 28 |
-| Onderwijs | 5 | 32 |
-| Publieke diensten | 4 | 24 |
+| Gezondheid | 6 | 35 |
+| Onderwijs | 5 | 33 |
+| Publieke diensten | 4 | 26 |
 | Mobiliteit | 5 | 27 |
 | Consumptie | 3 | 25 |
 | Vrije tijd | 3 | 21 |
 
-Chaque question dit quelles notions des objectifs officiels elle couvre. 247 notions sur 286 ont au moins une question (86 %). Les 39 notions sans question sont listées dans [content/COUVERTURE.md](content/COUVERTURE.md), et [content/README.md](content/README.md) dit pourquoi elles manquent.
+Chaque question dit quelles notions des objectifs officiels elle couvre. 251 notions sur 286 ont au moins une question (88 %). Les 35 notions sans question sont listées dans [content/COUVERTURE.md](content/COUVERTURE.md), et [content/README.md](content/README.md) dit pourquoi elles manquent.
 
 Ce qui n'est pas encore fait :
 
-- Le lot de 60 questions de valeurs. 26 questions de valeurs existent déjà dans les thèmes. L'euthanasie et l'avortement attendent ce lot et la relecture de Mohamed.
 - Les règles propres à Bruxelles (`scope: BRU`).
 - L'anglais et l'arabe.
-- La relecture de Mohamed : aucune question n'a encore le statut `reviewed`.
+- La relecture de Mohamed : aucune question n'a encore le statut `reviewed`. Les 60 questions de valeurs portent toutes la note « à relire par Mohamed » ; l'euthanasie et l'avortement en font partie (GH-029 à GH-032).
 
 Contrôle des liens du 24/12/2026 par `liens.yml` : 205 adresses, 202 répondent, aucune n'a disparu. Trois sont à ouvrir à la main, parce que le site refuse le robot ou ne répond pas : deux pages de senate.be (SL-004, SL-005) et un PDF d'opgroeien.be (GH-018). Le premier run avait trouvé trois pages disparues ; leurs faits ont été relus sur les pages actuelles et les sources remplacées.
 

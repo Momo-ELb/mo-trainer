@@ -1489,6 +1489,56 @@
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
+    },
+    {
+      "id": "VS-024",
+      "objective": "VE2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "rechten en plichten"
+      ],
+      "prompt": {
+        "nl": "Je bent geen Belg en woont in België. Beschermt de grondwet jou ook?",
+        "fr": "Vous n'êtes pas belge et vous habitez en Belgique. La Constitution vous protège-t-elle aussi ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, ook vreemdelingen in België worden door de grondwet beschermd",
+            "fr": "Oui, les étrangers en Belgique sont aussi protégés par la Constitution"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, de grondwet beschermt alleen wie in België geboren is",
+            "fr": "Non, la Constitution protège seulement ceux qui sont nés en Belgique"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen na vijf jaar wettig verblijf",
+            "fr": "Seulement après cinq ans de séjour légal"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Artikel 191 van de grondwet zegt dat iedere vreemdeling die zich op het grondgebied van België bevindt, de bescherming geniet die aan personen en aan goederen wordt verleend. De wet kan wel uitzonderingen bepalen.",
+        "fr": "L'article 191 de la Constitution dit que tout étranger qui se trouve sur le territoire de la Belgique jouit de la protection accordée aux personnes et aux biens. La loi peut toutefois prévoir des exceptions."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
     }
   ]
 }

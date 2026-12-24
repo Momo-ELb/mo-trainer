@@ -2044,6 +2044,57 @@
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
+    },
+    {
+      "id": "ON-033",
+      "objective": "VO2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "leerplicht",
+        "rol van de ouders"
+      ],
+      "prompt": {
+        "nl": "Ouders willen hun dochter van 14 jaar thuishouden om in het huishouden te helpen. Mag dat?",
+        "fr": "Des parents veulent garder leur fille de 14 ans à la maison pour aider au ménage. Est-ce permis ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, de leerplicht geldt voor alle kinderen van 5 tot 18 jaar",
+            "fr": "Non, l'obligation scolaire vaut pour tous les enfants de 5 à 18 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, voor meisjes stopt de leerplicht al op de leeftijd van 12 jaar",
+            "fr": "Oui, pour les filles l'obligation scolaire s'arrête déjà à l'âge de 12 ans"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, de ouders beslissen daar helemaal vrij over",
+            "fr": "Oui, les parents en décident tout à fait librement"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "In België is er leerplicht voor alle kinderen van 5 tot 18 jaar. Dat geldt voor meisjes en voor jongens. Een kind thuishouden voor het huishouden mag dus niet.",
+        "fr": "En Belgique, l'obligation scolaire (leerplicht) vaut pour tous les enfants de 5 à 18 ans, filles et garçons. Garder un enfant à la maison pour le ménage n'est donc pas permis."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Leerplicht van 5 tot 18 jaar",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/leerplicht/leerplicht-van-5-tot-18-jaar"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
     }
   ]
 }

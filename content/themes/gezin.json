@@ -1868,6 +1868,316 @@
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified"
+    },
+    {
+      "id": "GE-029",
+      "objective": "GE2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "gelijkheid van vrouwen en mannen"
+      ],
+      "prompt": {
+        "nl": "Kan een vrouw in België burgemeester of minister worden?",
+        "fr": "En Belgique, une femme peut-elle devenir bourgmestre ou ministre ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, die functies zijn in België alleen voor mannen bedoeld",
+            "fr": "Non, ces fonctions sont réservées aux hommes en Belgique"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Alleen als haar echtgenoot akkoord gaat",
+            "fr": "Seulement si son mari est d'accord"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ja, de grondwet waarborgt de gelijkheid van vrouwen en mannen",
+            "fr": "Oui, la Constitution garantit l'égalité des femmes et des hommes"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Artikel 10 van de grondwet waarborgt de gelijkheid van vrouwen en mannen. Artikel 11bis zegt dat de wet hun de gelijke uitoefening van hun rechten en vrijheden waarborgt en hun gelijke toegang tot verkozen en openbare mandaten bevordert.",
+        "fr": "L'article 10 de la Constitution garantit l'égalité des femmes et des hommes. L'article 11bis dit que la loi leur garantit l'égal exercice de leurs droits et libertés et favorise leur égal accès aux mandats électifs et publics."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-030",
+      "objective": "GE1",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "echtscheiding"
+      ],
+      "prompt": {
+        "nl": "Je wil scheiden, maar je echtgenoot gaat niet akkoord. Kun je toch een echtscheiding vragen?",
+        "fr": "Vous voulez divorcer, mais votre conjoint n'est pas d'accord. Pouvez-vous quand même demander le divorce ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, op grond van onherstelbare ontwrichting",
+            "fr": "Oui, pour cause de désunion irrémédiable"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, zonder akkoord van je echtgenoot kan dat nooit",
+            "fr": "Non, sans l'accord de votre conjoint, c'est impossible"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen als je familie haar toestemming geeft",
+            "fr": "Seulement si votre famille donne son autorisation"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Er zijn twee vormen van echtscheiding. Zijn jullie het over alles eens, dan kies je voor echtscheiding door onderlinge toestemming. Zijn jullie het niet eens, dan kan de echtscheiding op grond van onherstelbare ontwrichting gevraagd worden.",
+        "fr": "Il existe deux formes de divorce. Si vous êtes d'accord sur tout, vous choisissez le divorce par consentement mutuel. Si vous n'êtes pas d'accord, le divorce pour cause de désunion irrémédiable (onherstelbare ontwrichting) peut être demandé."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Echtscheiding",
+          "url": "https://www.vlaanderen.be/gezin/samenwonen-huwen-en-scheiden/scheiden/echtscheiding"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-031",
+      "objective": "GE3",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "intrafamiliaal geweld"
+      ],
+      "prompt": {
+        "nl": "Een man slaat zijn partner thuis en zegt: 'Dat is een privézaak.' Wat zegt de Belgische wet?",
+        "fr": "Un homme frappe sa partenaire à la maison et dit : « C'est une affaire privée. » Que dit la loi belge ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Binnen het gezin mag de man beslissen",
+            "fr": "Dans la famille, c'est l'homme qui décide"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Partnergeweld is een strafbaar feit",
+            "fr": "La violence entre partenaires est une infraction"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Het is alleen strafbaar buiten de woning",
+            "fr": "C'est punissable seulement en dehors du logement"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Geweld binnen een relatie is strafbaar, binnen of buiten het huwelijk. Je hebt recht op een leven zonder geweld, wat je verblijfssituatie ook is.",
+        "fr": "La violence dans un couple est punissable, dans le mariage ou en dehors. Vous avez droit à une vie sans violence, quelle que soit votre situation de séjour."
+      },
+      "sources": [
+        {
+          "title": "Instituut voor de gelijkheid van vrouwen en mannen: Wet- en regelgeving over partnergeweld",
+          "url": "https://igvm-iefh.belgium.be/nl/themas/geweld/ex-partnergeweld/wet-en-regelgeving"
+        },
+        {
+          "title": "Brochure 'Migrant en slachtoffer van partnergeweld' (op igvm-iefh.belgium.be)",
+          "url": "https://igvm-iefh.belgium.be/sites/default/files/downloads/cire_vc_nl_web_dec2015.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-032",
+      "objective": "GE3",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "kinderrechten",
+        "bescherming tegen geweld en misbruik"
+      ],
+      "prompt": {
+        "nl": "Welk recht geeft de Belgische grondwet aan elk kind?",
+        "fr": "Quel droit la Constitution belge donne-t-elle à chaque enfant ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het recht om vanaf 12 jaar voltijds te werken",
+            "fr": "Le droit de travailler à temps plein dès 12 ans"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Het recht om zelf te kiezen of het naar school gaat",
+            "fr": "Le droit de choisir lui-même s'il va à l'école"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Respect voor zijn morele, lichamelijke, geestelijke en seksuele integriteit",
+            "fr": "Le respect de son intégrité morale, physique, psychique et sexuelle"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Artikel 22bis van de grondwet zegt: 'Elk kind heeft recht op eerbiediging van zijn morele, lichamelijke, geestelijke en seksuele integriteit.'",
+        "fr": "L'article 22bis de la Constitution dit : « Chaque enfant a droit au respect de son intégrité morale, physique, psychique et sexuelle. »"
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-033",
+      "objective": "GE3",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "kinderrechten"
+      ],
+      "prompt": {
+        "nl": "Er wordt een beslissing genomen die een kind aangaat. Telt de mening van het kind?",
+        "fr": "On prend une décision qui concerne un enfant. L'avis de l'enfant compte-t-il ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, er wordt rekening mee gehouden volgens zijn leeftijd",
+            "fr": "Oui, on en tient compte selon son âge"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Nee, een kind heeft in België geen recht op een eigen mening",
+            "fr": "Non, un enfant n'a pas le droit d'avoir un avis en Belgique"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen als het kind ouder is dan 18 jaar",
+            "fr": "Seulement si l'enfant a plus de 18 ans"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Artikel 22bis van de grondwet zegt dat elk kind het recht heeft zijn mening te uiten in alle aangelegenheden die het aangaan. Met die mening wordt rekening gehouden in overeenstemming met zijn leeftijd en zijn onderscheidingsvermogen.",
+        "fr": "L'article 22bis de la Constitution dit que chaque enfant a le droit de s'exprimer sur toute question qui le concerne. Son opinion est prise en considération, eu égard à son âge et à son discernement."
+      },
+      "sources": [
+        {
+          "title": "Kamer van volksvertegenwoordigers: De Belgische Grondwet (juli 2026)",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/2026-0484_-_sjd_grondwet_nl_202607_webversie_drukversie.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "GE-034",
+      "objective": "GE4",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "seksuele vrijheid",
+        "lichamelijke integriteit"
+      ],
+      "prompt": {
+        "nl": "Is gedwongen seks binnen het huwelijk strafbaar in België?",
+        "fr": "Les relations sexuelles forcées dans le mariage sont-elles punissables en Belgique ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Nee, getrouwde partners kunnen elkaar niets weigeren",
+            "fr": "Non, des époux ne peuvent rien se refuser l'un à l'autre"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, verkrachting is ook binnen het huwelijk strafbaar",
+            "fr": "Oui, le viol est punissable aussi dans le mariage"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen als het koppel al gescheiden is",
+            "fr": "Seulement si le couple est déjà divorcé"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Geweld binnen een relatie is strafbaar, binnen of buiten het huwelijk. Een wet van 1989 bestraft uitdrukkelijk verkrachting binnen het huwelijk. Niemand mag je tot seks dwingen, ook je echtgenoot niet.",
+        "fr": "La violence dans un couple est punissable, dans le mariage ou en dehors. Une loi de 1989 punit expressément le viol dans le mariage. Personne ne peut vous forcer à avoir des relations sexuelles, pas même votre conjoint."
+      },
+      "sources": [
+        {
+          "title": "Instituut voor de gelijkheid van vrouwen en mannen: Wet- en regelgeving over partnergeweld",
+          "url": "https://igvm-iefh.belgium.be/nl/themas/geweld/ex-partnergeweld/wet-en-regelgeving"
+        },
+        {
+          "title": "Brochure 'Migrant en slachtoffer van partnergeweld' (op igvm-iefh.belgium.be)",
+          "url": "https://igvm-iefh.belgium.be/sites/default/files/downloads/cire_vc_nl_web_dec2015.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
     }
   ]
 }

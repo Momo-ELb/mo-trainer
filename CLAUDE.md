@@ -69,11 +69,12 @@ Chaque lot se termine avec des tests unitaires, d'intégration, de spécificatio
 
 ## Contenu : où on en est
 
-- Prêts : les 11 thèmes, en néerlandais et en français, 300 questions et 49 fiches, vérifiés le 24/12/2026. 20 questions par thème est un minimum.
-- Couverture : chaque objectif liste ses notions officielles (`topics`), chaque question et chaque fiche dit lesquelles elle couvre. 247 notions sur 286 ont une question. Les notions sans question sont dans `content/COUVERTURE.md`, les raisons dans `content/README.md`. Après tout changement du contenu : `python -m mo_content coverage --write` (un test échoue si le fichier n'est pas à jour).
+- Prêts : les 11 thèmes, en néerlandais et en français, 334 questions et 49 fiches, vérifiés le 24/12/2026. 20 questions par thème est un minimum.
+- Lot de valeurs : 60 questions `values`, réparties dans les thèmes. Les droits fondamentaux viennent du texte de la Constitution (brochure de la Chambre, édition juillet 2026), le reste du SPF Santé publique, de l'Institut pour l'égalité des femmes et des hommes et d'Unia. Un test échoue s'il y en a moins de 60 ou si une question non relue n'a pas la note pour Mohamed.
+- Couverture : chaque objectif liste ses notions officielles (`topics`), chaque question et chaque fiche dit lesquelles elle couvre. 251 notions sur 286 ont une question. Les notions sans question sont dans `content/COUVERTURE.md`, les raisons dans `content/README.md`. Après tout changement du contenu : `python -m mo_content coverage --write` (un test échoue si le fichier n'est pas à jour).
 - Une notion dont le libellé commence par « + » est un point pratique ajouté par nous. Elle peut porter des questions, elle ne compte jamais dans le taux.
-- À écrire : le lot de 60 questions de valeurs (26 existent déjà dans les thèmes), l'anglais et l'arabe.
-- Laissés pour le lot des valeurs, avec relecture de Mohamed : euthanasie et avortement (objectif GH4).
+- À écrire : l'anglais et l'arabe.
+- Sujets les plus sensibles, à relire en premier par Mohamed : euthanasie et avortement (GH-029 à GH-032), violences dans le couple (GE-031, GE-034).
 - Les règles propres à Bruxelles (`scope: BRU`) ne sont pas encore écrites : les thèmes donnent les règles flamandes et fédérales.
 - Aucune question n'a encore le statut `reviewed`. Mohamed relit les questions de valeurs et un quart des autres.
 - À revérifier à chaque livraison : les questions qui portent une `note`.
