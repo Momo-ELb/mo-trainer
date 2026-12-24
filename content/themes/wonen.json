@@ -156,10 +156,6 @@
           "url": "https://www.vlaanderen.be/huurwaarborg"
         },
         {
-          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
-          "url": "https://publicaties.vlaanderen.be/view-file/74813"
-        },
-        {
           "title": "Vlaanderen.be: Tijdens de huurovereenkomst",
           "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/tijdens-de-huurovereenkomst"
         }
@@ -235,16 +231,24 @@
       ],
       "sources": [
         {
-          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
-          "url": "https://publicaties.vlaanderen.be/view-file/74813"
-        },
-        {
           "title": "Vlaanderen.be: Het huurcontract eindigen of opzeggen",
           "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/het-huurcontract-eindigen-of-opzeggen"
         },
         {
           "title": "Vlaanderen.be: Een huis of appartement verhuren op de privémarkt",
           "url": "https://www.vlaanderen.be/een-huis-of-appartement-verhuren"
+        },
+        {
+          "title": "Vlaanderen.be: De huurprijs",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/de-huurprijs"
+        },
+        {
+          "title": "Vlaanderen.be: Tijdens de huurovereenkomst",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/tijdens-de-huurovereenkomst"
+        },
+        {
+          "title": "Vlaanderen.be: Voor u een woning huurt of verhuurt",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/voor-u-een-woning-huurt-of-verhuurt"
         }
       ],
       "verifiedOn": "2026-12-24",
@@ -733,8 +737,8 @@
       },
       "sources": [
         {
-          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
-          "url": "https://publicaties.vlaanderen.be/view-file/74813"
+          "title": "Vlaanderen.be: Een woninghuurovereenkomst sluiten",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/een-woninghuurovereenkomst-sluiten"
         }
       ],
       "verifiedOn": "2026-12-24",
@@ -1028,8 +1032,8 @@
       },
       "sources": [
         {
-          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
-          "url": "https://publicaties.vlaanderen.be/view-file/74813"
+          "title": "Vlaanderen.be: De huurprijs",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/de-huurprijs"
         }
       ],
       "verifiedOn": "2026-12-24",
@@ -1077,8 +1081,8 @@
       },
       "sources": [
         {
-          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
-          "url": "https://publicaties.vlaanderen.be/view-file/74813"
+          "title": "Vlaanderen.be: Tijdens de huurovereenkomst",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/tijdens-de-huurovereenkomst"
         }
       ],
       "verifiedOn": "2026-12-24",
@@ -1130,8 +1134,8 @@
           "url": "https://www.vlaamsmensenrechteninstituut.be/geschillenkamer/oordelen/verhuurder-discrimineerde-door-een-huurwoning-niet-te-willen-verhuren-aan"
         },
         {
-          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
-          "url": "https://publicaties.vlaanderen.be/view-file/74813"
+          "title": "Vlaanderen.be: Voor u een woning huurt of verhuurt",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/voor-u-een-woning-huurt-of-verhuurt"
         }
       ],
       "verifiedOn": "2026-12-24",
@@ -1180,8 +1184,8 @@
       },
       "sources": [
         {
-          "title": "Vlaamse overheid: brochure Het Vlaams Woninghuurdecreet",
-          "url": "https://publicaties.vlaanderen.be/view-file/74813"
+          "title": "Vlaanderen.be: Voor u een woning huurt of verhuurt",
+          "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/voor-u-een-woning-huurt-of-verhuurt"
         }
       ],
       "verifiedOn": "2026-12-24",

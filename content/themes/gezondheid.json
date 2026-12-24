@@ -186,8 +186,8 @@
       "points": [
         {
           "text": {
-            "nl": "Buiten de uren van je huisarts ga je naar de huisarts van wacht. In veel gemeenten bel je 1733.",
-            "fr": "En dehors des heures de votre médecin, vous allez chez le médecin de garde. Dans beaucoup de communes, vous appelez le 1733."
+            "nl": "Buiten de uren van je huisarts contacteer je de huisarts van wacht. De huisartsenwachtdienst heeft het nummer 1733.",
+            "fr": "En dehors des heures de votre médecin, vous contactez le médecin de garde. Le service de garde des médecins généralistes a le numéro 1733."
           },
           "term": {
             "nl": "de huisarts van wacht",
@@ -217,10 +217,6 @@
       ],
       "sources": [
         {
-          "title": "Healthy Belgium: The number 1733",
-          "url": "https://healthybelgium.be/en/key-data-in-healthcare/emergency-medical-and-psychosocial-assistance/organisation/the-number-1733"
-        },
-        {
           "title": "Socialsecurity.be: Terugbetaling van medische kosten",
           "url": "https://www.socialsecurity.be/citizen/nl/gezondheid/terugbetaling-van-medische-kosten"
         },
@@ -231,6 +227,10 @@
         {
           "title": "Vlaamse overheid: folder over het basisvaccinatieschema",
           "url": "https://publicaties.vlaanderen.be/view-file/86371"
+        },
+        {
+          "title": "Vlaanderen.be: Openbare hulpdiensten en infolijnen",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/noodhulp/openbare-hulpdiensten-en-infolijnen"
         }
       ],
       "verifiedOn": "2026-12-24",
@@ -864,18 +864,18 @@
       ],
       "answer": "a",
       "explanation": {
-        "nl": "Buiten de uren van je huisarts ga je naar de huisarts van wacht. In veel gemeenten bereik je die via het nummer 1733. Elders bel je een lokaal wachtnummer.",
-        "fr": "En dehors des heures de votre médecin, vous vous adressez au médecin généraliste de garde (huisarts van wacht). Dans beaucoup de communes, vous le joignez au numéro 1733. Ailleurs, vous appelez un numéro de garde local."
+        "nl": "Buiten de uren van je huisarts contacteer je de huisarts van wacht. De huisartsenwachtdienst heeft het nummer 1733.",
+        "fr": "En dehors des heures de votre médecin, vous contactez le médecin généraliste de garde (huisarts van wacht). Le service de garde des médecins généralistes a le numéro 1733."
       },
       "sources": [
         {
-          "title": "Healthy Belgium: The number 1733",
-          "url": "https://healthybelgium.be/en/key-data-in-healthcare/emergency-medical-and-psychosocial-assistance/organisation/the-number-1733"
+          "title": "Vlaanderen.be: Openbare hulpdiensten en infolijnen",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/noodhulp/openbare-hulpdiensten-en-infolijnen"
         }
       ],
       "verifiedOn": "2026-12-24",
       "status": "verified",
-      "note": "La source donne la couverture au 01/06/2021 (503 communes). À revérifier à chaque livraison."
+      "note": "En 2021, le 1733 ne couvrait pas encore toutes les communes (ancienne source disparue) et une réforme était en discussion en 2026. À revérifier à chaque livraison."
     },
     {
       "id": "GH-008",
