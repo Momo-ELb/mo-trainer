@@ -1,0 +1,1629 @@
+{
+  "$schema": "../schema/theme.schema.json",
+  "schemaVersion": 1,
+  "id": "WE",
+  "slug": "werk",
+  "title": {
+    "nl": "Werk",
+    "fr": "Travail"
+  },
+  "summary": {
+    "nl": "Werk zoeken, je contract, je rechten en plichten, en zelfstandig werken.",
+    "fr": "Chercher du travail, votre contrat, vos droits et devoirs, et le travail indépendant."
+  },
+  "objectives": [
+    {
+      "id": "WE1",
+      "title": {
+        "nl": "De waarde van werk",
+        "fr": "La valeur du travail"
+      },
+      "topics": [
+        "werkervaring",
+        "taal oefenen",
+        "netwerk",
+        "inkomen",
+        "pensioen",
+        "vakantiegeld",
+        "werkloosheidsuitkering"
+      ]
+    },
+    {
+      "id": "WE2",
+      "title": {
+        "nl": "Informatie over werk",
+        "fr": "S'informer sur le travail"
+      },
+      "topics": [
+        "VDAB",
+        "Actiris",
+        "RVA",
+        "vakbond",
+        "uitzendkantoor",
+        "OCMW",
+        "Hulpkas voor Werkloosheidsuitkeringen",
+        "Stebo",
+        "Unia",
+        "zoekkanalen",
+        "statuut van zelfstandige",
+        "legaal werk en zwartwerk",
+        "voltijds en deeltijds werk",
+        "uitzendwerk en vast werk",
+        "bediende en arbeider",
+        "contract van bepaalde en onbepaalde duur",
+        "discriminatie op het werk"
+      ]
+    },
+    {
+      "id": "WE3",
+      "title": {
+        "nl": "Loopbaankeuzes",
+        "fr": "Choix de carrière"
+      },
+      "topics": [
+        "knelpuntberoepen",
+        "EVC",
+        "erkenning van diploma's",
+        "solliciteren",
+        "ondernemingsloket",
+        "sociaal verzekeringsfonds"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "WE-L01",
+      "objective": "WE1",
+      "topics": [
+        "inkomen",
+        "pensioen",
+        "vakantiegeld",
+        "werkloosheidsuitkering"
+      ],
+      "title": {
+        "nl": "Waarom werken?",
+        "fr": "Pourquoi travailler ?"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Wie legaal werkt, bouwt rechten op: pensioen, vakantiegeld en een inkomen bij ziekte of werkloosheid.",
+            "fr": "En travaillant légalement, vous vous constituez des droits : pension, pécule de vacances et revenu en cas de maladie ou de chômage."
+          },
+          "term": {
+            "nl": "het recht",
+            "fr": "le droit"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een werkloosheidsuitkering krijg je als je een tijd in loondienst hebt gewerkt en je werk verliest.",
+            "fr": "Vous recevez une allocation de chômage si vous avez travaillé un temps comme salarié et que vous perdez votre emploi."
+          },
+          "term": {
+            "nl": "de werkloosheidsuitkering",
+            "fr": "l'allocation de chômage"
+          }
+        },
+        {
+          "text": {
+            "nl": "De RVA beslist of je recht hebt op die uitkering.",
+            "fr": "L'ONEM (RVA) décide si vous y avez droit."
+          },
+          "term": {
+            "nl": "de uitkering",
+            "fr": "l'allocation"
+          }
+        },
+        {
+          "text": {
+            "nl": "Het wettelijk pensioen is de eerste pijler. De overheid organiseert het.",
+            "fr": "La pension légale est le premier pilier. L'État l'organise."
+          },
+          "term": {
+            "nl": "het pensioen",
+            "fr": "la pension"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Werkloosheidsuitkering",
+          "url": "https://www.vlaanderen.be/werkloosheidsuitkering"
+        },
+        {
+          "title": "Vlaanderen.be: Pensioen",
+          "url": "https://www.vlaanderen.be/werken/pensioen"
+        },
+        {
+          "title": "Vlaanderen.be: Vakantie en vakantiegeld",
+          "url": "https://www.vlaanderen.be/werken/loon-en-voordelen/vakantie-en-vakantiegeld"
+        },
+        {
+          "title": "Vlaanderen.be: Zwartwerk en sociale fraude",
+          "url": "https://www.vlaanderen.be/werken/zwartwerk-en-sociale-fraude"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-L02",
+      "objective": "WE2",
+      "topics": [
+        "VDAB",
+        "Actiris",
+        "zoekkanalen",
+        "Hulpkas voor Werkloosheidsuitkeringen",
+        "vakbond"
+      ],
+      "title": {
+        "nl": "Werk zoeken",
+        "fr": "Chercher du travail"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Zoek je werk? Schrijf je zo snel mogelijk in bij de VDAB. In Brussel is dat Actiris.",
+            "fr": "Vous cherchez du travail ? Inscrivez-vous le plus vite possible au VDAB. À Bruxelles, c'est Actiris."
+          },
+          "term": {
+            "nl": "de werkzoekende",
+            "fr": "le demandeur d'emploi"
+          }
+        },
+        {
+          "text": {
+            "nl": "Inschrijven kan online via Mijn Loopbaan of op het gratis nummer 0800 30 700.",
+            "fr": "L'inscription se fait en ligne via Mijn Loopbaan ou au numéro gratuit 0800 30 700."
+          },
+          "term": {
+            "nl": "de inschrijving",
+            "fr": "l'inscription"
+          }
+        },
+        {
+          "text": {
+            "nl": "De VDAB verwacht dat je actief werk zoekt en naar afspraken komt.",
+            "fr": "Le VDAB attend que vous cherchiez activement du travail et que vous veniez aux rendez-vous."
+          },
+          "term": {
+            "nl": "de afspraak",
+            "fr": "le rendez-vous"
+          }
+        },
+        {
+          "text": {
+            "nl": "Je uitkering vraag je aan via je vakbond of via de Hulpkas voor Werkloosheidsuitkeringen.",
+            "fr": "Vous demandez votre allocation par votre syndicat ou par la Hulpkas voor Werkloosheidsuitkeringen."
+          },
+          "term": {
+            "nl": "de vakbond",
+            "fr": "le syndicat"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Inschrijving als werkzoekende bij VDAB",
+          "url": "https://www.vlaanderen.be/werken/werk-zoeken/inschrijving-als-werkzoekende-bij-vdab"
+        },
+        {
+          "title": "Vlaanderen.be: Begeleiding bij het zoeken van de juiste baan",
+          "url": "https://www.vlaanderen.be/begeleiding-bij-het-zoeken-van-de-juiste-baan"
+        },
+        {
+          "title": "Vlaanderen.be: Werkloosheidsuitkering",
+          "url": "https://www.vlaanderen.be/werkloosheidsuitkering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-L03",
+      "objective": "WE2",
+      "topics": [
+        "legaal werk en zwartwerk",
+        "contract van bepaalde en onbepaalde duur",
+        "bediende en arbeider"
+      ],
+      "title": {
+        "nl": "Je contract",
+        "fr": "Votre contrat"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "In je arbeidsovereenkomst staan de afspraken over loon, arbeidsduur en functie.",
+            "fr": "Votre contrat de travail fixe les accords sur le salaire, la durée du travail et la fonction."
+          },
+          "term": {
+            "nl": "de arbeidsovereenkomst",
+            "fr": "le contrat de travail"
+          }
+        },
+        {
+          "text": {
+            "nl": "Je tekent het contract ten laatste wanneer je begint te werken, in twee exemplaren.",
+            "fr": "Vous signez le contrat au plus tard quand vous commencez à travailler, en deux exemplaires."
+          },
+          "term": {
+            "nl": "ondertekenen",
+            "fr": "signer"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een contract kan van onbepaalde duur zijn of een einddatum hebben.",
+            "fr": "Un contrat peut être à durée indéterminée ou avoir une date de fin."
+          },
+          "term": {
+            "nl": "de onbepaalde duur",
+            "fr": "la durée indéterminée"
+          }
+        },
+        {
+          "text": {
+            "nl": "Bij zwartwerk ben je niet verzekerd en bouw je geen rechten op.",
+            "fr": "Dans le travail au noir, vous n'êtes pas assuré et vous ne vous constituez aucun droit."
+          },
+          "term": {
+            "nl": "het zwartwerk",
+            "fr": "le travail au noir"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Arbeidsovereenkomst",
+          "url": "https://www.vlaanderen.be/werken/werk-zoeken/arbeidsovereenkomst"
+        },
+        {
+          "title": "Vlaanderen.be: Zwartwerk en sociale fraude",
+          "url": "https://www.vlaanderen.be/werken/zwartwerk-en-sociale-fraude"
+        },
+        {
+          "title": "Vlaanderen.be: Vakantie en vakantiegeld",
+          "url": "https://www.vlaanderen.be/werken/loon-en-voordelen/vakantie-en-vakantiegeld"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-L04",
+      "objective": "WE3",
+      "topics": [
+        "knelpuntberoepen",
+        "EVC",
+        "ondernemingsloket",
+        "sociaal verzekeringsfonds"
+      ],
+      "title": {
+        "nl": "Je loopbaan kiezen",
+        "fr": "Choisir votre carrière"
+      },
+      "points": [
+        {
+          "text": {
+            "nl": "Voor een knelpuntberoep vinden werkgevers moeilijk kandidaten. De kansen op werk zijn er groot.",
+            "fr": "Pour un métier en pénurie (knelpuntberoep), les employeurs trouvent difficilement des candidats. Les chances d'emploi y sont grandes."
+          },
+          "term": {
+            "nl": "het knelpuntberoep",
+            "fr": "le métier en pénurie"
+          }
+        },
+        {
+          "text": {
+            "nl": "Met een EVC-traject laat je je werkervaring officieel erkennen.",
+            "fr": "Avec un trajet EVC, vous faites reconnaître officiellement votre expérience."
+          },
+          "term": {
+            "nl": "de ervaring",
+            "fr": "l'expérience"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een nieuwe onderneming schrijft zich in bij een erkend ondernemingsloket.",
+            "fr": "Une nouvelle entreprise s'inscrit auprès d'un guichet d'entreprises agréé."
+          },
+          "term": {
+            "nl": "het ondernemingsloket",
+            "fr": "le guichet d'entreprises"
+          }
+        },
+        {
+          "text": {
+            "nl": "Een zelfstandige sluit zich aan bij een sociaal verzekeringsfonds en betaalt zelf sociale bijdragen.",
+            "fr": "Un indépendant s'affilie à une caisse d'assurances sociales et paie lui-même ses cotisations."
+          },
+          "term": {
+            "nl": "de zelfstandige",
+            "fr": "l'indépendant"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Knelpuntberoep",
+          "url": "https://www.vlaanderen.be/werken/opleiding-op-de-werkplek/als-werkzoekende-een-opleiding-volgen/knelpuntberoep"
+        },
+        {
+          "title": "Vlaanderen.be: EVC-trajecten",
+          "url": "https://www.vlaanderen.be/evc-trajecten"
+        },
+        {
+          "title": "Vlaanderen.be: Starten met een onderneming",
+          "url": "https://www.vlaanderen.be/economie-en-ondernemen/een-eigen-zaak-starten/starten-met-een-onderneming"
+        },
+        {
+          "title": "Vlaanderen.be: Sociale bijdragen betalen als zelfstandige",
+          "url": "https://www.vlaanderen.be/economie-en-ondernemen/een-eigen-zaak-starten/sociale-bijdragen-betalen-als-zelfstandige"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ],
+  "questions": [
+    {
+      "id": "WE-001",
+      "objective": "WE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "werkloosheidsuitkering"
+      ],
+      "prompt": {
+        "nl": "Wie beslist of je recht hebt op een werkloosheidsuitkering?",
+        "fr": "Qui décide si vous avez droit à une allocation de chômage ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De VDAB",
+            "fr": "Le VDAB"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De RVA",
+            "fr": "L'ONEM (RVA)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je vroegere werkgever",
+            "fr": "Votre ancien employeur"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Je uitbetalingsinstelling (je vakbond of de Hulpkas voor Werkloosheidsuitkeringen) maakt je dossier en bezorgt het aan de RVA. De RVA beslist dan of je recht hebt op een uitkering.",
+        "fr": "Votre organisme de paiement (votre syndicat ou la Hulpkas voor Werkloosheidsuitkeringen) constitue votre dossier et le transmet à l'ONEM (RVA). L'ONEM décide ensuite si vous avez droit à une allocation."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Werkloosheidsuitkering",
+          "url": "https://www.vlaanderen.be/werkloosheidsuitkering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-002",
+      "objective": "WE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "werkloosheidsuitkering"
+      ],
+      "prompt": {
+        "nl": "Wanneer kun je een werkloosheidsuitkering krijgen?",
+        "fr": "Quand pouvez-vous recevoir une allocation de chômage ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Zodra je in België aankomt en binnen de maand geen werk hebt gevonden",
+            "fr": "Dès votre arrivée en Belgique, si vous n'avez pas trouvé de travail après un mois"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Als je als zelfstandige stopt",
+            "fr": "Si vous arrêtez votre activité d'indépendant"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Als je een tijd in loondienst hebt gewerkt en je werk verliest",
+            "fr": "Si vous avez travaillé un temps comme salarié et que vous perdez votre emploi"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Je kunt een werkloosheidsuitkering krijgen als je voldoende dagen in loondienst hebt gewerkt. Werk als zelfstandige telt niet mee. Je moet ingeschreven zijn als werkzoekende. Neem je zelf ontslag, dan heb je meestal geen recht. De uitkering is meestal beperkt in de tijd.",
+        "fr": "Vous pouvez recevoir une allocation de chômage si vous avez travaillé assez de jours comme salarié. Le travail comme indépendant ne compte pas. Vous devez être inscrit comme demandeur d'emploi. Si vous démissionnez vous-même, vous n'y avez généralement pas droit. L'allocation est le plus souvent limitée dans le temps."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Werkloosheidsuitkering",
+          "url": "https://www.vlaanderen.be/werkloosheidsuitkering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Règles du chômage réformées en 2025-2026 (durée limitée) : à revérifier à chaque livraison."
+    },
+    {
+      "id": "WE-003",
+      "objective": "WE1",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "pensioen"
+      ],
+      "prompt": {
+        "nl": "Wat is het wettelijk pensioen?",
+        "fr": "Qu'est-ce que la pension légale ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Het pensioen dat de overheid organiseert: de eerste pijler",
+            "fr": "La pension organisée par l'État : le premier pilier"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een spaarplan dat je zelf bij je bank afsluit",
+            "fr": "Un plan d'épargne que vous concluez vous-même à votre banque"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een premie van je werkgever als je ontslagen wordt",
+            "fr": "Une prime de votre employeur en cas de licenciement"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "België kent drie pensioenpijlers. De eerste is het wettelijk pensioen, georganiseerd door de overheid. De tweede is het aanvullend pensioen via je werk. De derde is wat je zelf spaart, bijvoorbeeld met pensioensparen.",
+        "fr": "La Belgique connaît trois piliers de pension. Le premier est la pension légale, organisée par l'État. Le deuxième est la pension complémentaire liée au travail. Le troisième est ce que vous épargnez vous-même, par exemple avec l'épargne-pension."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Pensioen",
+          "url": "https://www.vlaanderen.be/werken/pensioen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Réforme des pensions 2025-2029 en cours : à revérifier à chaque livraison."
+    },
+    {
+      "id": "WE-004",
+      "objective": "WE1",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "inkomen",
+        "pensioen",
+        "vakantiegeld"
+      ],
+      "prompt": {
+        "nl": "Welke rechten bouw je op als je legaal werkt?",
+        "fr": "Quels droits vous constituez-vous en travaillant légalement ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Geen enkel recht tijdens de eerste tien jaar",
+            "fr": "Aucun droit pendant les dix premières années"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Rechten op pensioen, vakantiegeld en een inkomen bij ziekte",
+            "fr": "Des droits à la pension, au pécule de vacances et à un revenu en cas de maladie"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Alleen het recht op een bedrijfswagen",
+            "fr": "Seulement le droit à une voiture de société"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Wie in het zwart werkt, heeft geen recht op vakantiegeld of pensioenopbouw en valt zonder inkomen bij ziekte, werkloosheid of een ongeval. Wie legaal werkt, is via zijn bijdragen wel sociaal verzekerd.",
+        "fr": "Celui qui travaille au noir n'a pas droit au pécule de vacances ni à la constitution d'une pension, et reste sans revenu en cas de maladie, de chômage ou d'accident. Celui qui travaille légalement est assuré socialement grâce à ses cotisations."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Zwartwerk en sociale fraude",
+          "url": "https://www.vlaanderen.be/werken/zwartwerk-en-sociale-fraude"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "WE-005",
+      "objective": "WE1",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "werkervaring",
+        "taal oefenen",
+        "netwerk"
+      ],
+      "prompt": {
+        "nl": "Waarom is werk ook belangrijk voor je leven in België, naast je loon?",
+        "fr": "Pourquoi le travail est-il aussi important pour votre vie en Belgique, en plus du salaire ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Omdat je dan geen belastingen meer moet betalen op je inkomen",
+            "fr": "Parce que vous ne devez alors plus payer d'impôts sur vos revenus, quels qu'ils soient"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Omdat werken verplicht is voor iedereen",
+            "fr": "Parce que travailler est obligatoire pour tout le monde"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je doet ervaring op, oefent Nederlands en leert mensen kennen",
+            "fr": "Vous gagnez de l'expérience, pratiquez le néerlandais et rencontrez des gens"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Werk geeft meer dan een inkomen. Je doet werkervaring op, je oefent de taal en je bouwt een netwerk uit. Dat helpt je om mee te doen in de samenleving.",
+        "fr": "Le travail apporte plus qu'un revenu. Vous acquérez de l'expérience professionnelle, vous pratiquez la langue et vous construisez un réseau. Cela vous aide à participer à la société."
+      },
+      "sources": [
+        {
+          "title": "Agentschap Integratie en Inburgering: Onderwijsdoelen maatschappelijke oriëntatie",
+          "url": "https://www.integratie-inburgering.be/sites/default/files/2024-06/20240617_Onderwijsdoelen%20MO.pdf"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "WE-006",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "VDAB"
+      ],
+      "prompt": {
+        "nl": "Je woont in Vlaanderen en verliest je werk. Waar schrijf je je in als werkzoekende?",
+        "fr": "Vous habitez en Flandre et vous perdez votre emploi. Où vous inscrivez-vous comme demandeur d'emploi ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Bij de VDAB",
+            "fr": "Au VDAB"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij Actiris",
+            "fr": "Chez Actiris"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij de RSZ",
+            "fr": "À l'ONSS (RSZ)"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Je schrijft je in bij de dienst van de regio waar je woont: de VDAB in het Vlaamse Gewest, Actiris in Brussel, Forem in Wallonië. Doe dat zo snel mogelijk: pas na je inschrijving krijg je hulp bij het zoeken naar werk.",
+        "fr": "Vous vous inscrivez auprès du service de la région où vous habitez : le VDAB en Région flamande, Actiris à Bruxelles, le Forem en Wallonie. Faites-le le plus vite possible : l'aide à la recherche d'emploi ne commence qu'après l'inscription."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Inschrijving als werkzoekende bij VDAB",
+          "url": "https://www.vlaanderen.be/werken/werk-zoeken/inschrijving-als-werkzoekende-bij-vdab"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-007",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "Actiris"
+      ],
+      "prompt": {
+        "nl": "Je woont in Brussel en zoekt werk. Bij welke dienst schrijf je je in?",
+        "fr": "Vous habitez à Bruxelles et vous cherchez du travail. Auprès de quel service vous inscrivez-vous ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Bij de VDAB",
+            "fr": "Au VDAB flamand"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij Actiris",
+            "fr": "Chez Actiris"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij Forem",
+            "fr": "Au Forem"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Wie in het Brussels Hoofdstedelijk Gewest woont, schrijft zich in bij Actiris, via de website of in een kantoor. Wie in Vlaanderen woont, gaat naar de VDAB.",
+        "fr": "Les habitants de la Région de Bruxelles-Capitale s'inscrivent chez Actiris, sur le site ou dans une agence. Ceux qui habitent en Flandre vont au VDAB."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Inschrijving als werkzoekende bij VDAB",
+          "url": "https://www.vlaanderen.be/werken/werk-zoeken/inschrijving-als-werkzoekende-bij-vdab"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-008",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "VDAB"
+      ],
+      "prompt": {
+        "nl": "Wat verwacht de VDAB van jou als werkzoekende?",
+        "fr": "Qu'attend le VDAB de vous comme demandeur d'emploi ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Dat je elke job aanvaardt, ook zonder contract of loon",
+            "fr": "Que vous acceptiez n'importe quel emploi, même sans contrat ni salaire"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Dat je elke maand inschrijvingsgeld betaalt",
+            "fr": "Que vous payiez chaque mois un droit d'inscription"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Dat je actief werk zoekt en naar je afspraken komt",
+            "fr": "Que vous cherchiez activement du travail et veniez à vos rendez-vous"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De VDAB verwacht dat je actief werk zoekt, ingaat op interessante werk- of opleidingsaanbiedingen en komt opdagen voor een gesprek of opleiding. Werk je onvoldoende mee, dan kan dat gevolgen hebben voor je werkloosheidsuitkering.",
+        "fr": "Le VDAB attend que vous cherchiez activement du travail, que vous répondiez aux offres d'emploi ou de formation intéressantes et que vous vous présentiez aux entretiens ou formations. Si vous ne collaborez pas assez, cela peut avoir des conséquences pour votre allocation de chômage."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Inschrijving als werkzoekende bij VDAB",
+          "url": "https://www.vlaanderen.be/werken/werk-zoeken/inschrijving-als-werkzoekende-bij-vdab"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-009",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "zoekkanalen"
+      ],
+      "prompt": {
+        "nl": "Hoe kun je je online inschrijven bij de VDAB?",
+        "fr": "Comment pouvez-vous vous inscrire en ligne au VDAB ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Via Mijn Loopbaan",
+            "fr": "Via Mijn Loopbaan"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Via Tax-on-web (MyMinfin)",
+            "fr": "Via Tax-on-web (MyMinfin)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Via MyPension",
+            "fr": "Via MyPension"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Mijn Loopbaan is je persoonlijke account op de website van de VDAB. Je kunt je er inschrijven als werkzoekende. Inschrijven kan ook op het gratis nummer 0800 30 700. Als werkzoekende kun je de vacaturedatabank gebruiken en gratis opleidingen volgen.",
+        "fr": "Mijn Loopbaan est votre compte personnel sur le site du VDAB. Vous pouvez vous y inscrire comme demandeur d'emploi. L'inscription est aussi possible au numéro gratuit 0800 30 700. Comme demandeur d'emploi, vous pouvez utiliser la banque d'offres d'emploi et suivre gratuitement des formations."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Inschrijving als werkzoekende bij VDAB",
+          "url": "https://www.vlaanderen.be/werken/werk-zoeken/inschrijving-als-werkzoekende-bij-vdab"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-010",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "Hulpkas voor Werkloosheidsuitkeringen",
+        "vakbond"
+      ],
+      "prompt": {
+        "nl": "Je bent geen lid van een vakbond. Via welke instelling vraag je je werkloosheidsuitkering aan?",
+        "fr": "Vous n'êtes pas membre d'un syndicat. Par quelle institution demandez-vous votre allocation de chômage ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Via het OCMW van de gemeente waar je ingeschreven bent",
+            "fr": "Par le CPAS (OCMW) de la commune où vous êtes inscrit"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Via de Hulpkas voor Werkloosheidsuitkeringen",
+            "fr": "Par la Hulpkas voor Werkloosheidsuitkeringen"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Via je ziekenfonds",
+            "fr": "Par votre mutualité"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Je gaat naar je uitbetalingsinstelling: je vakbond, of de Hulpkas voor Werkloosheidsuitkeringen als je niet bij een vakbond bent aangesloten. Neem je ontslagdocument (C4) mee.",
+        "fr": "Vous vous adressez à votre organisme de paiement : votre syndicat, ou la Hulpkas voor Werkloosheidsuitkeringen (caisse auxiliaire, CAPAC en français) si vous n'êtes pas affilié à un syndicat. Emportez votre document de licenciement (C4)."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Werkloosheidsuitkering",
+          "url": "https://www.vlaanderen.be/werkloosheidsuitkering"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-011",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "legaal werk en zwartwerk"
+      ],
+      "prompt": {
+        "nl": "Wat is zwartwerk?",
+        "fr": "Qu'est-ce que le travail au noir (zwartwerk) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Werk dat je alleen 's nachts, in het weekend of op feestdagen doet",
+            "fr": "Un travail fait seulement la nuit, le week-end ou les jours fériés"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Werk met een contract van bepaalde duur",
+            "fr": "Un travail avec un contrat à durée déterminée"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Werk dat niet wordt aangegeven, zonder bijdragen en belastingen",
+            "fr": "Un travail non déclaré, sans cotisations ni impôts"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Zwartwerk is niet-aangegeven arbeid. Werknemer en werkgever betalen geen sociale bijdragen en belastingen. De werknemer is niet aangegeven bij de sociale zekerheid en dus niet sociaal verzekerd.",
+        "fr": "Le travail au noir est un travail non déclaré. Ni le travailleur ni l'employeur ne paient de cotisations sociales et d'impôts. Le travailleur n'est pas déclaré à la sécurité sociale et n'est donc pas assuré."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Zwartwerk en sociale fraude",
+          "url": "https://www.vlaanderen.be/werken/zwartwerk-en-sociale-fraude"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-012",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "legaal werk en zwartwerk"
+      ],
+      "prompt": {
+        "nl": "Je werkt in het zwart en je baas betaalt je loon niet. Wat is je probleem?",
+        "fr": "Vous travaillez au noir et votre patron ne paie pas votre salaire. Quel est votre problème ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Je hebt geen contract en dus geen bewijs dat je er gewerkt hebt",
+            "fr": "Vous n'avez pas de contrat, donc aucune preuve d'avoir travaillé"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Geen: de sociale zekerheid betaalt je loon in zijn plaats, zonder dat je iets moet bewijzen",
+            "fr": "Aucun : la sécurité sociale paie votre salaire à sa place, sans rien vous demander"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Geen: de politie betaalt het uit",
+            "fr": "Aucun : la police vous le verse"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Zonder contract is er geen juridisch bewijs dat je voor je werkgever hebt gewerkt. Betaalt hij niet, dan heb je geen verweer. Ook de werkgever riskeert zware boetes en zelfs gevangenisstraf.",
+        "fr": "Sans contrat, il n'y a aucune preuve juridique que vous avez travaillé pour votre employeur. S'il ne paie pas, vous n'avez aucun recours. L'employeur risque aussi de lourdes amendes et même la prison."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Zwartwerk en sociale fraude",
+          "url": "https://www.vlaanderen.be/werken/zwartwerk-en-sociale-fraude"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-013",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "contract van bepaalde en onbepaalde duur"
+      ],
+      "prompt": {
+        "nl": "Welke arbeidsovereenkomst heeft geen einddatum?",
+        "fr": "Quel contrat de travail n'a pas de date de fin ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een overeenkomst van bepaalde duur",
+            "fr": "Un contrat à durée déterminée"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een overeenkomst van onbepaalde duur",
+            "fr": "Un contrat à durée indéterminée"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een vervangingsovereenkomst voor een zieke collega",
+            "fr": "Un contrat de remplacement d'un collègue malade"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Een arbeidsovereenkomst kan gesloten zijn voor onbepaalde tijd, tot een vooraf bepaalde einddatum, voor een duidelijk omschreven werk of als vervanging.",
+        "fr": "Un contrat de travail peut être conclu pour une durée indéterminée, jusqu'à une date de fin fixée à l'avance, pour un travail nettement défini ou pour un remplacement."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Arbeidsovereenkomst",
+          "url": "https://www.vlaanderen.be/werken/werk-zoeken/arbeidsovereenkomst"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-014",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "legaal werk en zwartwerk"
+      ],
+      "prompt": {
+        "nl": "Wanneer moet je arbeidsovereenkomst ten laatste ondertekend zijn?",
+        "fr": "Quand votre contrat de travail doit-il être signé au plus tard ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Na je eerste maand, samen met je eerste loonfiche",
+            "fr": "Après le premier mois, avec votre première fiche de paie"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Binnen het eerste jaar",
+            "fr": "Dans la première année"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Op het moment dat je begint te werken",
+            "fr": "Au moment où vous commencez à travailler"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Een arbeidsovereenkomst wordt ten laatste ondertekend op het moment van de indiensttreding, in twee exemplaren: één voor de werkgever en één voor de werknemer. Erin staan de afspraken over loon, arbeidsduur en functie.",
+        "fr": "Un contrat de travail se signe au plus tard au moment de l'entrée en service, en deux exemplaires : un pour l'employeur et un pour le travailleur. Il contient les accords sur le salaire, la durée du travail et la fonction."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Arbeidsovereenkomst",
+          "url": "https://www.vlaanderen.be/werken/werk-zoeken/arbeidsovereenkomst"
+        },
+        {
+          "title": "Belgium.be: Arbeidsovereenkomsten",
+          "url": "https://www.belgium.be/nl/werk/arbeidscontract"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-015",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "bediende en arbeider"
+      ],
+      "prompt": {
+        "nl": "Wie betaalt het vakantiegeld van een arbeider?",
+        "fr": "Qui paie le pécule de vacances d'un ouvrier (arbeider) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "De Rijksdienst voor Jaarlijkse Vakantie of een vakantiefonds",
+            "fr": "L'Office national des vacances annuelles (RJV) ou une caisse de vacances"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De werkgever, samen met het loon van de maand december",
+            "fr": "L'employeur, avec le salaire du mois de décembre"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De VDAB",
+            "fr": "Le VDAB"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Voor een bediende betaalt de werkgever het vakantiegeld. Voor een arbeider gebeurt dat door de Rijksdienst voor Jaarlijkse Vakantie (RJV) of een bijzonder vakantiefonds.",
+        "fr": "Pour un employé (bediende), l'employeur paie le pécule de vacances. Pour un ouvrier, c'est l'Office national des vacances annuelles (RJV) ou une caisse spéciale de vacances."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Vakantie en vakantiegeld",
+          "url": "https://www.vlaanderen.be/werken/loon-en-voordelen/vakantie-en-vakantiegeld"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-016",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "statuut van zelfstandige"
+      ],
+      "prompt": {
+        "nl": "Je komt van buiten de Europese Unie en wil als zelfstandige werken. Wat heb je nodig?",
+        "fr": "Vous venez d'un pays hors Union européenne et voulez travailler comme indépendant. De quoi avez-vous besoin ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een diploma van een Belgische universiteit of hogeschool",
+            "fr": "D'un diplôme d'une université ou d'une haute école belge"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een verblijfsvergunning en een beroepskaart",
+            "fr": "D'un titre de séjour et d'une carte professionnelle"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een attest van de VDAB",
+            "fr": "D'une attestation du VDAB"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Burgers van de Europese Unie, Liechtenstein, Noorwegen, IJsland en Zwitserland kunnen zonder belemmering een onderneming starten. Kom je uit een ander land, dan heb je een verblijfsvergunning en een beroepskaart nodig.",
+        "fr": "Les citoyens de l'Union européenne, du Liechtenstein, de Norvège, d'Islande et de Suisse peuvent lancer une entreprise sans obstacle. Si vous venez d'un autre pays, il vous faut un titre de séjour et une carte professionnelle (beroepskaart)."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Starten met een onderneming",
+          "url": "https://www.vlaanderen.be/economie-en-ondernemen/een-eigen-zaak-starten/starten-met-een-onderneming"
+        },
+        {
+          "title": "Belgium.be: Werken in België (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/komen_werken_belgie"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-017",
+      "objective": "WE2",
+      "kind": "values",
+      "scope": "BE",
+      "topics": [
+        "discriminatie op het werk",
+        "Unia"
+      ],
+      "prompt": {
+        "nl": "Mag een werkgever je weigeren om je afkomst of je huidskleur?",
+        "fr": "Un employeur peut-il vous refuser à cause de votre origine ou de votre couleur de peau ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ja, een werkgever hoeft nooit uit te leggen wie hij kiest",
+            "fr": "Oui, un employeur ne doit jamais expliquer qui il choisit"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ja, in kleine bedrijven",
+            "fr": "Oui, dans les petites entreprises"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Nee, dat is discriminatie en bij wet verboden",
+            "fr": "Non, c'est une discrimination interdite par la loi"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Discriminatie is bij wet verboden in België, ook bij een sollicitatie. Je kunt discriminatie melden: bij Unia, of voor sommige situaties in Vlaanderen bij het Vlaams Mensenrechteninstituut of de Vlaamse Sociale Inspectie.",
+        "fr": "La discrimination est interdite par la loi en Belgique, y compris lors d'une candidature. Vous pouvez la signaler : à Unia, ou pour certaines situations en Flandre au Vlaams Mensenrechteninstituut ou à l'inspection sociale flamande."
+      },
+      "sources": [
+        {
+          "title": "Unia: Wat is discriminatie?",
+          "url": "https://www.unia.be/nl/discriminatie-begrijpen"
+        },
+        {
+          "title": "Vlaanderen.be: Discriminatie melden",
+          "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/conflicten-en-misdrijven/hulp-en-melding/discriminatie-melden"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified",
+      "note": "Question de valeurs : à relire par Mohamed."
+    },
+    {
+      "id": "WE-018",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "OCMW"
+      ],
+      "prompt": {
+        "nl": "Je vraagt een leefloon aan bij het OCMW. Wat is een van de voorwaarden?",
+        "fr": "Vous demandez un revenu d'intégration (leefloon) au CPAS (OCMW). Quelle est l'une des conditions ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Bereid zijn om te werken, tenzij dat om gezondheidsredenen niet kan",
+            "fr": "Être disposé à travailler, sauf si votre santé ne le permet pas"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Minstens vijf jaar in dezelfde gemeente gewoond hebben",
+            "fr": "Avoir habité au moins cinq ans dans la même commune"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een eigen woning bezitten",
+            "fr": "Posséder votre propre logement"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Om een leefloon te krijgen moet je onder meer bereid zijn om te werken, tenzij dat niet kan om medische redenen of om billijkheidsredenen, bijvoorbeeld omdat je nog studeert. Je moet ook eerst je rechten op andere uitkeringen laten gelden.",
+        "fr": "Pour recevoir le revenu d'intégration, vous devez notamment être disposé à travailler, sauf raisons médicales ou d'équité, par exemple si vous étudiez encore. Vous devez aussi d'abord faire valoir vos droits à d'autres allocations."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Leefloon",
+          "url": "https://www.vlaanderen.be/leefloon"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-019",
+      "objective": "WE2",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "vakbond"
+      ],
+      "prompt": {
+        "nl": "Wat is een cao?",
+        "fr": "Qu'est-ce qu'une « cao » ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een contract tussen één werknemer en zijn werkgever",
+            "fr": "Un contrat entre un seul travailleur et son employeur"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een collectieve arbeidsovereenkomst, onderhandeld door de sociale partners",
+            "fr": "Une convention collective de travail, négociée par les partenaires sociaux"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een attest van de VDAB",
+            "fr": "Une attestation du VDAB"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "In België onderhandelen de sociale partners, zoals vakbonden en werkgeversorganisaties, in paritaire comités per sector. Dat leidt tot collectieve arbeidsovereenkomsten (cao's) over onder meer het minimumloon, de eindejaarspremie en opzegtermijnen.",
+        "fr": "En Belgique, les partenaires sociaux, comme les syndicats et les organisations d'employeurs, négocient dans des commissions paritaires par secteur. Il en résulte des conventions collectives de travail (cao) sur le salaire minimum, la prime de fin d'année ou les délais de préavis, par exemple."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Sociale dialoog",
+          "url": "https://www.belgium.be/nl/werk/arbeidscontract/sociale_dialoog"
+        },
+        {
+          "title": "Vlaanderen.be: Arbeidsovereenkomst",
+          "url": "https://www.vlaanderen.be/werken/werk-zoeken/arbeidsovereenkomst"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-020",
+      "objective": "WE3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "knelpuntberoepen"
+      ],
+      "prompt": {
+        "nl": "Wat is een knelpuntberoep?",
+        "fr": "Qu'est-ce qu'un métier en pénurie (knelpuntberoep) ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Een beroep dat verboden is voor nieuwkomers tijdens hun eerste jaren in België",
+            "fr": "Un métier interdit aux nouveaux arrivants pendant leurs premières années en Belgique"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Een beroep met het hoogste loon",
+            "fr": "Un métier avec le salaire le plus élevé"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Een beroep waarvoor werkgevers moeilijk geschikte kandidaten vinden",
+            "fr": "Un métier pour lequel les employeurs trouvent difficilement des candidats"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "Knelpuntberoepen zijn beroepen waarvoor werkgevers het moeilijker hebben om geschikte kandidaten te vinden. De VDAB publiceert elk jaar een lijst. Die toont werkzoekenden waar de grootste kansen op werk liggen.",
+        "fr": "Les métiers en pénurie sont des métiers pour lesquels les employeurs ont plus de mal à trouver des candidats adéquats. Le VDAB publie une liste chaque année. Elle montre aux demandeurs d'emploi où se trouvent les meilleures chances d'emploi."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Knelpuntberoep",
+          "url": "https://www.vlaanderen.be/werken/opleiding-op-de-werkplek/als-werkzoekende-een-opleiding-volgen/knelpuntberoep"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-021",
+      "objective": "WE3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "EVC"
+      ],
+      "prompt": {
+        "nl": "Je hebt je vak in de praktijk geleerd, zonder diploma. Wat kan een EVC-traject voor jou doen?",
+        "fr": "Vous avez appris votre métier par la pratique, sans diplôme. Que peut faire un trajet EVC pour vous ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Je ervaring officieel laten erkennen na een praktische proef",
+            "fr": "Faire reconnaître officiellement votre expérience après une épreuve pratique"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Je zonder proef een diploma van het hoger onderwijs geven",
+            "fr": "Vous donner sans épreuve un diplôme de l'enseignement supérieur"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Je buitenlandse rijbewijs omruilen",
+            "fr": "Échanger votre permis de conduire étranger"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "EVC staat voor 'Erkennen van Verworven Competenties'. Na een inschattingsgesprek leg je een praktische proef af. Slaag je, dan krijg je een officieel bewijs dat je het beroep kunt uitoefenen.",
+        "fr": "EVC signifie « Erkennen van Verworven Competenties » (reconnaissance des compétences acquises). Après un entretien, vous passez une épreuve pratique. En cas de réussite, vous recevez une preuve officielle que vous savez exercer le métier."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: EVC-trajecten",
+          "url": "https://www.vlaanderen.be/evc-trajecten"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-022",
+      "objective": "WE3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "erkenning van diploma's"
+      ],
+      "prompt": {
+        "nl": "Waarom laat je een buitenlands diploma best erkennen?",
+        "fr": "Pourquoi vaut-il mieux faire reconnaître un diplôme étranger ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Omdat je anders je verblijfskaart binnen het jaar verliest",
+            "fr": "Parce que sinon vous perdez votre carte de séjour dans l'année"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Omdat dat belangrijk is om te kunnen werken of verder te studeren",
+            "fr": "Parce que c'est important pour pouvoir travailler ou poursuivre des études"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Omdat je anders geen bankrekening krijgt",
+            "fr": "Parce que sinon vous n'obtenez pas de compte bancaire"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Een buitenlands diploma moet je vaak laten erkennen. Dan wordt je opleiding vergeleken met de opleiding in België. Dat is belangrijk om te kunnen werken, studeren of zelfstandige te worden. In Vlaanderen doe je dat bij NARIC-Vlaanderen.",
+        "fr": "Un diplôme étranger doit souvent être reconnu. Votre formation est alors comparée à la formation en Belgique. C'est important pour pouvoir travailler, étudier ou devenir indépendant. En Flandre, cela se fait auprès de NARIC-Vlaanderen."
+      },
+      "sources": [
+        {
+          "title": "Belgium.be: Werken in België (eenvoudige taal)",
+          "url": "https://www.belgium.be/nl/komen_werken_belgie"
+        },
+        {
+          "title": "Vlaanderen.be: Met een buitenlands diploma werken in Vlaanderen",
+          "url": "https://www.vlaanderen.be/onderwijs-en-vorming/diplomas-getuigschriften-certificaten-kwalificaties/met-een-buitenlands-diploma-werken-in-vlaanderen"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-023",
+      "objective": "WE3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "solliciteren"
+      ],
+      "prompt": {
+        "nl": "Welke hulp geven de bemiddelaars van de VDAB?",
+        "fr": "Quelle aide donnent les conseillers du VDAB ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Ze betalen je huur zolang je werkloos bent",
+            "fr": "Ils paient votre loyer tant que vous êtes au chômage"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Ze beslissen over je verblijfsvergunning",
+            "fr": "Ils décident de votre titre de séjour"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Ze leren je solliciteren en zoeken mee welke job bij je past",
+            "fr": "Ils vous apprennent à postuler et cherchent avec vous l'emploi qui vous convient"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "nl": "De bemiddelaars van de VDAB helpen je bij je zoektocht naar een geschikte baan. Ze leren je solliciteren, zoeken met jou uit welke richting je uit wil en helpen als je een eigen zaak wil opstarten. Je moet wel ingeschreven zijn als werkzoekende.",
+        "fr": "Les conseillers du VDAB vous aident à chercher un emploi adapté. Ils vous apprennent à postuler, cherchent avec vous la direction que vous voulez prendre et vous aident si vous voulez lancer votre propre activité. Vous devez toutefois être inscrit comme demandeur d'emploi."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Begeleiding bij het zoeken van de juiste baan",
+          "url": "https://www.vlaanderen.be/begeleiding-bij-het-zoeken-van-de-juiste-baan"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-024",
+      "objective": "WE3",
+      "kind": "practical",
+      "scope": "VL",
+      "topics": [
+        "ondernemingsloket"
+      ],
+      "prompt": {
+        "nl": "Waar moet elke nieuwe onderneming in Vlaanderen zich inschrijven?",
+        "fr": "Où toute nouvelle entreprise doit-elle s'inscrire en Flandre ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Bij een erkend ondernemingsloket",
+            "fr": "Auprès d'un guichet d'entreprises agréé"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "Bij de vakbond van de sector waarin ze actief is",
+            "fr": "Auprès du syndicat du secteur où elle est active"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "Bij het OCMW",
+            "fr": "Au CPAS (OCMW)"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "nl": "Elke onderneming moet zich inschrijven bij een erkend ondernemingsloket. Ze krijgt dan een ondernemingsnummer en wordt opgenomen in de Kruispuntbank van Ondernemingen (KBO).",
+        "fr": "Toute entreprise doit s'inscrire auprès d'un guichet d'entreprises agréé (ondernemingsloket). Elle reçoit alors un numéro d'entreprise et est reprise dans la Banque-Carrefour des Entreprises (KBO)."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Starten met een onderneming",
+          "url": "https://www.vlaanderen.be/economie-en-ondernemen/een-eigen-zaak-starten/starten-met-een-onderneming"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "id": "WE-025",
+      "objective": "WE3",
+      "kind": "practical",
+      "scope": "BE",
+      "topics": [
+        "sociaal verzekeringsfonds"
+      ],
+      "prompt": {
+        "nl": "Wie regelt de sociale zekerheid van een zelfstandige?",
+        "fr": "Qui s'occupe de la sécurité sociale d'un indépendant ?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "nl": "Zijn klanten, via een toeslag op elke factuur",
+            "fr": "Ses clients, par un supplément sur chaque facture"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "nl": "De zelfstandige zelf: hij sluit aan bij een sociaal verzekeringsfonds",
+            "fr": "L'indépendant lui-même : il s'affilie à une caisse d'assurances sociales"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "nl": "De VDAB",
+            "fr": "Le VDAB"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "nl": "Een werknemer hoeft niet zelf voor zijn sociale zekerheid te zorgen: dat regelt de werkgever via het loon. Een zelfstandige moet zich vóór de start aansluiten bij een sociaal verzekeringsfonds en elk kwartaal sociale bijdragen betalen.",
+        "fr": "Un salarié ne doit pas s'occuper lui-même de sa sécurité sociale : l'employeur le fait via le salaire. Un indépendant doit s'affilier à une caisse d'assurances sociales (sociaal verzekeringsfonds) avant de commencer et payer des cotisations sociales chaque trimestre."
+      },
+      "sources": [
+        {
+          "title": "Vlaanderen.be: Sociale bijdragen betalen als zelfstandige",
+          "url": "https://www.vlaanderen.be/economie-en-ondernemen/een-eigen-zaak-starten/sociale-bijdragen-betalen-als-zelfstandige"
+        }
+      ],
+      "verifiedOn": "2026-12-24",
+      "status": "verified"
+    }
+  ]
+}

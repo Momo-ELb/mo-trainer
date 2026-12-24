@@ -48,7 +48,7 @@
       "id": "WE",
       "slug": "werk",
       "order": 4,
-      "status": "planned",
+      "status": "ready",
       "title": {
         "nl": "Werk",
         "fr": "Travail"
