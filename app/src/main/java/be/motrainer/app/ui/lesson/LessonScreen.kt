@@ -114,7 +114,7 @@ fun LessonScreen(
     val state by viewModel.state.collectAsStateWithLifecycle()
     var index by rememberSaveable { mutableIntStateOf(0) }
     // Retour revient à la fiche d'avant, puis à la liste des thèmes.
-    val goBack = { if (index > 0) index-- else onBack() }
+    val goBack: () -> Unit = { if (index > 0) index-- else onBack() }
     BackHandler(enabled = index > 0) { index-- }
 
     Column(

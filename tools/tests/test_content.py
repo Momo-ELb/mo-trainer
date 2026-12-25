@@ -2,9 +2,12 @@
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import pytest
 
 from mo_content import coverage
+from mo_content.build import build_packs
 from mo_content.common import DEFAULT_CONTENT_DIR, is_shipped
 from mo_content.validate import ValidationResult, validate_content
 
@@ -83,3 +86,15 @@ def test_an_unreviewed_values_question_asks_for_the_review(content: ValidationRe
     for question in values_questions(content):
         if question["status"] != "reviewed":
             assert "à relire par Mohamed" in question.get("note", ""), question["id"]
+
+
+def test_packs_embedded_in_the_android_app_are_up_to_date(tmp_path: Path) -> None:
+    embedded = DEFAULT_CONTENT_DIR.parent / "app" / "src" / "main" / "assets" / "content"
+    build_packs(DEFAULT_CONTENT_DIR, tmp_path)
+    built = sorted(path.name for path in tmp_path.iterdir())
+
+    assert sorted(path.name for path in embedded.iterdir()) == built
+    for name in built:
+        assert (embedded / name).read_bytes() == (tmp_path / name).read_bytes(), (
+            f"{name} : lancer python -m mo_content build --out ../app/src/main/assets/content"
+        )
