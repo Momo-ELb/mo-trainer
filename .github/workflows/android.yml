@@ -15,6 +15,10 @@ on:
         description: "Publier aussi les bibliothèques de compilation (contrôle du code hors ligne)"
         type: boolean
         default: false
+      captures:
+        description: "Publier aussi une image de chaque écran (ScreenCapturesTest)"
+        type: boolean
+        default: false
 
 concurrency:
   group: android-${{ github.ref }}
@@ -40,20 +44,48 @@ jobs:
           java-version: "21"
           cache: gradle
 
+      # Les deux étapes suivantes ne tournent qu'à la demande. Elles déposent leurs fichiers
+      # dans une pré-version « outillage », que l'on peut supprimer à tout moment.
       - name: Bibliothèques de compilation
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.classpath }}
         run: |
           ./gradlew :app:exportClasspath
           cp "$ANDROID_HOME/platforms/android-37.1/android.jar" app/build/classpath-export/android.jar
           (cd app/build/classpath-export && zip -q -r ../classpath.zip .)
-          ls -la app/build/classpath.zip
-          gh release delete outillage --cleanup-tag --yes 2>/dev/null || true
-          gh release create outillage app/build/classpath.zip --prerelease --target "$GITHUB_SHA" \
-            --title "Outillage (temporaire)" \
-            --notes "Bibliothèques de compilation, pour contrôler le code hors ligne. Cette pré-version peut être supprimée."
+          gh release view outillage >/dev/null 2>&1 || gh release create outillage --prerelease --target "$GITHUB_SHA" \
+            --title "Outillage (temporaire)" --notes "Fichiers de contrôle produits à la demande. Cette pré-version peut être supprimée."
+          gh release upload outillage app/build/classpath.zip --clobber
+
+      - name: Images des écrans
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.captures }}
+        continue-on-error: true
+        run: |
+          ./gradlew testDebugUnitTest --tests "*ScreenCapturesTest" -Pcaptures
+          (cd app/build/outputs/captures && zip -q -r ../captures.zip .)
+          gh release view outillage >/dev/null 2>&1 || gh release create outillage --prerelease --target "$GITHUB_SHA" \
+            --title "Outillage (temporaire)" --notes "Fichiers de contrôle produits à la demande. Cette pré-version peut être supprimée."
+          gh release upload outillage app/build/outputs/captures.zip --clobber
 
       - name: Tests, lint et APK
         run: ./gradlew --continue --stacktrace testDebugUnitTest lintDebug assembleDebug assembleRelease
+
+      - name: Bilan des tests
+        if: ${{ !cancelled() }}
+        run: |
+          python3 - <<'PY'
+          import glob
+          import xml.etree.ElementTree as ET
+
+          total = failed = skipped = 0
+          for path in sorted(glob.glob("app/build/test-results/testDebugUnitTest/*.xml")):
+              suite = ET.parse(path).getroot()
+              tests = int(suite.get("tests", 0))
+              bad = int(suite.get("failures", 0)) + int(suite.get("errors", 0))
+              skip = int(suite.get("skipped", 0))
+              total, failed, skipped = total + tests, failed + bad, skipped + skip
+              print(f"{suite.get('name'):60} {tests:3} tests, {bad} en échec, {skip} ignorés, {float(suite.get('time', 0)):.1f} s")
+          print(f"TOTAL : {total} tests, {failed} en échec, {skipped} ignorés")
+          PY
 
       - name: Rapport de lint
         if: ${{ failure() }}
@@ -75,6 +107,9 @@ jobs:
         run: |
           cp app/build/outputs/apk/debug/app-debug.apk mo-trainer-test.apk
           sha256sum mo-trainer-test.apk
+          ls -la mo-trainer-test.apk app/build/outputs/apk/release/
+          "$ANDROID_HOME/build-tools/36.0.0/aapt2" dump badging mo-trainer-test.apk | grep -E "^package|^sdkVersion|^targetSdkVersion|^uses-permission|^application-label|^locales" || true
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs mo-trainer-test.apk | grep -E "SHA-256|DN" || true
           gh release delete apk-test --cleanup-tag --yes 2>/dev/null || true
           gh release create apk-test mo-trainer-test.apk --prerelease --target "$GITHUB_SHA" \
             --title "APK de test" \

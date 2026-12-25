@@ -73,6 +73,9 @@ android {
                     events("failed")
                     exceptionFormat = org.gradle.api.tasks.testing.logging.TestExceptionFormat.FULL
                 }
+                // Images des écrans (ScreenCapturesTest), seulement à la demande : -Pcaptures
+                test.systemProperty("motrainer.captures", providers.gradleProperty("captures").isPresent.toString())
+                test.systemProperty("robolectric.pixelCopyRenderMode", "hardware")
             }
         }
     }
