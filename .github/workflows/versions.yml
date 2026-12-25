@@ -1,0 +1,83 @@
+name: Versions
+
+# Liste les dernières versions stables des outils et bibliothèques Android du projet.
+# À lancer à la main avant de mettre à jour gradle/libs.versions.toml.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/versions.yml
+
+permissions:
+  contents: read
+
+jobs:
+  versions:
+    name: Dernières versions stables
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Interroger Google Maven, Maven Central et Gradle
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+
+          GOOGLE = "https://dl.google.com/android/maven2"
+          CENTRAL = "https://repo1.maven.org/maven2"
+          PLUGINS = "https://plugins.gradle.org/m2"
+          ARTIFACTS = [
+              (GOOGLE, "com.android.tools.build:gradle"),
+              (GOOGLE, "androidx.compose:compose-bom"),
+              (GOOGLE, "androidx.activity:activity-compose"),
+              (GOOGLE, "androidx.core:core-ktx"),
+              (GOOGLE, "androidx.lifecycle:lifecycle-runtime-compose"),
+              (GOOGLE, "androidx.navigation:navigation-compose"),
+              (GOOGLE, "androidx.room:room-runtime"),
+              (GOOGLE, "androidx.datastore:datastore-preferences"),
+              (GOOGLE, "androidx.hilt:hilt-navigation-compose"),
+              (GOOGLE, "androidx.hilt:hilt-lifecycle-viewmodel-compose"),
+              (GOOGLE, "androidx.test:core"),
+              (GOOGLE, "androidx.test.ext:junit"),
+              (GOOGLE, "androidx.compose.ui:ui-test-junit4"),
+              (GOOGLE, "androidx.compose.material3:material3"),
+              (CENTRAL, "org.jetbrains.kotlin:kotlin-gradle-plugin"),
+              (CENTRAL, "com.google.devtools.ksp:symbol-processing-api"),
+              (CENTRAL, "com.google.dagger:hilt-android"),
+              (CENTRAL, "org.jetbrains.kotlinx:kotlinx-serialization-json"),
+              (CENTRAL, "org.jetbrains.kotlinx:kotlinx-coroutines-core"),
+              (CENTRAL, "org.robolectric:robolectric"),
+              (CENTRAL, "junit:junit"),
+              (CENTRAL, "com.android.tools:desugar_jdk_libs"),
+              (PLUGINS, "org.sonarqube:org.sonarqube.gradle.plugin"),
+          ]
+          UNSTABLE = re.compile(r"(alpha|beta|rc|dev|eap|snapshot|m\d)", re.IGNORECASE)
+
+          def key(version):
+              return [int(part) if part.isdigit() else -1 for part in re.split(r"[.\-]", version)]
+
+          def versions(repo, coordinate):
+              group, artifact = coordinate.split(":")
+              url = f"{repo}/{group.replace('.', '/')}/{artifact}/maven-metadata.xml"
+              with urllib.request.urlopen(url, timeout=30) as response:
+                  return re.findall(r"<version>([^<]+)</version>", response.read().decode())
+
+          for repo, coordinate in ARTIFACTS:
+              try:
+                  found = versions(repo, coordinate)
+                  stable = sorted((v for v in found if not UNSTABLE.search(v)), key=key)
+                  newest = sorted(found, key=key)[-1] if found else "?"
+                  print(f"{coordinate:58} stable {stable[-1] if stable else '?':16} (stables récentes : {', '.join(stable[-4:])} ; plus récente : {newest})")
+              except Exception as error:  # noqa: BLE001
+                  print(f"{coordinate:58} ERREUR {error}")
+
+          with urllib.request.urlopen("https://services.gradle.org/versions/current", timeout=30) as response:
+              print("Gradle", json.load(response)["version"])
+          PY
+
+      - name: Outils du runner
+        run: |
+          java -version 2>&1 | head -1
+          ls "$ANDROID_HOME/platforms" | tr '\n' ' '
+          echo
+          ls "$ANDROID_HOME/build-tools" | tr '\n' ' '
