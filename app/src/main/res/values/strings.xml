@@ -43,9 +43,9 @@
     <string name="lesson_theme">Thema · %1$s</string>
     <string name="lesson_position">Fiche %1$d van %2$d</string>
     <string name="lesson_term" translatable="false">NL · %1$s</string>
-    <string name="lesson_source">Bron: %1$s · gecontroleerd op %2$s</string>
+    <string name="lesson_term_gloss" translatable="false">NL · %1$s · %2$s</string>
+    <string name="verified_on">Gecontroleerd op %1$s</string>
     <string name="lesson_next">Volgende fiche</string>
-    <string name="lesson_previous">Vorige fiche</string>
     <string name="lesson_to_quiz">Naar de quiz</string>
     <string name="lesson_start_quiz">Start de quiz</string>
     <string name="lesson_resume_quiz">Ga verder met de quiz</string>
@@ -69,7 +69,9 @@
     <string name="correction_why">Waarom?</string>
     <string name="source_label">Bron: %1$s</string>
     <string name="report_error">Een fout melden</string>
+    <string name="report_error_subject">MO Trainer: vraag %1$s</string>
 
+    <string name="result_header">Resultaat · %1$s</string>
     <string name="result_title_good">Goed gedaan</string>
     <string name="result_title_keep">Blijf oefenen</string>
     <plurals name="result_score">

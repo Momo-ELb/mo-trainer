@@ -21,13 +21,16 @@ concurrency:
   cancel-in-progress: true
 
 permissions:
-  contents: read
+  # Écriture : l'APK de test est publié dans une pré-version GitHub du dépôt.
+  contents: write
 
 jobs:
   build:
     name: Tests et APK
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v5
 
@@ -42,33 +45,37 @@ jobs:
         run: |
           ./gradlew :app:exportClasspath
           cp "$ANDROID_HOME/platforms/android-37.1/android.jar" app/build/classpath-export/android.jar
-          du -sh app/build/classpath-export
-
-      - name: Publier les bibliothèques de compilation
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.classpath }}
-        uses: actions/upload-artifact@v5
-        with:
-          name: classpath
-          path: app/build/classpath-export
-          retention-days: 1
+          (cd app/build/classpath-export && zip -q -r ../classpath.zip .)
+          ls -la app/build/classpath.zip
+          gh release delete outillage --cleanup-tag --yes 2>/dev/null || true
+          gh release create outillage app/build/classpath.zip --prerelease --target "$GITHUB_SHA" \
+            --title "Outillage (temporaire)" \
+            --notes "Bibliothèques de compilation, pour contrôler le code hors ligne. Cette pré-version peut être supprimée."
 
       - name: Tests, lint et APK
         run: ./gradlew --continue --stacktrace testDebugUnitTest lintDebug assembleDebug assembleRelease
 
+      - name: Rapport de lint
+        if: ${{ failure() }}
+        run: cat app/build/reports/lint-results-debug.txt 2>/dev/null || echo "Pas de rapport de lint."
+
       - name: Rapports
-        if: ${{ !cancelled() }}
+        if: ${{ failure() }}
         uses: actions/upload-artifact@v5
         with:
           name: rapports
           path: |
             app/build/reports
             app/build/test-results
-          retention-days: 7
+          retention-days: 3
           if-no-files-found: ignore
 
-      - name: APK de test
-        uses: actions/upload-artifact@v5
-        with:
-          name: mo-trainer-test-apk
-          path: app/build/outputs/apk/debug/*.apk
-          retention-days: 30
+      - name: Publier l'APK de test
+        if: ${{ github.ref == 'refs/heads/main' }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk mo-trainer-test.apk
+          sha256sum mo-trainer-test.apk
+          gh release delete apk-test --cleanup-tag --yes 2>/dev/null || true
+          gh release create apk-test mo-trainer-test.apk --prerelease --target "$GITHUB_SHA" \
+            --title "APK de test" \
+            --notes "Build de test du commit $GITHUB_SHA. S'installe à côté de la version publiée (identifiant be.motrainer.app.debug). Remplacé à chaque build vert de main."

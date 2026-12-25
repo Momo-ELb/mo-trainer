@@ -66,8 +66,20 @@ android {
     testOptions {
         unitTests {
             isIncludeAndroidResources = true
-            all { it.maxHeapSize = "1536m" }
+            all { test ->
+                test.maxHeapSize = "1536m"
+                // Le détail d'un test en échec s'affiche dans le journal du CI, sans ouvrir le rapport.
+                test.testLogging {
+                    events("failed")
+                    exceptionFormat = org.gradle.api.tasks.testing.logging.TestExceptionFormat.FULL
+                }
+            }
         }
+    }
+
+    lint {
+        textReport = true
+        explainIssues = false
     }
 }
 

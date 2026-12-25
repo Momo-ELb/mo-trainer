@@ -39,9 +39,8 @@
 
     <string name="lesson_theme">Thème · %1$s</string>
     <string name="lesson_position">Fiche %1$d sur %2$d</string>
-    <string name="lesson_source">Source\u00A0: %1$s · vérifié le %2$s</string>
+    <string name="verified_on">Vérifié le %1$s</string>
     <string name="lesson_next">Fiche suivante</string>
-    <string name="lesson_previous">Fiche précédente</string>
     <string name="lesson_to_quiz">Aller au quiz</string>
     <string name="lesson_start_quiz">Commencer le quiz</string>
     <string name="lesson_resume_quiz">Reprendre le quiz</string>
@@ -65,7 +64,9 @@
     <string name="correction_why">Pourquoi\u202F?</string>
     <string name="source_label">Source\u00A0: %1$s</string>
     <string name="report_error">Signaler une erreur</string>
+    <string name="report_error_subject">MO Trainer\u00A0: question %1$s</string>
 
+    <string name="result_header">Résultat · %1$s</string>
     <string name="result_title_good">Bien joué</string>
     <string name="result_title_keep">Continuez à vous entraîner</string>
     <plurals name="result_score">
