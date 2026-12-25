@@ -8,14 +8,18 @@ __pycache__/
 .ruff_cache/
 .venv/
 
-# Android (lot 1)
+# Android
 .gradle/
+.kotlin/
 /local.properties
+/app/build/
 *.iml
 /.idea/
 /captures/
 *.keystore
 *.jks
+# Clé de test, volontairement versionnée (voir app/build.gradle.kts)
+!/app/debug.keystore
 
 # Systèmes
 .DS_Store

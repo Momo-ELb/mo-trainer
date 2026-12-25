@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- \u00A0 est une espace insécable, \u202F une espace fine insécable (avant « ? »). -->
+<resources>
+    <string name="notice_independent">App indépendante, sans lien avec le gouvernement flamand ni avec les agences d’intégration.</string>
+    <string name="notice_independent_short">App indépendante et non officielle.</string>
+
+    <string name="language_title">Choisissez votre langue</string>
+    <string name="language_title_other">Kies je taal</string>
+    <string name="language_selected">Langue choisie</string>
+    <string name="action_continue">Continuer</string>
+    <string name="action_back">Retour</string>
+    <string name="action_see_result">Voir le résultat</string>
+
+    <string name="nav_home">Accueil</string>
+    <string name="nav_themes">Thèmes</string>
+
+    <string name="home_greeting">Bonjour</string>
+    <string name="home_change_language">Changer de langue</string>
+    <string name="home_preparation">Votre préparation</string>
+    <string name="home_themes_started">Thèmes commencés\u00A0: %1$d sur %2$d</string>
+    <string name="home_questions_done">Questions faites\u00A0: %1$d sur %2$d</string>
+    <string name="home_progress_description">%1$d pour cent des questions faites</string>
+    <string name="home_resume">Reprendre</string>
+    <string name="home_start">Commencer</string>
+    <string name="home_review">Revoir</string>
+    <string name="home_simulation_title">Simulation d’examen</string>
+    <string name="home_simulation_body">41 questions, dont 11 de valeurs</string>
+    <string name="home_soon">Bientôt</string>
+    <string name="home_see_themes">Voir les %1$d thèmes</string>
+
+    <string name="theme_not_started">À commencer</string>
+    <string name="theme_in_progress">%1$d sur %2$d</string>
+    <string name="theme_done">Terminé</string>
+    <plurals name="questions_progress">
+        <item quantity="one">%1$d question sur %2$d</item>
+        <item quantity="many">%1$d questions sur %2$d</item>
+        <item quantity="other">%1$d questions sur %2$d</item>
+    </plurals>
+
+    <string name="lesson_theme">Thème · %1$s</string>
+    <string name="lesson_position">Fiche %1$d sur %2$d</string>
+    <string name="lesson_source">Source\u00A0: %1$s · vérifié le %2$s</string>
+    <string name="lesson_next">Fiche suivante</string>
+    <string name="lesson_previous">Fiche précédente</string>
+    <string name="lesson_to_quiz">Aller au quiz</string>
+    <string name="lesson_start_quiz">Commencer le quiz</string>
+    <string name="lesson_resume_quiz">Reprendre le quiz</string>
+
+    <string name="quiz_close">Quitter le quiz</string>
+    <string name="quiz_position_description">Question %1$d sur %2$d</string>
+    <string name="quiz_language_toggle">Langue de la question</string>
+    <string name="quiz_validate">Valider</string>
+    <string name="quiz_next">Question suivante</string>
+
+    <string name="correction_right">Bonne réponse</string>
+    <string name="correction_wrong">Pas tout à fait</string>
+    <string name="correction_answer_is">La bonne réponse est %1$s.</string>
+    <string name="correction_last">C’était la dernière question de ce thème.</string>
+    <plurals name="correction_remaining">
+        <item quantity="one">Encore %1$d question dans ce thème.</item>
+        <item quantity="many">Encore %1$d questions dans ce thème.</item>
+        <item quantity="other">Encore %1$d questions dans ce thème.</item>
+    </plurals>
+    <string name="correction_your_answer">Votre réponse</string>
+    <string name="correction_why">Pourquoi\u202F?</string>
+    <string name="source_label">Source\u00A0: %1$s</string>
+    <string name="report_error">Signaler une erreur</string>
+
+    <string name="result_title_good">Bien joué</string>
+    <string name="result_title_keep">Continuez à vous entraîner</string>
+    <plurals name="result_score">
+        <item quantity="one">%1$d bonne réponse sur %2$d</item>
+        <item quantity="many">%1$d bonnes réponses sur %2$d</item>
+        <item quantity="other">%1$d bonnes réponses sur %2$d</item>
+    </plurals>
+    <string name="result_percent_description">%1$d pour cent de bonnes réponses</string>
+    <plurals name="result_to_review">
+        <item quantity="one">%1$d question à revoir</item>
+        <item quantity="many">%1$d questions à revoir</item>
+        <item quantity="other">%1$d questions à revoir</item>
+    </plurals>
+    <string name="result_all_right">Tout est juste.</string>
+    <string name="result_right_answer">Bonne réponse\u00A0: %1$s</string>
+    <string name="result_retry">Refaire ce quiz</string>
+
+    <string name="content_loading">Chargement…</string>
+    <string name="content_error">Le contenu ne peut pas être chargé.</string>
+</resources>

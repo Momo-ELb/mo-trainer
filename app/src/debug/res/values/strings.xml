@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Le build de test s'installe à côté de la version publiée et porte un autre nom. -->
+<resources>
+    <string name="app_name" translatable="false">MO Trainer test</string>
+</resources>
