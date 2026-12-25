@@ -108,7 +108,7 @@ jobs:
           cp app/build/outputs/apk/debug/app-debug.apk mo-trainer-test.apk
           sha256sum mo-trainer-test.apk
           ls -la mo-trainer-test.apk app/build/outputs/apk/release/
-          "$ANDROID_HOME/build-tools/36.0.0/aapt2" dump badging mo-trainer-test.apk | grep -E "^package|^sdkVersion|^targetSdkVersion|^uses-permission|^application-label|^locales" || true
+          "$ANDROID_HOME/build-tools/36.0.0/aapt2" dump badging mo-trainer-test.apk | grep -E "^package|[sS]dkVersion|^uses-permission|^application-label:|^locales" || true
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs mo-trainer-test.apk | grep -E "SHA-256|DN" || true
           gh release delete apk-test --cleanup-tag --yes 2>/dev/null || true
           gh release create apk-test mo-trainer-test.apk --prerelease --target "$GITHUB_SHA" \

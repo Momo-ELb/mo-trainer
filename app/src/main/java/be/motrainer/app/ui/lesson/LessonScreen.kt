@@ -13,7 +13,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
-import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -207,9 +207,10 @@ private fun PointCard(number: Int, point: LessonPoint, markDutchTerms: Boolean) 
     ) {
         Box(
             Modifier
-                .size(28.dp)
+                .defaultMinSize(minWidth = 28.dp, minHeight = 28.dp)
                 .clip(CircleShape)
-                .background(colors.primaryContainer),
+                .background(colors.primaryContainer)
+                .padding(horizontal = 6.dp),
             contentAlignment = Alignment.Center,
         ) {
             Text(number.toString(), style = MaterialTheme.typography.labelMedium, color = colors.onPrimaryContainer)

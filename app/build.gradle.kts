@@ -81,7 +81,6 @@ android {
     }
 
     lint {
-        textReport = true
         explainIssues = false
     }
 }

@@ -32,6 +32,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
@@ -268,8 +269,8 @@ private fun SuggestedThemeCard(theme: ThemeProgress, onClick: () -> Unit) {
                     stringResource(
                         when (theme.status) {
                             ThemeStatus.InProgress -> R.string.home_resume
-                            ThemeStatus.NotStarted -> R.string.home_start
-                            ThemeStatus.Done -> R.string.home_review
+                            ThemeStatus.NotStarted -> R.string.theme_not_started
+                            ThemeStatus.Done -> R.string.theme_done
                         },
                     ),
                     style = MaterialTheme.typography.labelSmall,
@@ -288,7 +289,13 @@ private fun SuggestedThemeCard(theme: ThemeProgress, onClick: () -> Unit) {
             Text(progress, style = MaterialTheme.typography.bodySmall, color = colors.onSurfaceVariant)
         }
         PrimaryButton(
-            text = stringResource(R.string.action_continue),
+            text = stringResource(
+                when (theme.status) {
+                    ThemeStatus.InProgress -> R.string.action_continue
+                    ThemeStatus.NotStarted -> R.string.home_start
+                    ThemeStatus.Done -> R.string.home_review
+                },
+            ),
             onClick = onClick,
             modifier = Modifier.testTag("suggested-theme"),
         )
@@ -377,28 +384,35 @@ private fun ThemeRow(theme: ThemeProgress, onClick: () -> Unit) {
             ThemeStatus.Done ->
                 IconTile(R.drawable.ic_check, background = colors.primary, tint = colors.onPrimary, size = 36)
         }
-        Text(
-            theme.title,
-            style = MaterialTheme.typography.titleSmall,
-            color = colors.onSurface,
-            modifier = Modifier.weight(1f),
-        )
-        Text(
-            text = when (theme.status) {
-                ThemeStatus.NotStarted -> stringResource(R.string.theme_not_started)
-                ThemeStatus.InProgress -> stringResource(R.string.theme_in_progress, theme.answered, theme.total)
-                ThemeStatus.Done -> stringResource(R.string.theme_done)
-            },
-            style = if (theme.status == ThemeStatus.Done) {
-                MaterialTheme.typography.labelMedium
-            } else {
-                MaterialTheme.typography.bodySmall
-            },
-            color = if (theme.status == ThemeStatus.Done) colors.primary else colors.onSurfaceVariant,
-            modifier = Modifier.testTag("theme-status-${theme.themeId}"),
-        )
+        val status = when (theme.status) {
+            ThemeStatus.NotStarted -> stringResource(R.string.theme_not_started)
+            ThemeStatus.InProgress -> stringResource(R.string.theme_in_progress, theme.answered, theme.total)
+            ThemeStatus.Done -> stringResource(R.string.theme_done)
+        }
+        val statusStyle =
+            if (theme.status == ThemeStatus.Done) MaterialTheme.typography.labelMedium else MaterialTheme.typography.bodySmall
+        val statusColor = if (theme.status == ThemeStatus.Done) colors.primary else colors.onSurfaceVariant
+        val statusModifier = Modifier.testTag("theme-status-${theme.themeId}")
+        if (LocalDensity.current.fontScale >= LARGE_TEXT) {
+            // Texte agrandi : l'état passe sous le nom, pour ne pas couper les mots.
+            Column(Modifier.weight(1f)) {
+                Text(theme.title, style = MaterialTheme.typography.titleSmall, color = colors.onSurface)
+                Text(status, style = statusStyle, color = statusColor, modifier = statusModifier)
+            }
+        } else {
+            Text(
+                theme.title,
+                style = MaterialTheme.typography.titleSmall,
+                color = colors.onSurface,
+                modifier = Modifier.weight(1f),
+            )
+            Text(status, style = statusStyle, color = statusColor, modifier = statusModifier)
+        }
     }
 }
+
+/** À partir de cette taille de police du système, les lignes passent en deux étages. */
+private const val LARGE_TEXT = 1.3f
 
 @Composable
 private fun ThemeIcon(themeId: String, background: Color, tint: Color, size: Int) {

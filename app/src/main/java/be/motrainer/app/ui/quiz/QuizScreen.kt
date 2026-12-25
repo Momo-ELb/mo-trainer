@@ -29,6 +29,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -151,12 +152,15 @@ private fun ColumnScope.QuestionContent(
         ScreenTitle(state.prompt, Modifier.testTag("question-prompt"), style = MaterialTheme.typography.headlineSmall)
         Column(Modifier.selectableGroup(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             for (option in state.options) {
-                OptionCard(
-                    option = option,
-                    selected = option.id == state.selectedId,
-                    correction = correction,
-                    onClick = { onSelect(option.id) },
-                )
+                // Une carte par question et par réponse : l'effet de toucher ne déborde pas sur la question suivante.
+                key(state.questionId, option.id) {
+                    OptionCard(
+                        option = option,
+                        selected = option.id == state.selectedId,
+                        correction = correction,
+                        onClick = { onSelect(option.id) },
+                    )
+                }
             }
         }
         if (correction != null) {
