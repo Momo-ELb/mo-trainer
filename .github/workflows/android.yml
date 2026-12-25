@@ -41,7 +41,7 @@ jobs:
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.classpath }}
         run: |
           ./gradlew :app:exportClasspath
-          cp "$(ls -d "$ANDROID_HOME"/platforms/android-37* | sort -V | head -1)/android.jar" app/build/classpath-export/android.jar
+          cp "$ANDROID_HOME/platforms/android-37.1/android.jar" app/build/classpath-export/android.jar
           du -sh app/build/classpath-export
 
       - name: Publier les bibliothèques de compilation

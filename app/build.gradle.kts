@@ -11,7 +11,12 @@ plugins {
 
 android {
     namespace = "be.motrainer.app"
-    compileSdk = 37
+    // Compose 1.13 demande au moins la version 37.1 des API Android pour compiler.
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "be.motrainer.app"
@@ -109,6 +114,8 @@ tasks.register("exportClasspath") {
     val jars = listOf("debugCompileClasspath", "debugUnitTestCompileClasspath").map { name ->
         configurations.getByName(name).incoming.artifactView {
             attributes { attribute(artifactType, "android-classes-jar") }
+            // Uniquement les bibliothèques externes : la tâche ne doit pas dépendre de la compilation de l'app.
+            componentFilter { it is ModuleComponentIdentifier }
             lenient(true)
         }.files
     }
