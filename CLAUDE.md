@@ -34,7 +34,9 @@ Avant de coder un lot, relire la section du plan qui le décrit. Si une demande 
 - `tools/mo_content/` : validateur (`validate`), générateur de packs (`build`), compteurs (`stats`), couverture des objectifs officiels (`coverage`).
 - `tools/tests/` : tests de l'outillage et tests de spécification du contenu réel.
 - `design/icon/` : icône B7 et couches de l'icône adaptative.
-- Le projet Android (lot 1) se place à la racine : `app/`, `settings.gradle.kts`, `gradle/`.
+- `app/` : l'app Android, un seul module. Paquet `be.motrainer.app`, avec `content/` (lecture des packs), `progress/` (Room), `settings/` (DataStore), `quiz/` (moteur de quiz, sans Android), `study/` (avancement par thème), `ui/` (écrans, navigation, thème).
+- `app/src/main/assets/content/` : les packs embarqués. Ils sont générés, jamais édités à la main.
+- `gradle/libs.versions.toml` : toutes les versions des outils et des bibliothèques.
 
 ## Commandes
 
@@ -49,12 +51,37 @@ python -m pytest
 python -m ruff check . && python -m ruff format --check .
 ```
 
+Après tout changement du contenu, régénérer aussi les packs embarqués dans l'app (un test Python échoue sinon) :
+
+```bash
+cd tools && python -m mo_content build --out ../app/src/main/assets/content
+```
+
+App Android, depuis la racine (JDK 17 ou plus, SDK Android 37.1) :
+
+```bash
+./gradlew testDebugUnitTest        # tous les tests de l'app, sur la JVM (Robolectric)
+./gradlew lintDebug
+./gradlew assembleDebug assembleRelease
+./gradlew testDebugUnitTest --tests "*ScreenCapturesTest" -Pcaptures   # une image de chaque écran, à relire après un changement d'interface
+```
+
 Le CI (`.github/workflows/contenu.yml`) rejoue lint, tests, validation et build à chaque push et publie les packs en artefact. `liens.yml` contrôle les liens des sources chaque lundi et à chaque changement du contenu : une page disparue (404, 410) fait échouer le run, un refus ou un délai dépassé est seulement signalé.
+
+`android.yml` tourne à chaque push qui touche l'app : tests, lint, APK de test, build release. Un build vert de `main` publie l'APK dans la pré-version GitHub `apk-test`. Lancé à la main, il peut aussi déposer dans la pré-version `outillage` les bibliothèques de compilation (entrée `classpath`) et les images des écrans (entrée `captures`). `versions.yml` liste les dernières versions stables des outils.
 
 ## Conventions Android (à partir du lot 1)
 
 - Kotlin, Jetpack Compose en dernière version stable, Material 3, architecture MVVM, injection avec Hilt.
 - Android Gradle Plugin 9.5.x, R8 activé en release.
+- AGP 9 compile le Kotlin lui-même : ne pas ajouter le plugin `org.jetbrains.kotlin.android` au module. Les processeurs (Hilt, Room) passent par KSP.
+- Versions au 25/12/2026 : Gradle 9.7.1, AGP 9.5.3, Kotlin 2.4.21, KSP 2.3.16, Hilt 2.61, Compose BOM 2026.12.00, Room 2.8.5. `compileSdk` 37.1 (exigé par Compose 1.13), `targetSdk` 36, `minSdk` 26.
+- Identifiant de l'app : `be.motrainer.app`. Le build de test ajoute `.debug` et s'appelle « MO Trainer test ».
+- Langue : l'app applique la langue choisie avec `ProvideAppLanguage` (`ui/AppLanguageProvider.kt`), sans dépendre de la langue du téléphone. Ajouter une langue : une entrée dans `AppLanguage`, un dossier `res/values-xx`, la langue dans `localeFilters` et son pack de contenu. Les tests échouent si l'un manque.
+- Textes de l'interface : néerlandais dans `res/values`, les autres langues dans `res/values-xx`. Aucun texte visible écrit dans le code Kotlin, sauf le nom des langues dans leur propre langue (`AppLanguage`).
+- Chaque élément que les tests touchent porte un `testTag`. Le garder quand on retouche un écran.
+- Icônes : dessins vectoriels repris des maquettes dans `res/drawable`, pas de bibliothèque d'icônes.
+- `app/debug.keystore` est une clé de test versionnée exprès. Ne jamais y mettre une clé de publication.
 - Données locales : Room pour la progression, DataStore pour les réglages.
 - Contenu : packs JSON par langue embarqués dans l'APK (`assets/content/`), lus selon `content/schema/pack.schema.json`. Mise à jour à distance par `manifest.json` (comparer `contentVersion`, vérifier `sha256`) depuis un hébergement statique.
 - L'app mélange l'ordre des options à l'affichage et attribue les lettres A, B, C après le mélange.
@@ -66,6 +93,16 @@ Le CI (`.github/workflows/contenu.yml`) rejoue lint, tests, validation et build 
 ## Tests
 
 Chaque lot se termine avec des tests unitaires, d'intégration, de spécification et de bout en bout, tous verts dans le CI. Un lot n'est pas fini tant que le CI n'est pas vert.
+
+Dans l'app (`app/src/test`), tout tourne sur la JVM :
+
+- Unitaires : `QuizEngineTest`, `StudyOverviewTest`, `FormattingTest`, `ContentRepositoryTest`.
+- Intégration : `ShippedContentTest` (les vrais packs), `ProgressRepositoryTest` (vraie base Room), `SettingsRepositoryTest` (vrai fichier DataStore), `QuizViewModelTest`.
+- Spécification : `ProjectRulesTest` reprend les règles qui ne se discutent pas.
+- Bout en bout : `JourneyTest` lance la vraie activité avec Robolectric et parcourt un thème entier.
+- `ScreenCapturesTest` ne vérifie rien : il enregistre une image de chaque écran, seulement avec `-Pcaptures`.
+
+Ce que ces tests ne couvrent pas : un vrai téléphone, TalkBack, le comportement de la version release minifiée.
 
 ## Contenu : où on en est
 
@@ -79,7 +116,18 @@ Chaque lot se termine avec des tests unitaires, d'intégration, de spécificatio
 - Aucune question n'a encore le statut `reviewed`. Mohamed relit les questions de valeurs et un quart des autres.
 - À revérifier à chaque livraison : les questions qui portent une `note`.
 - Liens : le 24/12/2026, `liens.yml` a contrôlé 211 adresses. 205 répondent, aucune n'a disparu, 6 sont à ouvrir à la main : health.belgium.be coupe la connexion du robot (GH-029 à GH-035), senate.be le refuse (SL-004, SL-005), un PDF d'opgroeien.be ne répond pas (GH-018).
-- CI : GitHub Actions tourne depuis le 24/12/2026 au soir, `contenu.yml` et `liens.yml` sont verts sur `main`.
+- CI : GitHub Actions tourne depuis le 24/12/2026 au soir. `contenu.yml`, `liens.yml` et `android.yml` sont verts sur `main` au 25/12/2026.
+
+## App : où on en est
+
+- Lot 1 codé le 25/12/2026, en avance sur le calendrier : choix de la langue, accueil, thèmes, fiches, quiz avec bascule vers le néerlandais, correction, résultat. Thème clair et thème sombre. 74 tests verts dans le CI.
+- Pas encore essayé sur un vrai téléphone. C'est la première chose à faire avec l'APK de test.
+- Écarts assumés avec les maquettes : l'accueil affiche l'avancement sans le verdict « prêt / pas encore prêt » (lot 2) ; la carte Simulation est annoncée « Bientôt » ; la barre du bas n'a pas l'onglet Progression (lot 2) ; un thème a plusieurs fiches, que l'on parcourt avec « Fiche suivante ».
+- L'écran de langue ne propose que les langues qui ont un contenu : néerlandais et français.
+- « Signaler une erreur » reste masqué tant que `AppConfig.SUPPORT_EMAIL` est vide.
+- Tous les thèmes sont ouverts : le paywall arrive au lot 3.
+- À faire avant la première publication : `exportSchema = true` pour Room avec un test de migration, écran des licences (IBM Plex Sans, licence OFL, déjà dans `assets/licenses`), essai de la version release.
+- Choix techniques pris pendant le lot 1, à confirmer par Mohamed : l'identifiant `be.motrainer.app` (définitif une fois publié) et `minSdk` 26 (Android 8.0).
 
 ## Échéances hors code
 
